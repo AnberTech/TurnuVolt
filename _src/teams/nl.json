@@ -1,0 +1,75 @@
+{
+ "slug": "speelschema-{n}-teams",
+ "name": "Speelschema voor {n} teams",
+ "title": "Speelschema {n} teams: {w} speelrondes, {m} wedstrijden",
+ "desc": "Gratis speelschema voor {n} teams: {w} speelrondes, {m} wedstrijden, {pwg} per ronde. Uit en thuis: {dm} wedstrijden. Knock-out, printen en delen.",
+ "h1": "Speelschema voor {n} teams: iedereen tegen iedereen",
+ "lead_even": "In een enkele competitie met {n} teams speelt elk team één keer tegen de andere {n1}: {w} speelrondes, {m} wedstrijden in totaal en {pwg} per ronde. Hieronder staan het volledige schema, het knock-outschema en de aantallen voor uit en thuis. Vul je teamnamen in en maak binnen enkele seconden je eigen schema.",
+ "lead_odd": "In een enkele competitie met {n} teams speelt elk team één keer tegen de andere {n1}. Bij een oneven aantal teams heeft elke ronde één team vrij. Daarom zijn er {w} speelrondes: {m} wedstrijden in totaal en {pwg} per ronde. Hieronder staan het schema, het knock-outschema en de aantallen voor uit en thuis.",
+ "facts": [
+  "Wedstrijden (enkele competitie)",
+  "Speelrondes",
+  "Wedstrijden per ronde",
+  "Wedstrijden (uit en thuis)",
+  "Wedstrijden (knock-out)",
+  "Knock-outrondes"
+ ],
+ "cta_h2": "Maak het schema met je eigen teams",
+ "cta_p": "De tool ‘Speelschemagenerator’ opent met {n} teams. Vul de namen in, schud de volgorde als je wilt en zet uit en thuis aan. Print, kopieer of deel een link. Gratis, zonder registratie.",
+ "cta_league": "Competitieschema maken",
+ "cta_ko": "Knock-outschema maken",
+ "sched_h2": "Competitieschema voor {n} teams (enkele competitie)",
+ "sched_p": "Gemaakt met de cirkelmethode: elk team ontmoet elke tegenstander één keer, waarbij thuis en uit per ronde afwisselen. Bij een dubbele competitie speel je de tweede helft in dezelfde volgorde met thuis en uit omgedraaid: {w2} speelrondes en {dm} wedstrijden.",
+ "bye_h2": "Oneven aantal teams: een vrije ronde",
+ "bye_p": "Omdat {n} oneven is, speelt elke ronde één team niet. Daarom duurt de competitie {w} speelrondes en heeft elk team precies één vrije ronde per seizoen. Onderweg kunnen teams een verschillend aantal wedstrijden hebben gespeeld; houd daar rekening mee bij het vergelijken van de stand.",
+ "ko_h2": "Knock-outschema voor {n} teams",
+ "ko_p_pow": "{n} is een macht van twee, dus niemand hoeft zonder wedstrijd door: {kor} rondes en {kom} wedstrijden in totaal. Per wedstrijd valt één team af; iedereen behalve de kampioen verliest precies één keer.",
+ "ko_p_bye": "Het schema wordt aangevuld tot {p}, de kleinste passende macht van twee. In de eerste ronde gaat het volgende aantal teams zonder wedstrijd door: {byt}. Er spelen {fr} teams in die ronde. In totaal {kor} rondes en {kom} wedstrijden; per wedstrijd valt één team af.",
+ "ko_round_row": "{name}: {k} wedstrijden",
+ "ko_round_row_one": "{name}: {k} wedstrijd",
+ "groups_h2": "Verdelen in poules",
+ "groups_p": "Duurt één competitie met {n} teams te lang? Verdeel de teams dan in poules en laat de beste twee van elke poule doorgaan naar de knock-outfase:",
+ "group_row": "{g} poules van {s} teams: {gm} poulewedstrijden, daarna een knock-outfase met {q} teams ({qm} wedstrijden)",
+ "table_h2": "Competitiestand",
+ "table_p": "Meestal levert winst 3 punten op, een gelijkspel 1 en verlies 0. Bij een gelijke stand kijk je eerst naar het doelsaldo, dan naar de gemaakte doelpunten en daarna naar de onderlinge resultaten.",
+ "faq_h2": "Veelgestelde vragen",
+ "faq_weeks_even": "{w} speelrondes voor een enkele competitie en {w2} voor uit en thuis; {pwg} per ronde.",
+ "faq_weeks_odd": "{w} speelrondes voor een enkele competitie en {w2} voor uit en thuis. Bij een oneven aantal teams heeft één team elke ronde vrij. Per ronde: {pwg}.",
+ "faq_ko_pow": "Niemand hoeft zonder wedstrijd door, omdat het aantal teams een macht van twee is.",
+ "faq_ko_bye": "Zonder wedstrijd door naar de tweede ronde: {byt}.",
+ "app_h2": "Houd ook de scores bij",
+ "app_p": "De TurnuVolt-app maakt het schema, werkt de stand bij zodra je scores invoert en zet de kampioen op het podium. {games} sporten en spellen, van voetbal tot schaken en van FIFA tot tafeltennis. Zonder advertenties of account.",
+ "app_btn": "Bekijk TurnuVolt",
+ "others_h2": "Andere aantallen teams",
+ "lang": "Taal",
+ "faq": [
+  [
+   "Hoeveel wedstrijden heeft een enkele competitie met {n} teams?",
+   "Een enkele competitie heeft {m} wedstrijden ({n} × {n1} ÷ 2). Uit en thuis verdubbelt dat naar {dm} wedstrijden."
+  ],
+  [
+   "Hoeveel speelrondes duurt een competitie met {n} teams?",
+   ""
+  ],
+  [
+   "Hoeveel rondes heeft een knock-outtoernooi met {n} teams?",
+   "{kor} rondes en {kom} wedstrijden in totaal."
+  ],
+  [
+   "Hoe maak ik het schema met mijn eigen teamnamen?",
+   "Klik op ‘Competitieschema maken’. De tool ‘Speelschemagenerator’ opent met {n} teams. Vul de namen in, schud eventueel de volgorde en zet uit en thuis aan. Daarna kun je printen, kopiëren of een link delen."
+  ]
+ ],
+ "table_link": "Competitiestand maken",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} team",
+   "many": "{x} teams"
+  },
+  "game": {
+   "one": "{x} wedstrijd",
+   "many": "{x} wedstrijden"
+  }
+ }
+}

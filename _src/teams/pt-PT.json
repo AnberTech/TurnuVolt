@@ -1,0 +1,75 @@
+{
+ "slug": "calendario-{n}-equipas",
+ "name": "Calendário para {n} equipas",
+ "title": "Calendário de {n} equipas: {w} jornadas, {m} jogos",
+ "desc": "Calendário grátis para {n} equipas: {w} jornadas, {m} jogos e {pwg} por jornada. Casa e fora: {dm} jogos. Eliminatórias, impressão e partilha.",
+ "h1": "Calendário de {n} equipas a uma volta",
+ "lead_even": "Num campeonato de {n} equipas a uma volta, cada equipa defronta as outras {n1} uma vez: {w} jornadas, {m} jogos no total e {pwg} por jornada. Abaixo encontras o calendário completo, o quadro de eliminatórias e os números para duas voltas. Introduz os nomes das tuas equipas para criar o teu calendário em segundos.",
+ "lead_odd": "Num campeonato de {n} equipas a uma volta, cada equipa defronta as outras {n1} uma vez. Como o número de equipas é ímpar, uma fica de folga em cada jornada. São, por isso, {w} jornadas: {m} jogos no total e {pwg} por jornada. Abaixo estão o calendário, o quadro de eliminatórias e os números para duas voltas.",
+ "facts": [
+  "Jogos (uma volta)",
+  "Jornadas",
+  "Jogos por jornada",
+  "Jogos (casa e fora)",
+  "Jogos (eliminatórias)",
+  "Rondas das eliminatórias"
+ ],
+ "cta_h2": "Cria o calendário com as tuas equipas",
+ "cta_p": "A ferramenta «Gerador de Calendários» abre com {n} equipas preparadas. Introduz os nomes, baralha a ordem se quiseres e ativa casa e fora. Depois imprime, copia ou partilha uma ligação. Grátis, sem registo.",
+ "cta_league": "Criar calendário da liga",
+ "cta_ko": "Criar quadro de eliminatórias",
+ "sched_h2": "Calendário de {n} equipas (uma volta)",
+ "sched_p": "O método circular faz cada equipa defrontar cada adversário uma vez, alternando casa e fora entre jornadas. Para duas voltas, repete a ordem na segunda volta e troca a equipa visitada com a visitante: {w2} jornadas e {dm} jogos.",
+ "bye_h2": "Número ímpar de equipas: a folga",
+ "bye_p": "Como {n} é ímpar, uma equipa não joga em cada jornada. Por isso, a liga tem {w} jornadas e cada equipa folga exatamente uma vez por época. Durante a época, as equipas podem ter números diferentes de jogos disputados; tem isso em conta ao comparar a classificação.",
+ "ko_h2": "Eliminatórias para {n} equipas",
+ "ko_p_pow": "{n} é uma potência de dois, pelo que não são necessárias passagens sem jogar: {kor} rondas e {kom} jogos no total. Cada jogo elimina uma equipa; todas, exceto a campeã, perdem exatamente uma vez.",
+ "ko_p_bye": "O quadro é completado até {p}, a menor potência de dois suficiente. Passagem sem jogar na primeira ronda: {byt}. As restantes {fr} equipas disputam essa ronda. No total, {kor} rondas e {kom} jogos; cada jogo elimina uma equipa.",
+ "ko_round_row": "{name}: {k} jogos",
+ "ko_round_row_one": "{name}: {k} jogo",
+ "groups_h2": "Divisão em grupos",
+ "groups_p": "Se uma liga com {n} equipas demorar demasiado, divide as equipas em grupos e apura as duas primeiras de cada grupo para as eliminatórias:",
+ "group_row": "{g} grupos de {s} equipas: {gm} jogos de grupos, seguidos de eliminatórias com {q} equipas ({qm} jogos)",
+ "table_h2": "Classificação",
+ "table_p": "O mais comum é atribuir 3 pontos por vitória, 1 por empate e 0 por derrota. Em igualdade pontual, compara primeiro a diferença de golos, depois os golos marcados e, por fim, o confronto direto.",
+ "faq_h2": "Perguntas frequentes",
+ "faq_weeks_even": "{w} jornadas a uma volta e {w2} com casa e fora; {pwg} por jornada.",
+ "faq_weeks_odd": "{w} jornadas a uma volta e {w2} com casa e fora. Como o número de equipas é ímpar, uma folga em cada jornada. Jogos por jornada: {pwg}.",
+ "faq_ko_pow": "Não são necessárias passagens sem jogar, pois o número de equipas é uma potência de dois.",
+ "faq_ko_bye": "Passagem direta à segunda ronda, sem jogar a primeira: {byt}.",
+ "app_h2": "Regista também os resultados",
+ "app_p": "A aplicação TurnuVolt cria o calendário, atualiza a classificação quando introduzes os resultados e coloca a campeã no pódio. {games} desportos e jogos, do futebol ao xadrez e do FIFA ao ténis de mesa. Sem anúncios nem conta.",
+ "app_btn": "Descobre o TurnuVolt",
+ "others_h2": "Outros números de equipas",
+ "lang": "Idioma",
+ "faq": [
+  [
+   "Quantos jogos tem uma liga de {n} equipas a uma volta?",
+   "A uma volta, são {m} jogos ({n} × {n1} ÷ 2). Casa e fora duplica o número para {dm} jogos."
+  ],
+  [
+   "Quantas jornadas tem uma liga com {n} equipas?",
+   ""
+  ],
+  [
+   "Quantas rondas têm as eliminatórias com {n} equipas?",
+   "{kor} rondas e {kom} jogos no total."
+  ],
+  [
+   "Como criar o calendário com os nomes das minhas equipas?",
+   "Carrega em «Criar calendário da liga» para abrir a ferramenta «Gerador de Calendários» com {n} equipas. Introduz os nomes, baralha se quiseres e ativa casa e fora. Depois imprime, copia ou partilha a ligação."
+  ]
+ ],
+ "table_link": "Tabela classificativa",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} equipa",
+   "many": "{x} equipas"
+  },
+  "game": {
+   "one": "{x} jogo",
+   "many": "{x} jogos"
+  }
+ }
+}

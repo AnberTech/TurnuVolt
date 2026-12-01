@@ -1,0 +1,65 @@
+{
+ "slug": "menetrend-{n}-csapat",
+ "name": "Menetrend {n} csapatnak",
+ "title": "{n} csapatos menetrend: {w} forduló, {m} mérkőzés",
+ "desc": "Ingyenes menetrend {n} csapatnak: {w} forduló, {m} mérkőzés, fordulónként {pw} meccs. Oda-vissza: {dm} mérkőzés. Kieséses ág, nyomtatás és megosztás.",
+ "h1": "Egykörös bajnoki menetrend {n} csapatnak",
+ "lead_even": "Az egykörös, {n} csapatos bajnokságban minden csapat egyszer játszik a többi {n1} csapattal: {w} forduló, összesen {m} mérkőzés, fordulónként {pw} meccs. Alább megtalálod a teljes menetrendet, a kieséses ágrajzot és az oda-visszavágós rendszer számait. Add meg a saját csapatneveidet, és pillanatok alatt kész a menetrend.",
+ "lead_odd": "Az egykörös, {n} csapatos bajnokságban minden csapat egyszer játszik a többi {n1} csapattal. Páratlan létszámnál fordulónként egy csapat szabadnapos. Így {w} forduló szükséges: összesen {m} mérkőzés, fordulónként {pw} meccs. Alább látható a menetrend, a kieséses ágrajz és az oda-visszavágós rendszer számítása.",
+ "facts": [
+  "Mérkőzések (egy kör)",
+  "Fordulók",
+  "Mérkőzések fordulónként",
+  "Mérkőzések (oda-vissza)",
+  "Kieséses mérkőzések",
+  "Kieséses fordulók"
+ ],
+ "cta_h2": "Készíts menetrendet a saját csapataiddal",
+ "cta_p": "A „Sorsolásgenerátor” {n} csapattal nyílik meg. Írd be a neveket, keverd meg a sorrendet, ha szeretnéd, és kapcsold be az oda-visszavágókat. Ezután nyomtass, másolj vagy oszd meg a hivatkozást. Ingyenes, regisztráció nélkül.",
+ "cta_league": "Bajnoki menetrend készítése",
+ "cta_ko": "Kieséses ágrajz készítése",
+ "sched_h2": "{n} csapat bajnoki menetrendje (egy kör)",
+ "sched_p": "A körmódszerrel minden csapat egyszer találkozik minden ellenfelével, a hazai és vendégszerep fordulónként váltakozik. Oda-visszavágónál a második kör sorrendje azonos, de a pályaválasztás megfordul: {w2} forduló és {dm} mérkőzés.",
+ "bye_h2": "Páratlan csapatszám: szabadnap",
+ "bye_p": "{n} páratlan szám, ezért minden fordulóban egy csapat pihen. A bajnokság így {w} fordulós, és minden csapat pontosan egyszer szabadnapos. Idény közben eltérhet a lejátszott mérkőzések száma; ezt vedd figyelembe a tabella összehasonlításakor.",
+ "ko_h2": "Egyenes kiesés {n} csapattal",
+ "ko_p_pow": "{n} a kettő hatványa, így nincs játék nélküli továbbjutás: {kor} forduló és összesen {kom} mérkőzés. Minden meccsen kiesik egy csapat; a bajnok kivételével mindenki pontosan egyszer veszít.",
+ "ko_p_bye": "Az ágrajz mérete {p}, a legkisebb megfelelő kettőhatvány. Az első fordulóban {byes} csapat játék nélkül jut tovább, {fr} csapat pedig pályára lép. Összesen {kor} forduló és {kom} mérkőzés; meccsenként egy csapat esik ki.",
+ "ko_round_row": "{name}: {k} mérkőzés",
+ "ko_round_row_one": "{name}: {k} mérkőzés",
+ "groups_h2": "Csoportokra bontás",
+ "groups_p": "Ha egy {n} csapatos közös bajnokság túl hosszú, oszd a csapatokat csoportokra, és minden csoport első két helyezettjét vidd az egyenes kieséses szakaszba:",
+ "group_row": "{g} csoport, egyenként {s} csapattal: {gm} csoportmérkőzés, majd {q} csapatos kieséses szakasz ({qm} mérkőzés)",
+ "table_h2": "Tabella",
+ "table_p": "Általában a győzelem 3, a döntetlen 1, a vereség 0 pontot ér. Pontegyenlőségnél először a gólkülönbség, majd a szerzett gólok, végül az egymás elleni eredmények döntenek.",
+ "faq_h2": "Gyakori kérdések",
+ "faq_weeks_even": "Egy körben {w} forduló, oda-visszavágókkal {w2}; fordulónként {pw} mérkőzés.",
+ "faq_weeks_odd": "Egy körben {w} forduló, oda-visszavágókkal {w2}. A páratlan csapatszám miatt fordulónként egy csapat szabadnapos, és {pw} mérkőzés van.",
+ "faq_ko_pow": "Nem kell játék nélküli továbbjutás, mert a csapatszám a kettő hatványa.",
+ "faq_ko_bye": "Az első fordulóban {byes} csapat játék nélkül jut a második fordulóba.",
+ "app_h2": "Az eredményeket is vezesd",
+ "app_p": "A TurnuVolt alkalmazás elkészíti a menetrendet, az eredmények beírásakor frissíti a tabellát, és dobogóra állítja a bajnokot. {games} sport és játék a focitól a sakkig, a FIFA-tól az asztaliteniszig. Reklám és fiók nélkül.",
+ "app_btn": "Nézd meg a TurnuVoltot",
+ "others_h2": "Más csapatszámok",
+ "lang": "Nyelv",
+ "faq": [
+  [
+   "Hány mérkőzés van egy {n} csapatos körmérkőzéses bajnokságban?",
+   "Egy körben {m} mérkőzés van ({n} × {n1} ÷ 2). Oda-visszavágókkal ez megduplázódik: {dm} mérkőzés."
+  ],
+  [
+   "Hány forduló kell {n} csapatnak?",
+   ""
+  ],
+  [
+   "Hány fordulós a {n} csapatos kieséses torna?",
+   "{kor} forduló és összesen {kom} mérkőzés."
+  ],
+  [
+   "Hogyan készítsek menetrendet a saját csapatneveimmel?",
+   "Kattints a „Bajnoki menetrend készítése” gombra. A „Sorsolásgenerátor” {n} csapattal nyílik meg. Írd be a neveket, igény szerint keverd meg a sorrendet, és kapcsold be az oda-visszavágókat. Ezután nyomtass, másolj vagy oszd meg a hivatkozást."
+  ]
+ ],
+ "table_link": "Tabella készítése",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}."
+}

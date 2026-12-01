@@ -1,0 +1,77 @@
+{
+ "slug": "program-{n}-echipe",
+ "name": "Program — echipe: {n}",
+ "title": "Program — echipe: {n}, etape: {w}, meciuri: {m}",
+ "desc": "Program gratuit. Echipe: {n}, etape: {w}, meciuri: {m}; pe etapă: {pwg}. Tur-retur: {dm}. Eliminare directă, tipărire și link.",
+ "h1": "Program fiecare cu fiecare — echipe: {n}",
+ "lead_even": "Într-un campionat într-un singur tur, fiecare echipă joacă o dată cu fiecare adversar. Echipe: {n}, adversari pentru fiecare: {n1}. Etape: {w}, meciuri în total: {m}; pe etapă: {pwg}. Mai jos găsești programul complet, tabloul eliminatoriu și calculele pentru tur-retur. Introdu numele echipelor tale pentru un program personalizat.",
+ "lead_odd": "Într-un singur tur, fiecare echipă întâlnește fiecare adversar o dată. Echipe: {n}, adversari pentru fiecare: {n1}. La un număr impar de echipe, una are etapă liberă de fiecare dată. Etape: {w}, meciuri în total: {m}; pe etapă: {pwg}. Mai jos sunt programul, tabloul eliminatoriu și calculele pentru tur-retur.",
+ "facts": [
+  "Meciuri (un singur tur)",
+  "Etape",
+  "Meciuri pe etapă",
+  "Meciuri (tur-retur)",
+  "Meciuri eliminatorii",
+  "Runde eliminatorii"
+ ],
+ "cta_h2": "Creează programul cu echipele tale",
+ "cta_p": "Instrumentul „Generator de programe de meciuri” se deschide cu lista pregătită. Număr de echipe: {n}. Introdu numele, amestecă ordinea dacă dorești și activează tur-retur. Apoi tipărește, copiază sau distribuie un link. Gratuit, fără cont.",
+ "cta_league": "Creează programul ligii",
+ "cta_ko": "Creează tabloul eliminatoriu",
+ "sched_h2": "Programul ligii — echipe: {n} (un singur tur)",
+ "sched_p": "Metoda cercului: fiecare echipă joacă o dată cu fiecare adversar, alternând rolul de gazdă și oaspete între etape. Pentru retur, păstrează ordinea și inversează gazdele cu oaspeții. Tur-retur — etape: {w2}, meciuri: {dm}.",
+ "bye_h2": "Număr impar de echipe: etapa liberă",
+ "bye_p": "Numărul {n} este impar, deci o echipă stă în fiecare etapă. Număr de etape: {w}; fiecare echipă are exact o etapă liberă pe sezon. Pe parcurs, echipele pot avea un număr diferit de meciuri jucate; ține cont de asta când compari clasamentul.",
+ "ko_h2": "Eliminare directă — echipe: {n}",
+ "ko_p_pow": "Numărul {n} este o putere a lui doi, deci nu este nevoie de calificări fără joc. Runde: {kor}, meciuri în total: {kom}. Fiecare meci elimină o echipă; toate, în afară de campioană, pierd exact o dată.",
+ "ko_p_bye": "Tabloul este completat până la {p}, cea mai mică putere a lui doi suficientă. Calificare fără joc în prima rundă: {byt}. Echipe care joacă în prima rundă: {fr}. Runde: {kor}, meciuri în total: {kom}; la fiecare meci este eliminată o echipă.",
+ "ko_round_row": "{name} — meciuri: {k}",
+ "ko_round_row_one": "{name} — meciuri: {k}",
+ "groups_h2": "Împărțirea în grupe",
+ "groups_p": "Dacă o singură ligă durează prea mult, împarte echipele în grupe. Număr de echipe: {n}. Primele două din fiecare grupă merg în faza eliminatorie:",
+ "group_row": "Grupe: {g}; echipe în fiecare: {s}; meciuri în grupe: {gm}. Apoi eliminare directă — echipe: {q}, meciuri: {qm}.",
+ "table_h2": "Clasament",
+ "table_p": "De obicei se acordă 3 puncte pentru victorie, 1 pentru egal și 0 pentru înfrângere. La egalitate de puncte, compară mai întâi golaverajul, apoi golurile marcate, apoi rezultatele directe.",
+ "faq_h2": "Întrebări frecvente",
+ "faq_weeks_even": "Un singur tur — etape: {w}; tur-retur — etape: {w2}. Pe etapă: {pwg}.",
+ "faq_weeks_odd": "Un singur tur — etape: {w}; tur-retur — etape: {w2}. Fiind un număr impar de echipe, una are etapă liberă de fiecare dată. Pe etapă: {pwg}.",
+ "faq_ko_pow": "Nu sunt necesare calificări fără joc: numărul echipelor este o putere a lui doi.",
+ "faq_ko_bye": "Calificare directă în runda a doua: {byt}.",
+ "app_h2": "Păstrează și rezultatele",
+ "app_p": "Aplicația TurnuVolt creează programul, actualizează clasamentul când introduci scorurile și pune campioana pe podium. Sporturi și jocuri: {games}, de la fotbal la șah și de la FIFA la tenis de masă. Fără reclame și fără cont.",
+ "app_btn": "Descoperă TurnuVolt",
+ "others_h2": "Alte numere de echipe",
+ "lang": "Limbă",
+ "faq": [
+  [
+   "Câte meciuri are un campionat fiecare cu fiecare? Echipe: {n}.",
+   "Un singur tur — meciuri: {m} ({n} × {n1} ÷ 2). Tur-retur dublează numărul: {dm}."
+  ],
+  [
+   "Câte etape are o ligă? Echipe: {n}.",
+   ""
+  ],
+  [
+   "Câte runde are un turneu eliminatoriu? Echipe: {n}.",
+   "Runde: {kor}, meciuri în total: {kom}."
+  ],
+  [
+   "Cum fac programul cu numele echipelor mele?",
+   "Apasă „Creează programul ligii”. Se deschide „Generator de programe de meciuri”; număr de echipe: {n}. Introdu numele, amestecă ordinea dacă dorești și activează tur-retur. Apoi tipărește, copiază sau distribuie prin link."
+  ]
+ ],
+ "table_link": "Cum faci un clasament",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} echipă",
+   "few": "{x} echipe",
+   "many": "{x} de echipe"
+  },
+  "game": {
+   "one": "{x} meci",
+   "few": "{x} meciuri",
+   "many": "{x} de meciuri"
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "slug": "terminarz-{n}-druzyn",
+ "name": "Terminarz — drużyny: {n}",
+ "title": "Terminarz — drużyny: {n}, kolejki: {w}, mecze: {m}",
+ "desc": "Darmowy terminarz. Drużyny: {n}, kolejki: {w}, mecze: {m}; na kolejkę: {pwg}. Z rewanżami: {dm}. System pucharowy, druk i link.",
+ "h1": "Terminarz każdy z każdym — drużyny: {n}",
+ "lead_even": "W jednej rundzie każdy gra z każdym raz. Liczba drużyn: {n}, rywali każdej z nich: {n1}. Kolejki: {w}, mecze łącznie: {m}; na kolejkę: {pwg}. Poniżej znajdziesz pełny terminarz, drabinkę pucharową i obliczenia dla meczów z rewanżami. Wpisz nazwy swoich drużyn, aby od razu otrzymać własny plan.",
+ "lead_odd": "W jednej rundzie każdy gra z każdym raz. Liczba drużyn: {n}, rywali każdej z nich: {n1}. Przy nieparzystej liczbie drużyn w każdej kolejce jedna pauzuje. Kolejki: {w}, mecze łącznie: {m}; na kolejkę: {pwg}. Poniżej znajdziesz terminarz, drabinkę pucharową i obliczenia dla meczów z rewanżami.",
+ "facts": [
+  "Mecze (jedna runda)",
+  "Kolejki",
+  "Mecze na kolejkę",
+  "Mecze (z rewanżami)",
+  "Mecze pucharowe",
+  "Rundy pucharowe"
+ ],
+ "cta_h2": "Ułóż terminarz dla swoich drużyn",
+ "cta_p": "„Generator terminarza” otworzy się z gotową listą. Liczba drużyn: {n}. Wpisz nazwy, w razie potrzeby wylosuj kolejność i włącz rewanże. Wydrukuj, skopiuj lub udostępnij link. Bezpłatnie, bez rejestracji.",
+ "cta_league": "Utwórz terminarz ligi",
+ "cta_ko": "Utwórz drabinkę pucharową",
+ "sched_h2": "Terminarz ligi — drużyny: {n} (jedna runda)",
+ "sched_p": "Metoda kołowa: każda drużyna gra z każdym rywalem raz, a rola gospodarza i gościa zmienia się między kolejkami. W rundzie rewanżowej zachowaj kolejność i zamień gospodarzy z gośćmi. Z rewanżami kolejki: {w2}, mecze: {dm}.",
+ "bye_h2": "Nieparzysta liczba drużyn: pauza",
+ "bye_p": "Liczba {n} jest nieparzysta, więc w każdej kolejce jedna drużyna pauzuje. Liczba kolejek: {w}; każda drużyna pauzuje dokładnie raz w sezonie. W trakcie sezonu zespoły mogą mieć różną liczbę rozegranych meczów — uwzględnij to przy porównywaniu miejsc w tabeli.",
+ "ko_h2": "System pucharowy — drużyny: {n}",
+ "ko_p_pow": "Liczba {n} jest potęgą dwójki, więc wolne losy nie są potrzebne. Rundy: {kor}, mecze łącznie: {kom}. W każdym meczu odpada jedna drużyna; wszyscy poza mistrzem przegrywają dokładnie raz.",
+ "ko_p_bye": "Rozmiar drabinki: {p}, czyli najbliższa odpowiednia potęga dwójki. Wolny los w pierwszej rundzie: {byt}; awans bez gry. Drużyny grające w pierwszej rundzie: {fr}. Rundy: {kor}, mecze łącznie: {kom}. W każdym meczu odpada jedna drużyna.",
+ "ko_round_row": "{name} — mecze: {k}",
+ "ko_round_row_one": "{name} — mecze: {k}",
+ "groups_h2": "Podział na grupy",
+ "groups_p": "Jeśli wspólna liga trwa zbyt długo, podziel uczestników na grupy. Liczba drużyn: {n}. Dwie najlepsze drużyny z każdej grupy awansują do fazy pucharowej:",
+ "group_row": "Grupy: {g}; drużyny w grupie: {s}; mecze grupowe: {gm}. Potem faza pucharowa — drużyny: {q}, mecze: {qm}.",
+ "table_h2": "Tabela ligowa",
+ "table_p": "Najczęściej za zwycięstwo przyznaje się 3 punkty, za remis 1, a za porażkę 0. Przy równej liczbie punktów porównaj najpierw różnicę bramek, potem bramki strzelone, a następnie bezpośrednie spotkania.",
+ "faq_h2": "Najczęstsze pytania",
+ "faq_weeks_even": "Jedna runda — kolejki: {w}; mecz i rewanż — kolejki: {w2}. Na kolejkę: {pwg}.",
+ "faq_weeks_odd": "Jedna runda — kolejki: {w}; mecz i rewanż — kolejki: {w2}. Przy nieparzystej liczbie drużyn jedna pauzuje w każdej kolejce. Na kolejkę: {pwg}.",
+ "faq_ko_pow": "Wolne losy nie są potrzebne, bo liczba drużyn jest potęgą dwójki.",
+ "faq_ko_bye": "Wolny los w pierwszej rundzie: {byt}; awans od razu do drugiej rundy.",
+ "app_h2": "Zapisuj także wyniki",
+ "app_p": "Aplikacja TurnuVolt tworzy terminarz, aktualizuje tabelę po wpisaniu wyników i pokazuje mistrza na podium. Liczba sportów i gier: {games}, od piłki nożnej po szachy, od FIFA po tenis stołowy. Bez reklam i konta.",
+ "app_btn": "Zobacz TurnuVolt",
+ "others_h2": "Inna liczba drużyn",
+ "lang": "Język",
+ "faq": [
+  [
+   "Ile meczów jest w lidze każdy z każdym? Drużyny: {n}.",
+   "W jednej rundzie liczba meczów: {m} ({n} × {n1} ÷ 2). Mecz i rewanż podwajają tę liczbę: {dm}."
+  ],
+  [
+   "Ile kolejek trwa liga? Drużyny: {n}.",
+   ""
+  ],
+  [
+   "Ile rund ma system pucharowy? Drużyny: {n}.",
+   "Rundy: {kor}, mecze łącznie: {kom}."
+  ],
+  [
+   "Jak ułożyć terminarz z nazwami swoich drużyn?",
+   "Kliknij „Utwórz terminarz ligi”. Otworzy się „Generator terminarza”; liczba drużyn: {n}. Wpisz nazwy, opcjonalnie wylosuj kolejność i włącz rewanże. Potem wydrukuj, skopiuj lub udostępnij link."
+  ]
+ ],
+ "table_link": "Jak zrobić tabelę ligową",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} drużyna",
+   "few": "{x} drużyny",
+   "many": "{x} drużyn"
+  },
+  "game": {
+   "one": "{x} mecz",
+   "few": "{x} mecze",
+   "many": "{x} meczów"
+  }
+ }
+}

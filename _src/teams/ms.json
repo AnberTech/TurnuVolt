@@ -1,0 +1,65 @@
+{
+ "slug": "jadual-{n}-pasukan",
+ "name": "Jadual {n} pasukan",
+ "title": "Jadual {n} pasukan: {w} pusingan, {m} perlawanan",
+ "desc": "Jadual percuma untuk {n} pasukan: {w} pusingan, {m} perlawanan, {pw} setiap pusingan. Dua pertemuan: {dm}. Kalah mati, cetak dan kongsi.",
+ "h1": "Jadual liga satu pusingan untuk {n} pasukan",
+ "lead_even": "Dalam liga satu pusingan dengan {n} pasukan, setiap pasukan bertemu {n1} lawan sekali: {w} pusingan, {m} perlawanan keseluruhan dan {pw} perlawanan setiap pusingan. Di bawah ialah jadual lengkap, carta kalah mati dan kiraan untuk dua pertemuan. Masukkan nama pasukan sendiri untuk menyediakan jadual dalam beberapa saat.",
+ "lead_odd": "Dalam liga satu pusingan dengan {n} pasukan, setiap pasukan bertemu {n1} lawan sekali. Oleh sebab bilangannya ganjil, satu pasukan mendapat bye setiap pusingan. Jadi liga memerlukan {w} pusingan: {m} perlawanan keseluruhan, {pw} setiap pusingan. Di bawah ialah jadual, carta kalah mati dan kiraan untuk dua pertemuan.",
+ "facts": [
+  "Perlawanan (satu pertemuan)",
+  "Pusingan",
+  "Perlawanan setiap pusingan",
+  "Perlawanan (dua pertemuan)",
+  "Perlawanan kalah mati",
+  "Pusingan kalah mati"
+ ],
+ "cta_h2": "Bina jadual dengan pasukan sendiri",
+ "cta_p": "Alat “Penjana Jadual Perlawanan” dibuka dengan {n} pasukan tersedia. Masukkan nama, rawakkan susunan jika mahu dan aktifkan tuan rumah dan tempat lawan. Kemudian cetak, salin atau kongsi pautan. Percuma, tanpa pendaftaran.",
+ "cta_league": "Bina jadual liga",
+ "cta_ko": "Bina carta kalah mati",
+ "sched_h2": "Jadual liga {n} pasukan (satu pertemuan)",
+ "sched_p": "Menggunakan kaedah bulatan: setiap pasukan bertemu setiap lawan sekali, dengan giliran tuan rumah dan tempat lawan berselang antara pusingan. Untuk dua pertemuan, ulang susunan yang sama dengan menukar tuan rumah dan pelawat: {w2} pusingan dan {dm} perlawanan.",
+ "bye_h2": "Bilangan pasukan ganjil: bye",
+ "bye_p": "Oleh sebab {n} ialah nombor ganjil, satu pasukan tidak bermain setiap pusingan. Maka liga mempunyai {w} pusingan dan setiap pasukan mendapat tepat satu bye sepanjang musim. Pada pertengahan musim, jumlah perlawanan yang sudah dimainkan mungkin berbeza; ambil kira perkara ini ketika membandingkan kedudukan.",
+ "ko_h2": "Carta kalah mati {n} pasukan",
+ "ko_p_pow": "{n} ialah kuasa bagi nombor 2, jadi bye tidak diperlukan: {kor} pusingan dan {kom} perlawanan keseluruhan. Satu pasukan tersingkir dalam setiap perlawanan; semua kecuali juara kalah tepat sekali.",
+ "ko_p_bye": "Carta dilengkapkan hingga {p}, kuasa bagi nombor 2 terkecil yang mencukupi. Pada pusingan pertama, {byes} pasukan mendapat bye dan terus mara, manakala {fr} pasukan bermain. Jumlahnya {kor} pusingan dan {kom} perlawanan; satu pasukan tersingkir setiap perlawanan.",
+ "ko_round_row": "{name}: {k} perlawanan",
+ "ko_round_row_one": "{name}: {k} perlawanan",
+ "groups_h2": "Bahagikan kepada kumpulan",
+ "groups_p": "Jika satu liga dengan {n} pasukan mengambil masa terlalu lama, bahagikan pasukan kepada kumpulan dan hantar dua pasukan teratas setiap kumpulan ke peringkat kalah mati:",
+ "group_row": "{g} kumpulan dengan {s} pasukan setiap satu: {gm} perlawanan kumpulan, kemudian kalah mati {q} pasukan ({qm} perlawanan)",
+ "table_h2": "Kedudukan liga",
+ "table_p": "Sistem biasa memberi 3 mata untuk menang, 1 untuk seri dan 0 untuk kalah. Jika mata sama, bandingkan perbezaan gol, kemudian jumlah gol dijaringkan dan seterusnya keputusan pertemuan sesama sendiri.",
+ "faq_h2": "Soalan lazim",
+ "faq_weeks_even": "{w} pusingan untuk satu pertemuan dan {w2} untuk dua pertemuan, dengan {pw} perlawanan setiap pusingan.",
+ "faq_weeks_odd": "{w} pusingan untuk satu pertemuan dan {w2} untuk dua pertemuan. Bilangan pasukan ganjil menyebabkan satu pasukan mendapat bye setiap pusingan, dengan {pw} perlawanan dimainkan.",
+ "faq_ko_pow": "Bye tidak diperlukan kerana bilangan pasukan ialah kuasa bagi nombor 2.",
+ "faq_ko_bye": "Pada pusingan pertama, {byes} pasukan mendapat bye dan terus mara ke pusingan kedua.",
+ "app_h2": "Simpan keputusan juga",
+ "app_p": "Aplikasi TurnuVolt membina jadual, mengemas kini kedudukan apabila skor dimasukkan dan meletakkan juara di podium. {games} sukan dan permainan, daripada bola sepak hingga catur dan FIFA hingga pingpong. Tiada iklan, tiada akaun.",
+ "app_btn": "Lihat TurnuVolt",
+ "others_h2": "Bilangan pasukan lain",
+ "lang": "Bahasa",
+ "faq": [
+  [
+   "Berapa perlawanan dalam liga satu pertemuan dengan {n} pasukan?",
+   "Satu pertemuan menghasilkan {m} perlawanan ({n} × {n1} ÷ 2). Tuan rumah dan tempat lawan menggandakan jumlahnya kepada {dm} perlawanan."
+  ],
+  [
+   "Berapa pusingan untuk liga {n} pasukan?",
+   ""
+  ],
+  [
+   "Berapa pusingan kalah mati dengan {n} pasukan?",
+   "{kor} pusingan dan {kom} perlawanan keseluruhan."
+  ],
+  [
+   "Bagaimana hendak membuat jadual dengan nama pasukan sendiri?",
+   "Tekan “Bina jadual liga” untuk membuka “Penjana Jadual Perlawanan” dengan {n} pasukan. Masukkan nama, rawakkan jika mahu dan aktifkan tuan rumah dan tempat lawan. Kemudian cetak, salin atau kongsi pautan."
+  ]
+ ],
+ "table_link": "Cara buat jadual kedudukan liga",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}."
+}

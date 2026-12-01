@@ -1,0 +1,75 @@
+{
+ "slug": "spelschema-{n}-lag",
+ "name": "Spelschema för {n} lag",
+ "title": "Spelschema för {n} lag: {w} omgångar, {m} matcher",
+ "desc": "Gratis spelschema för {n} lag: {w} omgångar, {m} matcher och {pwg} per omgång. Hemma och borta: {dm} matcher. Utslagsspel, utskrift och delning.",
+ "h1": "Spelschema för {n} lag i enkelserie",
+ "lead_even": "I en enkelserie med {n} lag möter varje lag de andra {n1} en gång: {w} omgångar, totalt {m} matcher och {pwg} per omgång. Nedan finns hela schemat, utslagsträdet och siffrorna för dubbelserie. Skriv in dina lagnamn för att få ett eget schema på några sekunder.",
+ "lead_odd": "I en enkelserie med {n} lag möter varje lag de andra {n1} en gång. Med ett udda antal lag står ett lag över varje omgång. Därför blir det {w} omgångar: totalt {m} matcher och {pwg} per omgång. Nedan finns schemat, utslagsträdet och siffrorna för dubbelserie.",
+ "facts": [
+  "Matcher (enkelserie)",
+  "Omgångar",
+  "Matcher per omgång",
+  "Matcher (hemma och borta)",
+  "Matcher (utslagsspel)",
+  "Utslagsomgångar"
+ ],
+ "cta_h2": "Skapa schemat med dina egna lag",
+ "cta_p": "Verktyget ”Spelschemagenerator” öppnas med {n} lag. Skriv in namnen, blanda ordningen om du vill och slå på hemma och borta. Skriv ut, kopiera eller dela en länk. Gratis, utan registrering.",
+ "cta_league": "Skapa serieschema",
+ "cta_ko": "Skapa utslagsträd",
+ "sched_h2": "Serieschema för {n} lag (enkelserie)",
+ "sched_p": "Skapat med cirkelmetoden: varje lag möter varje motståndare en gång, och hemma- och bortaplan växlar mellan omgångarna. I dubbelserie spelas andra halvan i samma ordning med ombytt hemmaplan: {w2} omgångar och {dm} matcher.",
+ "bye_h2": "Udda antal lag: stå över en omgång",
+ "bye_p": "Eftersom {n} är udda spelar ett lag inte i varje omgång. Därför pågår serien i {w} omgångar och varje lag står över exakt en gång under säsongen. Under säsongen kan lagen ha spelat olika många matcher; tänk på det när du jämför tabellen.",
+ "ko_h2": "Utslagsturnering med {n} lag",
+ "ko_p_pow": "{n} är en tvåpotens, så ingen behöver gå vidare utan match: {kor} omgångar och totalt {kom} matcher. Ett lag slås ut per match; alla utom mästaren förlorar exakt en gång.",
+ "ko_p_bye": "Trädet fylls upp till {p}, den minsta tvåpotens som räcker. I första omgången går {byt} vidare utan match, medan {fr} lag spelar. Totalt {kor} omgångar och {kom} matcher; ett lag slås ut i varje match.",
+ "ko_round_row": "{name}: {k} matcher",
+ "ko_round_row_one": "{name}: {k} match",
+ "groups_h2": "Dela in i grupper",
+ "groups_p": "Om en gemensam serie med {n} lag tar för lång tid kan du dela in lagen i grupper och låta de två bästa i varje grupp gå vidare till utslagsspel:",
+ "group_row": "{g} grupper med {s} lag: {gm} gruppmatcher, sedan utslagsspel med {q} lag ({qm} matcher)",
+ "table_h2": "Serietabell",
+ "table_p": "Vanligtvis ger vinst 3 poäng, oavgjort 1 och förlust 0. Vid lika poäng jämförs först målskillnad, sedan gjorda mål och därefter inbördes möten.",
+ "faq_h2": "Vanliga frågor",
+ "faq_weeks_even": "{w} omgångar i enkelserie och {w2} med hemma och borta; {pwg} per omgång.",
+ "faq_weeks_odd": "{w} omgångar i enkelserie och {w2} med hemma och borta. Eftersom antalet lag är udda står ett lag över varje omgång; det spelas {pwg} per omgång.",
+ "faq_ko_pow": "Ingen behöver gå vidare utan match eftersom antalet lag är en tvåpotens.",
+ "faq_ko_bye": "I första omgången går {byt} direkt vidare till andra omgången.",
+ "app_h2": "Håll också koll på resultaten",
+ "app_p": "TurnuVolt-appen skapar schemat, uppdaterar tabellen när du skriver in resultat och placerar mästaren på prispallen. {games} sporter och spel, från fotboll till schack och FIFA till bordtennis. Ingen reklam, inget konto.",
+ "app_btn": "Se TurnuVolt",
+ "others_h2": "Andra antal lag",
+ "lang": "Språk",
+ "faq": [
+  [
+   "Hur många matcher har en enkelserie med {n} lag?",
+   "En enkelserie har {m} matcher ({n} × {n1} ÷ 2). Hemma och borta fördubblar antalet till {dm} matcher."
+  ],
+  [
+   "Hur många omgångar tar en serie med {n} lag?",
+   ""
+  ],
+  [
+   "Hur många omgångar har en utslagsturnering med {n} lag?",
+   "{kor} omgångar och totalt {kom} matcher."
+  ],
+  [
+   "Hur skapar jag schemat med mina egna lagnamn?",
+   "Tryck på ”Skapa serieschema”, så öppnas ”Spelschemagenerator” med {n} lag. Skriv in namnen, blanda ordningen om du vill och slå på hemma och borta. Skriv ut, kopiera eller dela via en länk."
+  ]
+ ],
+ "table_link": "Så gör du en serietabell",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} lag",
+   "many": "{x} lag"
+  },
+  "game": {
+   "one": "{x} match",
+   "many": "{x} matcher"
+  }
+ }
+}

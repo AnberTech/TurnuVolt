@@ -1,0 +1,77 @@
+{
+ "slug": "rozpis-{n}-tymu",
+ "name": "Rozpis — týmy: {n}",
+ "title": "Rozpis — týmy: {n}, kola: {w}, zápasy: {m}",
+ "desc": "Rozpis zdarma. Týmy: {n}, kola: {w}, zápasy: {m}; na kolo: {pwg}. S odvetami: {dm}. Vyřazovací systém, tisk a sdílení.",
+ "h1": "Rozpis každý s každým — týmy: {n}",
+ "lead_even": "V jednokolové soutěži hraje každý s každým jednou. Počet týmů: {n}, soupeři každého týmu: {n1}. Kola: {w}, zápasy celkem: {m}; na kolo: {pwg}. Níže najdete celý rozpis, vyřazovací pavouk i počty pro soutěž s odvetami. Stačí zadat názvy vlastních týmů.",
+ "lead_odd": "V jednokolové soutěži hraje každý s každým jednou. Počet týmů: {n}, soupeři každého týmu: {n1}. Při lichém počtu týmů má v každém kole jeden tým volný los. Kola: {w}, zápasy celkem: {m}; na kolo: {pwg}. Níže je rozpis, vyřazovací pavouk i počty pro soutěž s odvetami.",
+ "facts": [
+  "Zápasy (jednokolově)",
+  "Kola",
+  "Zápasy na kolo",
+  "Zápasy (s odvetami)",
+  "Zápasy ve vyřazovací části",
+  "Kola vyřazovací části"
+ ],
+ "cta_h2": "Vytvořte rozpis pro vlastní týmy",
+ "cta_p": "„Generátor rozpisu zápasů“ se otevře s připraveným seznamem. Počet týmů: {n}. Zadejte názvy, případně zamíchejte pořadí a zapněte odvety. Potom tiskněte, kopírujte nebo sdílejte odkaz. Zdarma, bez registrace.",
+ "cta_league": "Vytvořit ligový rozpis",
+ "cta_ko": "Vytvořit vyřazovací pavouk",
+ "sched_h2": "Ligový rozpis — týmy: {n} (jednokolově)",
+ "sched_p": "Kruhová metoda: každý tým se jednou utká s každým soupeřem, domácí a hostující role se mezi koly střídají. Při odvetách zopakujte pořadí a prohoďte domácí a hosty. S odvetami kola: {w2}, zápasy: {dm}.",
+ "bye_h2": "Lichý počet týmů: volný los",
+ "bye_p": "Číslo {n} je liché, proto v každém kole jeden tým nehraje. Počet kol: {w}; každý tým má za sezonu přesně jeden volný los. Během sezony nemusí mít všechny týmy odehráno stejně zápasů, což je třeba zohlednit při porovnávání tabulky.",
+ "ko_h2": "Vyřazovací systém — týmy: {n}",
+ "ko_p_pow": "Číslo {n} je mocninou dvojky, takže volné losy nejsou potřeba. Kola: {kor}, zápasy celkem: {kom}. Každý zápas vyřadí jeden tým; všichni kromě vítěze prohrají právě jednou.",
+ "ko_p_bye": "Velikost pavouka: {p}, tedy nejbližší vhodná mocnina dvojky. Přímý postup bez hry v prvním kole: {byt}. Týmy hrající první kolo: {fr}. Kola: {kor}, zápasy celkem: {kom}. V každém zápase jeden tým vypadne.",
+ "ko_round_row": "{name} — zápasy: {k}",
+ "ko_round_row_one": "{name} — zápasy: {k}",
+ "groups_h2": "Rozdělení do skupin",
+ "groups_p": "Pokud je společná liga příliš dlouhá, rozdělte účastníky do skupin. Počet týmů: {n}. Dva nejlepší z každé skupiny postoupí do vyřazovací části:",
+ "group_row": "Skupiny: {g}; týmy ve skupině: {s}; zápasy ve skupinách: {gm}. Poté vyřazovací část — týmy: {q}, zápasy: {qm}.",
+ "table_h2": "Ligová tabulka",
+ "table_p": "Obvykle se udělují 3 body za výhru, 1 za remízu a 0 za prohru. Při rovnosti bodů rozhoduje nejprve rozdíl skóre, pak vstřelené góly a poté vzájemné zápasy.",
+ "faq_h2": "Časté otázky",
+ "faq_weeks_even": "Jednokolově kola: {w}, s odvetami: {w2}. Na kolo: {pwg}.",
+ "faq_weeks_odd": "Jednokolově kola: {w}, s odvetami: {w2}. Při lichém počtu týmů má každý tým jednou volný los. Na kolo: {pwg}.",
+ "faq_ko_pow": "Volné losy nejsou potřeba, protože počet týmů je mocninou dvojky.",
+ "faq_ko_bye": "Přímý postup do druhého kola bez hry v prvním: {byt}.",
+ "app_h2": "Zapisujte i výsledky",
+ "app_p": "Aplikace TurnuVolt vytvoří rozpis, při zadávání výsledků aktualizuje tabulku a ukáže vítěze na stupních vítězů. Počet sportů a her: {games}, od fotbalu po šachy, od FIFA po stolní tenis. Bez reklam a bez účtu.",
+ "app_btn": "Prohlédnout TurnuVolt",
+ "others_h2": "Další počty týmů",
+ "lang": "Jazyk",
+ "faq": [
+  [
+   "Kolik zápasů má soutěž každý s každým? Týmy: {n}.",
+   "Jednokolově zápasy: {m} ({n} × {n1} ÷ 2). Doma a venku je počet dvojnásobný: {dm}."
+  ],
+  [
+   "Kolik kol má liga? Týmy: {n}.",
+   ""
+  ],
+  [
+   "Kolik kol má vyřazovací systém? Týmy: {n}.",
+   "Kola: {kor}, zápasy celkem: {kom}."
+  ],
+  [
+   "Jak vytvořit rozpis s názvy vlastních týmů?",
+   "Klikněte na „Vytvořit ligový rozpis“. Otevře se „Generátor rozpisu zápasů“; počet týmů: {n}. Zadejte názvy, případně zamíchejte pořadí a zapněte odvety. Výsledek vytiskněte, zkopírujte nebo sdílejte odkazem."
+  ]
+ ],
+ "table_link": "Jak udělat tabulku ligy",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} tým",
+   "few": "{x} týmy",
+   "many": "{x} týmů"
+  },
+  "game": {
+   "one": "{x} zápas",
+   "few": "{x} zápasy",
+   "many": "{x} zápasů"
+  }
+ }
+}

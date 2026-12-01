@@ -1,0 +1,75 @@
+{
+ "slug": "kampoppsett-{n}-lag",
+ "name": "Kampoppsett for {n} lag",
+ "title": "Kampoppsett for {n} lag: {w} runder, {m} kamper",
+ "desc": "Gratis kampoppsett for {n} lag: {w} runder, {m} kamper og {pwg} per runde. Hjemme og borte: {dm} kamper. Utslagsturnering, utskrift og deling.",
+ "h1": "Kampoppsett for {n} lag i enkel serie",
+ "lead_even": "I en enkel serie med {n} lag møter hvert lag de andre {n1} én gang: {w} runder, {m} kamper totalt og {pwg} per runde. Nedenfor finner du hele oppsettet, utslagstreet og tallene for dobbel serie. Skriv inn lagnavnene dine for å få ditt eget oppsett på sekunder.",
+ "lead_odd": "I en enkel serie med {n} lag møter hvert lag de andre {n1} én gang. Med oddetall har ett lag frirunde i hver runde. Dermed varer serien {w} runder: {m} kamper totalt og {pwg} per runde. Nedenfor finner du oppsettet, utslagstreet og tallene for dobbel serie.",
+ "facts": [
+  "Kamper (enkel serie)",
+  "Runder",
+  "Kamper per runde",
+  "Kamper (hjemme og borte)",
+  "Kamper (utslagsturnering)",
+  "Utslagsrunder"
+ ],
+ "cta_h2": "Lag oppsett med dine egne lag",
+ "cta_p": "Verktøyet «Generator for kampoppsett» åpnes med {n} lag. Skriv inn navnene, bland rekkefølgen om du vil, og slå på hjemme og borte. Skriv ut, kopier eller del en lenke. Gratis, uten registrering.",
+ "cta_league": "Lag serieoppsett",
+ "cta_ko": "Lag utslagstre",
+ "sched_h2": "Serieoppsett for {n} lag (enkel serie)",
+ "sched_p": "Laget med sirkelmetoden: hvert lag møter hver motstander én gang, og hjemme- og bortebane veksler mellom rundene. I dobbel serie spilles andre halvdel i samme rekkefølge med byttet hjemmebane: {w2} runder og {dm} kamper.",
+ "bye_h2": "Oddetall: frirunde",
+ "bye_p": "Siden {n} er et oddetall, spiller ikke ett av lagene i hver runde. Derfor varer serien {w} runder, og hvert lag har nøyaktig én frirunde i sesongen. Underveis kan lagene ha spilt ulikt antall kamper; ta hensyn til det når du sammenligner tabellen.",
+ "ko_h2": "Utslagsturnering med {n} lag",
+ "ko_p_pow": "{n} er en toerpotens, så ingen trenger å gå videre uten kamp: {kor} runder og {kom} kamper totalt. Ett lag ryker ut i hver kamp; alle unntatt mesteren taper nøyaktig én gang.",
+ "ko_p_bye": "Treet fylles opp til {p}, den minste toerpotensen som er stor nok. I første runde går {byt} videre uten kamp, mens {fr} lag spiller. Det gir {kor} runder og {kom} kamper totalt; ett lag ryker ut per kamp.",
+ "ko_round_row": "{name}: {k} kamper",
+ "ko_round_row_one": "{name}: {k} kamp",
+ "groups_h2": "Dele inn i grupper",
+ "groups_p": "Hvis én serie med {n} lag tar for lang tid, kan du dele lagene i grupper og sende de to beste fra hver gruppe til utslagsspill:",
+ "group_row": "{g} grupper med {s} lag: {gm} gruppekamper, deretter utslagsspill med {q} lag ({qm} kamper)",
+ "table_h2": "Serietabell",
+ "table_p": "Vanligvis gir seier 3 poeng, uavgjort 1 og tap 0. Ved poenglikhet sammenlignes først målforskjell, så scorede mål og deretter innbyrdes oppgjør.",
+ "faq_h2": "Ofte stilte spørsmål",
+ "faq_weeks_even": "{w} runder i enkel serie og {w2} med hjemme og borte; {pwg} per runde.",
+ "faq_weeks_odd": "{w} runder i enkel serie og {w2} med hjemme og borte. Siden antallet lag er et oddetall, har ett lag frirunde hver runde; det spilles {pwg} per runde.",
+ "faq_ko_pow": "Ingen trenger å gå videre uten kamp fordi antallet lag er en toerpotens.",
+ "faq_ko_bye": "I første runde går {byt} rett videre til andre runde.",
+ "app_h2": "Ta vare på resultatene også",
+ "app_p": "TurnuVolt-appen lager oppsettet, oppdaterer tabellen når du legger inn resultater, og setter mesteren på pallen. {games} idretter og spill, fra fotball til sjakk og FIFA til bordtennis. Ingen reklame, ingen konto.",
+ "app_btn": "Se TurnuVolt",
+ "others_h2": "Andre antall lag",
+ "lang": "Språk",
+ "faq": [
+  [
+   "Hvor mange kamper er det i en enkel serie med {n} lag?",
+   "En enkel serie har {m} kamper ({n} × {n1} ÷ 2). Hjemme og borte dobler antallet til {dm} kamper."
+  ],
+  [
+   "Hvor mange runder varer en serie med {n} lag?",
+   ""
+  ],
+  [
+   "Hvor mange runder har en utslagsturnering med {n} lag?",
+   "{kor} runder og {kom} kamper totalt."
+  ],
+  [
+   "Hvordan lager jeg oppsettet med mine egne lagnavn?",
+   "Trykk på «Lag serieoppsett», så åpnes «Generator for kampoppsett» med {n} lag. Skriv inn navnene, bland rekkefølgen om du vil, og slå på hjemme og borte. Skriv ut, kopier eller del med en lenke."
+  ]
+ ],
+ "table_link": "Slik lager du en serietabell",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} lag",
+   "many": "{x} lag"
+  },
+  "game": {
+   "one": "{x} kamp",
+   "many": "{x} kamper"
+  }
+ }
+}

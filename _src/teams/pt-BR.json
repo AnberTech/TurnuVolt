@@ -1,0 +1,75 @@
+{
+ "slug": "tabela-de-jogos-{n}-times",
+ "name": "Tabela de jogos para {n} times",
+ "title": "Tabela de {n} times: {w} rodadas, {m} jogos",
+ "desc": "Tabela grátis para {n} times: {w} rodadas, {m} jogos, {pwg} por rodada. Ida e volta: {dm} jogos. Chave de mata-mata, impressão e compartilhamento.",
+ "h1": "Tabela de jogos para {n} times em turno único",
+ "lead_even": "Em pontos corridos com {n} times e turno único, cada time enfrenta os outros {n1} uma vez: {w} rodadas, {m} jogos no total e {pwg} por rodada. Abaixo estão a tabela completa, a chave de mata-mata e os números de ida e volta. Digite os nomes dos seus times para criar sua tabela em segundos.",
+ "lead_odd": "Em pontos corridos com {n} times e turno único, cada time enfrenta os outros {n1} uma vez. Como o número de times é ímpar, um fica de folga em cada rodada. Assim, são {w} rodadas: {m} jogos no total e {pwg} por rodada. Abaixo estão a tabela, a chave de mata-mata e os números de ida e volta.",
+ "facts": [
+  "Jogos (turno único)",
+  "Rodadas",
+  "Jogos por rodada",
+  "Jogos (ida e volta)",
+  "Jogos (mata-mata)",
+  "Fases do mata-mata"
+ ],
+ "cta_h2": "Monte a tabela com seus times",
+ "cta_p": "A ferramenta “Gerador de tabela de jogos” abre com {n} times prontos. Digite os nomes, embaralhe a ordem se quiser e ative ida e volta. Depois imprima, copie ou compartilhe um link. Grátis, sem cadastro.",
+ "cta_league": "Criar tabela do campeonato",
+ "cta_ko": "Criar chave de mata-mata",
+ "sched_h2": "Tabela de {n} times (turno único)",
+ "sched_p": "A tabela usa o método circular: cada time enfrenta todos os adversários uma vez, alternando os mandos entre rodadas. Na ida e volta, repita a ordem no segundo turno e inverta os mandos: {w2} rodadas e {dm} jogos.",
+ "bye_h2": "Número ímpar de times: a folga",
+ "bye_p": "Como {n} é ímpar, um time não joga em cada rodada. Por isso, o campeonato tem {w} rodadas e cada time folga exatamente uma vez na temporada. Durante a competição, os times podem ter quantidades diferentes de jogos disputados; leve isso em conta ao comparar a classificação.",
+ "ko_h2": "Chave de mata-mata para {n} times",
+ "ko_p_pow": "{n} é uma potência de dois, então não há avanços sem jogar: {kor} fases e {kom} jogos no total. Um time é eliminado por jogo; todos, exceto o campeão, perdem exatamente uma vez.",
+ "ko_p_bye": "A chave é completada até {p}, a menor potência de dois suficiente. Avanço sem jogar na primeira fase: {byt}. Outros {fr} times disputam essa fase. São {kor} fases e {kom} jogos no total, com um time eliminado por jogo.",
+ "ko_round_row": "{name}: {k} jogos",
+ "ko_round_row_one": "{name}: {k} jogo",
+ "groups_h2": "Divisão em grupos",
+ "groups_p": "Se um campeonato com {n} times ficar longo demais, divida os times em grupos e leve os dois melhores de cada grupo ao mata-mata:",
+ "group_row": "{g} grupos de {s} times: {gm} jogos na fase de grupos, depois mata-mata com {q} times ({qm} jogos)",
+ "table_h2": "Classificação",
+ "table_p": "O sistema mais comum dá 3 pontos pela vitória, 1 pelo empate e 0 pela derrota. Em caso de empate em pontos, compare primeiro o saldo de gols, depois os gols marcados e então o confronto direto.",
+ "faq_h2": "Perguntas frequentes",
+ "faq_weeks_even": "{w} rodadas no turno único e {w2} com ida e volta; {pwg} por rodada.",
+ "faq_weeks_odd": "{w} rodadas no turno único e {w2} com ida e volta. Como o número de times é ímpar, um folga em cada rodada. Jogos por rodada: {pwg}.",
+ "faq_ko_pow": "Não é preciso avançar sem jogar, pois o número de times é uma potência de dois.",
+ "faq_ko_bye": "Avanço direto para a segunda fase, sem jogar a primeira: {byt}.",
+ "app_h2": "Registre os placares também",
+ "app_p": "O app TurnuVolt monta a tabela, atualiza a classificação quando você lança os placares e coloca o campeão no pódio. {games} esportes e jogos, do futebol ao xadrez e do FIFA ao tênis de mesa. Sem anúncios, sem conta.",
+ "app_btn": "Conheça o TurnuVolt",
+ "others_h2": "Outras quantidades de times",
+ "lang": "Idioma",
+ "faq": [
+  [
+   "Quantos jogos tem um campeonato de {n} times em turno único?",
+   "No turno único, são {m} jogos ({n} × {n1} ÷ 2). Ida e volta dobra esse número para {dm} jogos."
+  ],
+  [
+   "Quantas rodadas tem um campeonato com {n} times?",
+   ""
+  ],
+  [
+   "Quantas fases tem um mata-mata com {n} times?",
+   "{kor} fases e {kom} jogos no total."
+  ],
+  [
+   "Como montar a tabela com os nomes dos meus times?",
+   "Toque em “Criar tabela do campeonato” para abrir a ferramenta “Gerador de tabela de jogos” com {n} times. Digite os nomes, embaralhe se quiser e ative ida e volta. Depois imprima, copie ou compartilhe o link."
+  ]
+ ],
+ "table_link": "Tabela de classificação",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} time",
+   "many": "{x} times"
+  },
+  "game": {
+   "one": "{x} jogo",
+   "many": "{x} jogos"
+  }
+ }
+}

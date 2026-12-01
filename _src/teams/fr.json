@@ -1,0 +1,74 @@
+{
+ "plural": {
+  "team": {
+   "one": "{x} équipe",
+   "many": "{x} équipes"
+  },
+  "game": {
+   "one": "{x} match",
+   "many": "{x} matchs"
+  }
+ },
+ "slug": "calendrier-{n}-equipes",
+ "name": "Calendrier pour {n} équipes",
+ "title": "Calendrier pour {n} équipes : {w} journées, {m} matchs",
+ "desc": "Calendrier gratuit pour {n} équipes : {w} journées, {m} matchs, {pwg} par journée ; {dm} en aller-retour. Élimination directe : {kor} tours.",
+ "h1": "Calendrier pour {n} équipes",
+ "lead_even": "Dans un championnat en matchs simples, chacune des {n} équipes affronte une fois les {n1} autres : {w} journées, {m} matchs au total, {pwg} par journée. Ci-dessous : le calendrier complet journée par journée, le tableau à élimination directe et les chiffres en aller-retour. Saisissez vos noms d'équipes pour obtenir le même calendrier en quelques secondes.",
+ "lead_odd": "Dans un championnat en matchs simples, chacune des {n} équipes affronte une fois les {n1} autres. Avec un nombre impair d'équipes, une équipe est exempte à chaque journée : le championnat dure donc {w} journées, {m} matchs au total, {pwg} par journée. Ci-dessous : le calendrier complet, le tableau à élimination directe et les chiffres en aller-retour.",
+ "facts": [
+  "matchs (simple)",
+  "journées",
+  "matchs par journée",
+  "matchs (aller-retour)",
+  "matchs (élimination directe)",
+  "tours à élimination"
+ ],
+ "cta_h2": "Créez-le avec vos équipes",
+ "cta_p": "Le générateur de calendrier s'ouvre avec {n} équipes. Saisissez les noms, faites un tirage au sort si vous voulez et activez l'aller-retour, puis imprimez, copiez ou partagez le lien. Gratuit, sans inscription.",
+ "cta_league": "Créer le calendrier",
+ "cta_ko": "Créer le tableau à élimination",
+ "sched_h2": "Calendrier pour {n} équipes (matchs simples)",
+ "sched_p": "Établi avec la méthode du cercle (round robin) : chaque équipe rencontre une fois chaque adversaire, domicile et extérieur alternent d'une journée à l'autre. En aller-retour, la seconde moitié se joue dans le même ordre en inversant domicile et extérieur : {w2} journées et {dm} matchs.",
+ "bye_h2": "Nombre impair d'équipes : l'exemption",
+ "bye_p": "Comme {n} est impair, une équipe est exempte à chaque journée. Le championnat dure donc {w} journées et chaque équipe est exempte exactement une fois. En cours de saison, toutes n'ont pas joué le même nombre de matchs ; tenez-en compte en lisant le classement.",
+ "ko_h2": "Tableau à élimination directe pour {n} équipes",
+ "ko_p_pow": "{n} est une puissance de deux : le tableau se construit sans exemption, en {kor} tours et {kom} matchs au total. Chaque match élimine une équipe.",
+ "ko_p_bye": "Le tableau est complété jusqu'à {p}, la puissance de deux suivante. Exemptées du premier tour et qualifiées directement : {byt}. {fr} équipes jouent le premier tour. Au total : {kor} tours et {kom} matchs.",
+ "ko_round_row": "{name} : {k} matchs",
+ "ko_round_row_one": "{name} : 1 match",
+ "groups_h2": "Jouer en poules",
+ "groups_p": "Si un championnat à {n} équipes est trop long, répartissez-les en poules et qualifiez les deux premiers de chaque poule pour une phase à élimination directe :",
+ "group_row": "{g} poules de {s} équipes : {gm} matchs de poule, puis élimination directe à {q} équipes ({qm} matchs)",
+ "table_h2": "Classement",
+ "table_p": "Le barème le plus courant : 3 points pour une victoire, 1 pour un nul, 0 pour une défaite. En cas d'égalité, on regarde d'abord la différence de buts, puis les buts marqués, puis les confrontations directes.",
+ "table_link": "Faire un classement",
+ "faq_h2": "Questions fréquentes",
+ "faq": [
+  [
+   "Combien de matchs dans un championnat à {n} équipes ?",
+   "En matchs simples, {m} matchs ({n} × {n1} ÷ 2). En aller-retour, le double : {dm} matchs."
+  ],
+  [
+   "Combien de journées pour un championnat à {n} équipes ?",
+   ""
+  ],
+  [
+   "Combien de tours pour une élimination directe à {n} équipes ?",
+   "{kor} tours et {kom} matchs au total."
+  ],
+  [
+   "Comment créer le calendrier avec mes noms d'équipes ?",
+   "Touchez « Créer le calendrier » sur cette page : le générateur s'ouvre avec {n} équipes. Saisissez les noms, faites un tirage si vous voulez et activez l'aller-retour. Vous pouvez ensuite l'imprimer, le copier ou le partager par lien."
+  ]
+ ],
+ "faq_weeks_even": "{w} journées en matchs simples et {w2} en aller-retour, avec {pwg} par journée.",
+ "faq_weeks_odd": "{w} journées en matchs simples et {w2} en aller-retour. Le nombre d'équipes étant impair, une équipe est exempte à chaque journée et {pwg} se jouent.",
+ "faq_ko_pow": "Aucune exemption n'est nécessaire, car le nombre d'équipes est une puissance de deux.",
+ "faq_ko_bye": "Exemptées du premier tour : {byt}.",
+ "app_h2": "Suivez aussi les scores",
+ "app_p": "L'appli TurnuVolt crée le calendrier, met le classement à jour à chaque score saisi et place le champion sur le podium. {games} sports et jeux, du football aux échecs ; sans pub ni compte.",
+ "app_btn": "Découvrir TurnuVolt",
+ "others_h2": "Autres nombres d'équipes",
+ "lang": "Langue"
+}

@@ -1,0 +1,74 @@
+{
+ "plural": {
+  "team": {
+   "one": "{x} Mannschaft",
+   "many": "{x} Mannschaften"
+  },
+  "game": {
+   "one": "{x} Spiel",
+   "many": "{x} Spiele"
+  }
+ },
+ "slug": "spielplan-{n}-mannschaften",
+ "name": "Spielplan für {n} Mannschaften",
+ "title": "Spielplan für {n} Mannschaften: {w} Spieltage, {m} Spiele",
+ "desc": "Kostenloser Spielplan für {n} Mannschaften: {w} Spieltage, {m} Spiele, {pwg} pro Spieltag; mit Rückrunde {dm}. K.-o.-System: {kor} Runden.",
+ "h1": "Spielplan für {n} Mannschaften",
+ "lead_even": "In einer einfachen Runde jeder gegen jeden spielt jede der {n} Mannschaften einmal gegen die anderen {n1}: {w} Spieltage, insgesamt {m} Spiele, {pwg} pro Spieltag. Unten stehen der komplette Spielplan, der K.-o.-Baum und die Zahlen für Hin- und Rückrunde. Mit deinen Teamnamen erstellst du denselben Plan in Sekunden.",
+ "lead_odd": "In einer einfachen Runde jeder gegen jeden spielt jede der {n} Mannschaften einmal gegen die anderen {n1}. Bei ungerader Teamzahl ist an jedem Spieltag eine Mannschaft spielfrei, daher dauert die Liga {w} Spieltage: insgesamt {m} Spiele, {pwg} pro Spieltag. Unten stehen der komplette Spielplan, der K.-o.-Baum und die Zahlen für Hin- und Rückrunde.",
+ "facts": [
+  "Spiele (einfache Runde)",
+  "Spieltage",
+  "Spiele pro Spieltag",
+  "Spiele (Hin- und Rückrunde)",
+  "Spiele (K.-o.-System)",
+  "K.-o.-Runden"
+ ],
+ "cta_h2": "Mit eigenen Mannschaften erstellen",
+ "cta_p": "Der Spielplan-Generator öffnet sich mit {n} Mannschaften. Namen eintragen, bei Bedarf auslosen und die Rückrunde einschalten, dann drucken, kopieren oder per Link teilen. Kostenlos, ohne Anmeldung.",
+ "cta_league": "Ligaspielplan erstellen",
+ "cta_ko": "K.-o.-Baum erstellen",
+ "sched_h2": "Spielplan für {n} Mannschaften (einfache Runde)",
+ "sched_p": "Erstellt mit der Kreismethode (Round Robin): Jede Mannschaft trifft einmal auf jeden Gegner, Heim- und Auswärtsspiele wechseln sich ab. Mit Rückrunde wird die zweite Hälfte in derselben Reihenfolge mit getauschtem Heimrecht gespielt: {w2} Spieltage und {dm} Spiele.",
+ "bye_h2": "Ungerade Teamzahl: spielfrei",
+ "bye_p": "Da {n} ungerade ist, hat an jedem Spieltag eine Mannschaft spielfrei. Deshalb dauert die Liga {w} Spieltage und jede Mannschaft ist genau einmal spielfrei. Zwischendurch haben nicht alle gleich viele Spiele absolviert; das beim Blick auf die Tabelle beachten.",
+ "ko_h2": "K.-o.-Baum für {n} Mannschaften",
+ "ko_p_pow": "{n} ist eine Zweierpotenz, der K.-o.-Baum braucht also keine Freilose: {kor} Runden und insgesamt {kom} Spiele. In jedem Spiel scheidet eine Mannschaft aus.",
+ "ko_p_bye": "Der K.-o.-Baum wird auf {p} aufgefüllt, die nächste Zweierpotenz. Freilose in der ersten Runde: {byt}; diese ziehen direkt in die nächste Runde ein. {fr} Mannschaften spielen die erste Runde. Insgesamt {kor} Runden und {kom} Spiele.",
+ "ko_round_row": "{name}: {k} Spiele",
+ "ko_round_row_one": "{name}: 1 Spiel",
+ "groups_h2": "In Gruppen spielen",
+ "groups_p": "Dauert eine Liga mit {n} Mannschaften zu lange, teile sie in Gruppen auf; die zwei Besten jeder Gruppe spielen im K.-o.-System weiter:",
+ "group_row": "{g} Gruppen mit je {s} Mannschaften: {gm} Gruppenspiele, danach K.-o.-Runde mit {q} Mannschaften ({qm} Spiele)",
+ "table_h2": "Tabelle",
+ "table_p": "Üblich sind 3 Punkte für einen Sieg, 1 für ein Unentschieden und 0 für eine Niederlage. Bei Punktgleichheit entscheiden zuerst die Tordifferenz, dann die erzielten Tore, dann der direkte Vergleich.",
+ "table_link": "Ligatabelle erstellen",
+ "faq_h2": "Häufige Fragen",
+ "faq": [
+  [
+   "Wie viele Spiele hat eine Liga mit {n} Mannschaften?",
+   "In der einfachen Runde {m} Spiele ({n} × {n1} ÷ 2), mit Hin- und Rückrunde doppelt so viele: {dm} Spiele."
+  ],
+  [
+   "Wie viele Spieltage dauert eine Liga mit {n} Mannschaften?",
+   ""
+  ],
+  [
+   "Wie viele Runden hat ein K.-o.-Turnier mit {n} Mannschaften?",
+   "{kor} Runden und insgesamt {kom} Spiele."
+  ],
+  [
+   "Wie erstelle ich den Spielplan mit meinen Teamnamen?",
+   "Tippe auf „Ligaspielplan erstellen“; der Generator öffnet sich mit {n} Mannschaften. Namen eintragen, bei Bedarf auslosen und die Rückrunde einschalten. Danach drucken, kopieren oder per Link teilen."
+  ]
+ ],
+ "faq_weeks_even": "{w} Spieltage in der einfachen Runde, {w2} mit Hin- und Rückrunde; {pwg} pro Spieltag.",
+ "faq_weeks_odd": "{w} Spieltage in der einfachen Runde, {w2} mit Hin- und Rückrunde. Weil die Teamzahl ungerade ist, ist an jedem Spieltag eine Mannschaft spielfrei; es finden {pwg} statt.",
+ "faq_ko_pow": "Freilose sind nicht nötig, weil die Teamzahl eine Zweierpotenz ist.",
+ "faq_ko_bye": "Freilose in der ersten Runde: {byt}.",
+ "app_h2": "Auch die Ergebnisse festhalten",
+ "app_p": "Die App TurnuVolt erstellt den Spielplan, aktualisiert die Tabelle bei jeder Ergebniseingabe und stellt den Sieger aufs Podest. {games} Sportarten und Spiele von Fußball bis Schach; ohne Werbung, ohne Konto.",
+ "app_btn": "TurnuVolt ansehen",
+ "others_h2": "Andere Teamanzahlen",
+ "lang": "Sprache"
+}

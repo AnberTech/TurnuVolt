@@ -1,0 +1,74 @@
+{
+ "plural": {
+  "team": {
+   "one": "{x} equipo",
+   "many": "{x} equipos"
+  },
+  "game": {
+   "one": "{x} partido",
+   "many": "{x} partidos"
+  }
+ },
+ "slug": "rol-de-juegos-{n}-equipos",
+ "name": "Rol de juegos de {n} equipos",
+ "title": "Rol de juegos de {n} equipos: {w} jornadas, {m} partidos",
+ "desc": "Rol de juegos gratis para {n} equipos: {w} jornadas, {m} partidos, {pwg} por jornada; {dm} a ida y vuelta. Eliminación directa: {kor} rondas.",
+ "h1": "Rol de juegos de {n} equipos",
+ "lead_even": "En una liga de todos contra todos a una vuelta, cada uno de los {n} equipos juega una vez contra los otros {n1}: {w} jornadas, {m} partidos en total y {pwg} por jornada. Abajo tienes el rol de juegos completo jornada por jornada, el cuadro de eliminación y las cifras a ida y vuelta. Escribe los nombres de tus equipos y lo tendrás en segundos.",
+ "lead_odd": "En una liga de todos contra todos a una vuelta, cada uno de los {n} equipos juega una vez contra los otros {n1}. Con un número impar de equipos, uno descansa en cada jornada, así que la liga dura {w} jornadas: {m} partidos en total y {pwg} por jornada. Abajo tienes el rol de juegos completo, el cuadro de eliminación y las cifras a ida y vuelta.",
+ "facts": [
+  "partidos (una vuelta)",
+  "jornadas",
+  "partidos por jornada",
+  "partidos (ida y vuelta)",
+  "partidos (eliminación directa)",
+  "rondas de eliminación"
+ ],
+ "cta_h2": "Créalo con tus equipos",
+ "cta_p": "El generador de rol de juegos se abre con {n} equipos. Escribe los nombres, sortea si quieres y activa la ida y vuelta; luego imprime, copia o comparte el enlace. Gratis y sin registro.",
+ "cta_league": "Crear rol de juegos de liga",
+ "cta_ko": "Crear cuadro de eliminación",
+ "sched_h2": "Rol de juegos de liga para {n} equipos (una vuelta)",
+ "sched_p": "Hecho con el método circular (round robin): cada equipo se enfrenta una vez a cada rival y la localía se alterna de jornada en jornada. A ida y vuelta, la segunda mitad se juega en el mismo orden con la localía invertida: {w2} jornadas y {dm} partidos.",
+ "bye_h2": "Número impar de equipos: jornada de descanso",
+ "bye_p": "Como {n} es impar, en cada jornada un equipo descansa. Por eso la liga dura {w} jornadas y cada equipo descansa exactamente una vez. A mitad de temporada no todos han jugado los mismos partidos; tenlo en cuenta al comparar la tabla.",
+ "ko_h2": "Cuadro de eliminación para {n} equipos",
+ "ko_p_pow": "{n} es potencia de dos, así que el cuadro no necesita descansos: {kor} rondas y {kom} partidos en total. En cada partido queda eliminado un equipo.",
+ "ko_p_bye": "El cuadro se completa hasta {p}, la siguiente potencia de dos. Pasan directo a la siguiente ronda sin jugar: {byt}. En la primera ronda juegan {fr} equipos. En total, {kor} rondas y {kom} partidos.",
+ "ko_round_row": "{name}: {k} partidos",
+ "ko_round_row_one": "{name}: 1 partido",
+ "groups_h2": "Jugar por grupos",
+ "groups_p": "Si una liga de {n} equipos se hace larga, divídelos en grupos y que los dos primeros de cada grupo pasen a eliminación directa:",
+ "group_row": "{g} grupos de {s} equipos: {gm} partidos de grupo y luego eliminación directa de {q} equipos ({qm} partidos)",
+ "table_h2": "Tabla de posiciones",
+ "table_p": "Lo más habitual es 3 puntos por victoria, 1 por empate y 0 por derrota. Si hay empate a puntos se mira primero la diferencia de goles, luego los goles a favor y después el enfrentamiento directo.",
+ "table_link": "Cómo hacer una tabla de posiciones",
+ "faq_h2": "Preguntas frecuentes",
+ "faq": [
+  [
+   "¿Cuántos partidos tiene una liga de {n} equipos?",
+   "A una vuelta, {m} partidos ({n} × {n1} ÷ 2). A ida y vuelta, el doble: {dm} partidos."
+  ],
+  [
+   "¿Cuántas jornadas dura una liga de {n} equipos?",
+   ""
+  ],
+  [
+   "¿Cuántas rondas tiene una eliminatoria de {n} equipos?",
+   "{kor} rondas y {kom} partidos en total."
+  ],
+  [
+   "¿Cómo hago el rol de juegos con los nombres de mis equipos?",
+   "Toca «Crear rol de juegos de liga» en esta página: el generador se abre con {n} equipos. Escribe los nombres, sortea si quieres y activa la ida y vuelta. Después puedes imprimirlo, copiarlo o compartirlo con un enlace."
+  ]
+ ],
+ "faq_weeks_even": "{w} jornadas a una vuelta y {w2} a ida y vuelta; {pwg} por jornada.",
+ "faq_weeks_odd": "{w} jornadas a una vuelta y {w2} a ida y vuelta. Como el número de equipos es impar, uno descansa en cada jornada y se juegan {pwg}.",
+ "faq_ko_pow": "No hace falta ningún descanso porque el número de equipos es potencia de dos.",
+ "faq_ko_bye": "Pasan directo a la segunda ronda: {byt}.",
+ "app_h2": "Lleva también los resultados",
+ "app_p": "La app TurnuVolt arma el rol de juegos, actualiza la tabla al anotar cada resultado y sube al campeón al podio. {games} deportes y juegos, del fútbol al ajedrez; sin anuncios y sin cuenta.",
+ "app_btn": "Ver TurnuVolt",
+ "others_h2": "Otras cantidades de equipos",
+ "lang": "Idioma"
+}

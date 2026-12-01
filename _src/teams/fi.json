@@ -1,0 +1,75 @@
+{
+ "slug": "otteluohjelma-{n}-joukkuetta",
+ "name": "Otteluohjelma: {n} joukkuetta",
+ "title": "{n} joukkueen ohjelma: {w} kierrosta, {m} ottelua",
+ "desc": "Ilmainen otteluohjelma: {n} joukkuetta, {w} kierrosta, {m} ottelua ja {pwg} kierroksella. Kaksinkertainen sarja: {dm} ottelua. Tulosta ja jaa.",
+ "h1": "Yksinkertaisen sarjan otteluohjelma: {n} joukkuetta",
+ "lead_even": "Kun {n} joukkuetta pelaa yksinkertaisen sarjan, jokainen kohtaa muut {n1} joukkuetta kerran: {w} kierrosta, yhteensä {m} ottelua ja {pwg} kierroksella. Alla ovat koko otteluohjelma, pudotuspelikaavio ja kaksinkertaisen sarjan luvut. Saat oman ohjelmasi hetkessä syöttämällä joukkueiden nimet.",
+ "lead_odd": "Kun {n} joukkuetta pelaa yksinkertaisen sarjan, jokainen kohtaa muut {n1} joukkuetta kerran. Parittomalla joukkuemäärällä yksi joukkue on lepovuorossa joka kierroksella. Siksi sarjassa on {w} kierrosta: yhteensä {m} ottelua ja {pwg} kierroksella. Alla ovat ohjelma, pudotuspelikaavio ja kaksinkertaisen sarjan luvut.",
+ "facts": [
+  "Ottelut (yksinkertainen sarja)",
+  "Kierrokset",
+  "Ottelut kierroksella",
+  "Ottelut (kaksinkertainen sarja)",
+  "Pudotuspeliottelut",
+  "Pudotuspelikierrokset"
+ ],
+ "cta_h2": "Tee ohjelma omille joukkueillesi",
+ "cta_p": "Työkalu ”Otteluohjelmageneraattori” avautuu valmiina {n} joukkueelle. Syötä nimet, sekoita järjestys halutessasi ja ota koti- ja vierasottelut käyttöön. Tulosta, kopioi tai jaa linkki. Ilmainen, ei rekisteröitymistä.",
+ "cta_league": "Luo sarjaohjelma",
+ "cta_ko": "Luo pudotuspelikaavio",
+ "sched_h2": "{n} joukkueen otteluohjelma (yksinkertainen sarja)",
+ "sched_p": "Ympyrämenetelmällä jokainen joukkue kohtaa jokaisen vastustajan kerran ja koti- ja vierasvuorot vaihtelevat kierroksittain. Kaksinkertaisessa sarjassa toinen puolisko pelataan samassa järjestyksessä kotijoukkueet vaihtaen: {w2} kierrosta ja {dm} ottelua.",
+ "bye_h2": "Pariton joukkuemäärä: lepovuoro",
+ "bye_p": "Luku {n} on pariton, joten yksi joukkue lepää joka kierroksella. Siksi sarja kestää {w} kierrosta ja jokaisella on kauden aikana tasan yksi lepovuoro. Kesken kauden joukkueiden pelimäärät voivat erota; huomioi se sarjataulukkoa vertaillessasi.",
+ "ko_h2": "Pudotuspelikaavio: {n} joukkuetta",
+ "ko_p_pow": "Luku {n} on kahden potenssi, joten vapaakierroksia ei tarvita: {kor} kierrosta ja yhteensä {kom} ottelua. Jokainen ottelu pudottaa yhden joukkueen; kaikki paitsi mestari häviävät tasan kerran.",
+ "ko_p_bye": "Kaavion koko on {p}, pienin riittävä kahden potenssi. Ensimmäiseltä kierrokselta pääsee suoraan jatkoon {byt}, ja {fr} joukkuetta pelaa. Yhteensä {kor} kierrosta ja {kom} ottelua; yksi joukkue putoaa jokaisessa ottelussa.",
+ "ko_round_row": "{name}: {k} ottelua",
+ "ko_round_row_one": "{name}: {k} ottelu",
+ "groups_h2": "Jako lohkoihin",
+ "groups_p": "Jos {n} joukkueen yhteinen sarja kestää liian kauan, jaa joukkueet lohkoihin ja vie kunkin lohkon kaksi parasta pudotuspeleihin:",
+ "group_row": "{g} lohkoa, kussakin {s} joukkuetta: {gm} lohko-ottelua, sitten {q} joukkueen pudotuspelit ({qm} ottelua)",
+ "table_h2": "Sarjataulukko",
+ "table_p": "Tavallisesti voitosta saa 3 pistettä, tasapelistä 1 ja tappiosta 0. Tasapisteissä verrataan ensin maalieroa, sitten tehtyjä maaleja ja lopuksi keskinäisiä otteluita.",
+ "faq_h2": "Usein kysytyt kysymykset",
+ "faq_weeks_even": "Yksinkertaisessa sarjassa {w} kierrosta, kaksinkertaisessa {w2}; {pwg} kierroksella.",
+ "faq_weeks_odd": "Yksinkertaisessa sarjassa {w} kierrosta, kaksinkertaisessa {w2}. Parittoman joukkuemäärän vuoksi yksi joukkue lepää joka kierroksella; kierroksella pelataan {pwg}.",
+ "faq_ko_pow": "Vapaakierroksia ei tarvita, koska joukkuemäärä on kahden potenssi.",
+ "faq_ko_bye": "Ensimmäiseltä kierrokselta pääsee suoraan toiselle kierrokselle {byt}.",
+ "app_h2": "Tallenna myös tulokset",
+ "app_p": "TurnuVolt-sovellus tekee otteluohjelman, päivittää sarjataulukon tuloksia syötettäessä ja nostaa mestarin palkintopallille. {games} lajia ja peliä jalkapallosta shakkiin ja FIFAsta pöytätennikseen. Ei mainoksia eikä käyttäjätiliä.",
+ "app_btn": "Tutustu TurnuVoltiin",
+ "others_h2": "Muut joukkuemäärät",
+ "lang": "Kieli",
+ "faq": [
+  [
+   "Montako ottelua {n} joukkueen sarjassa on?",
+   "Yksinkertaisessa sarjassa on {m} ottelua ({n} × {n1} ÷ 2). Koti- ja vierasottelut kaksinkertaistavat määrän: {dm} ottelua."
+  ],
+  [
+   "Montako kierrosta {n} joukkueen sarja kestää?",
+   ""
+  ],
+  [
+   "Montako kierrosta {n} joukkueen pudotuspeleissä on?",
+   "{kor} kierrosta ja yhteensä {kom} ottelua."
+  ],
+  [
+   "Miten teen ohjelman omilla joukkuenimillä?",
+   "Paina ”Luo sarjaohjelma”, niin ”Otteluohjelmageneraattori” avautuu {n} joukkueelle. Syötä nimet, sekoita järjestys halutessasi ja ota koti- ja vierasottelut käyttöön. Tulosta, kopioi tai jaa linkillä."
+  ]
+ ],
+ "table_link": "Sarjataulukon tekeminen",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} joukkue",
+   "many": "{x} joukkuetta"
+  },
+  "game": {
+   "one": "{x} ottelu",
+   "many": "{x} ottelua"
+  }
+ }
+}

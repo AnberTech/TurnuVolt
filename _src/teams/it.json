@@ -1,0 +1,74 @@
+{
+ "plural": {
+  "team": {
+   "one": "{x} squadra",
+   "many": "{x} squadre"
+  },
+  "game": {
+   "one": "{x} partita",
+   "many": "{x} partite"
+  }
+ },
+ "slug": "calendario-{n}-squadre",
+ "name": "Calendario per {n} squadre",
+ "title": "Calendario per {n} squadre: {w} giornate, {m} partite",
+ "desc": "Calendario gratuito per {n} squadre: {w} giornate, {m} partite, {pwg} per giornata; {dm} con andata e ritorno. Eliminazione diretta: {kor} turni.",
+ "h1": "Calendario per {n} squadre",
+ "lead_even": "In un girone all'italiana di sola andata ognuna delle {n} squadre affronta una volta le altre {n1}: {w} giornate, {m} partite in totale, {pwg} per giornata. Qui sotto trovi il calendario completo giornata per giornata, il tabellone a eliminazione diretta e i numeri con andata e ritorno. Inserisci i nomi delle tue squadre e lo ottieni in pochi secondi.",
+ "lead_odd": "In un girone all'italiana di sola andata ognuna delle {n} squadre affronta una volta le altre {n1}. Con un numero dispari di squadre, a ogni giornata una squadra riposa: il campionato dura quindi {w} giornate, {m} partite in totale, {pwg} per giornata. Qui sotto trovi il calendario completo, il tabellone e i numeri con andata e ritorno.",
+ "facts": [
+  "partite (sola andata)",
+  "giornate",
+  "partite per giornata",
+  "partite (andata e ritorno)",
+  "partite (eliminazione diretta)",
+  "turni a eliminazione"
+ ],
+ "cta_h2": "Crealo con le tue squadre",
+ "cta_p": "Il generatore di calendari si apre con {n} squadre. Inserisci i nomi, fai il sorteggio se vuoi e attiva il ritorno, poi stampa, copia o condividi il link. Gratis, senza registrazione.",
+ "cta_league": "Crea il calendario",
+ "cta_ko": "Crea il tabellone",
+ "sched_h2": "Calendario per {n} squadre (sola andata)",
+ "sched_p": "Creato con il metodo del cerchio (girone all'italiana): ogni squadra incontra una volta ogni avversaria e casa e trasferta si alternano. Con andata e ritorno, il girone di ritorno si gioca nello stesso ordine invertendo casa e trasferta: {w2} giornate e {dm} partite.",
+ "bye_h2": "Numero dispari di squadre: il turno di riposo",
+ "bye_p": "Poiché {n} è dispari, a ogni giornata una squadra riposa. Per questo il campionato dura {w} giornate e ogni squadra riposa esattamente una volta. A metà stagione non tutte hanno giocato lo stesso numero di partite: tienilo presente quando guardi la classifica.",
+ "ko_h2": "Tabellone a eliminazione diretta per {n} squadre",
+ "ko_p_pow": "{n} è una potenza di due, quindi il tabellone non richiede turni di riposo: {kor} turni e {kom} partite in totale. Ogni partita elimina una squadra.",
+ "ko_p_bye": "Il tabellone viene completato fino a {p}, la potenza di due successiva. Passano direttamente al turno successivo senza giocare: {byt}. Al primo turno giocano {fr} squadre. In totale {kor} turni e {kom} partite.",
+ "ko_round_row": "{name}: {k} partite",
+ "ko_round_row_one": "{name}: 1 partita",
+ "groups_h2": "Giocare a gironi",
+ "groups_p": "Se un campionato con {n} squadre è troppo lungo, dividile in gironi e porta le prime due di ogni girone alla fase a eliminazione diretta:",
+ "group_row": "{g} gironi da {s} squadre: {gm} partite nei gironi, poi eliminazione diretta a {q} squadre ({qm} partite)",
+ "table_h2": "Classifica",
+ "table_p": "Il sistema più comune assegna 3 punti per la vittoria, 1 per il pareggio e 0 per la sconfitta. A parità di punti contano prima la differenza reti, poi i gol segnati, poi gli scontri diretti.",
+ "table_link": "Come fare una classifica",
+ "faq_h2": "Domande frequenti",
+ "faq": [
+  [
+   "Quante partite ha un campionato con {n} squadre?",
+   "Con sola andata {m} partite ({n} × {n1} ÷ 2). Con andata e ritorno il doppio: {dm} partite."
+  ],
+  [
+   "Quante giornate dura un campionato con {n} squadre?",
+   ""
+  ],
+  [
+   "Quanti turni ha un torneo a eliminazione diretta con {n} squadre?",
+   "{kor} turni e {kom} partite in totale."
+  ],
+  [
+   "Come creo il calendario con i nomi delle mie squadre?",
+   "Tocca «Crea il calendario» in questa pagina: il generatore si apre con {n} squadre. Inserisci i nomi, fai il sorteggio se vuoi e attiva il ritorno. Poi puoi stamparlo, copiarlo o condividerlo con un link."
+  ]
+ ],
+ "faq_weeks_even": "{w} giornate con sola andata e {w2} con andata e ritorno; {pwg} per giornata.",
+ "faq_weeks_odd": "{w} giornate con sola andata e {w2} con andata e ritorno. Poiché il numero di squadre è dispari, a ogni giornata una squadra riposa e si giocano {pwg}.",
+ "faq_ko_pow": "Non servono turni di riposo perché il numero di squadre è una potenza di due.",
+ "faq_ko_bye": "Passano direttamente al secondo turno: {byt}.",
+ "app_h2": "Tieni anche i risultati",
+ "app_p": "L'app TurnuVolt crea il calendario, aggiorna la classifica a ogni risultato inserito e porta il campione sul podio. {games} sport e giochi, dal calcio agli scacchi; senza pubblicità e senza account.",
+ "app_btn": "Scopri TurnuVolt",
+ "others_h2": "Altri numeri di squadre",
+ "lang": "Lingua"
+}

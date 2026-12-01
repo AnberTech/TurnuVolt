@@ -1,0 +1,75 @@
+{
+ "slug": "kampprogram-{n}-hold",
+ "name": "Kampprogram for {n} hold",
+ "title": "Kampprogram for {n} hold: {w} runder, {m} kampe",
+ "desc": "Gratis kampprogram for {n} hold: {w} runder, {m} kampe og {pwg} pr. runde. Ude og hjemme: {dm} kampe. Knockout, udskrivning og deling.",
+ "h1": "Alle-mod-alle-kampprogram for {n} hold",
+ "lead_even": "Når {n} hold spiller alle mod alle én gang, møder hvert hold de andre {n1}: {w} spillerunder, {m} kampe i alt og {pwg} pr. runde. Her finder du hele kampprogrammet, knockouttræet og tallene for ude og hjemme. Indtast dine holdnavne for at få dit eget program på få sekunder.",
+ "lead_odd": "Når {n} hold spiller alle mod alle én gang, møder hvert hold de andre {n1}. Ved et ulige antal hold sidder ét hold over i hver runde. Derfor er der {w} spillerunder, {m} kampe i alt og {pwg} pr. runde. Nedenfor finder du programmet, knockouttræet og tallene for ude og hjemme.",
+ "facts": [
+  "Kampe (alle mod alle én gang)",
+  "Runder",
+  "Kampe pr. runde",
+  "Kampe (ude og hjemme)",
+  "Kampe (knockout)",
+  "Knockoutrunder"
+ ],
+ "cta_h2": "Lav programmet med dine egne hold",
+ "cta_p": "Værktøjet „Kampprogram-generator“ åbner med {n} hold. Indtast navnene, bland rækkefølgen efter ønske, og slå ude og hjemme til. Udskriv, kopiér eller del et link. Gratis, uden tilmelding.",
+ "cta_league": "Lav ligaprogram",
+ "cta_ko": "Lav knockouttræ",
+ "sched_h2": "Ligaprogram for {n} hold (én kamp mod hvert hold)",
+ "sched_p": "Lavet med cirkelmetoden: hvert hold møder hver modstander én gang, og hjemme- og udebane skifter fra runde til runde. Ved dobbelt alle-mod-alle spilles anden halvdel i samme rækkefølge med byttet hjemmebane: {w2} runder og {dm} kampe.",
+ "bye_h2": "Ulige antal hold: et hold sidder over",
+ "bye_p": "Da {n} er ulige, sidder ét hold over i hver runde. Derfor varer ligaen {w} runder, og hvert hold sidder over præcis én gang i sæsonen. Undervejs kan holdene have spillet forskelligt antal kampe; husk det, når du sammenligner stillingen.",
+ "ko_h2": "Knockouttræ for {n} hold",
+ "ko_p_pow": "{n} er en potens af to, så ingen går videre uden kamp: {kor} runder og {kom} kampe i alt. Ét hold ryger ud pr. kamp; alle undtagen mesteren taber præcis én gang.",
+ "ko_p_bye": "Træet fyldes op til {p}, den næste passende potens af to. I første runde går {byt} videre uden kamp, mens {fr} hold spiller. Det giver {kor} runder og {kom} kampe i alt; ét hold ryger ud i hver kamp.",
+ "ko_round_row": "{name}: {k} kampe",
+ "ko_round_row_one": "{name}: {k} kamp",
+ "groups_h2": "Opdeling i grupper",
+ "groups_p": "Tager én liga med {n} hold for lang tid, kan du dele holdene i grupper og sende de to bedste fra hver gruppe videre til knockout:",
+ "group_row": "{g} grupper med {s} hold: {gm} gruppekampe, derefter knockout med {q} hold ({qm} kampe)",
+ "table_h2": "Stillingen",
+ "table_p": "Det mest almindelige er 3 point for en sejr, 1 for uafgjort og 0 for et nederlag. Ved pointlighed ser man først på målforskel, derefter scorede mål og så indbyrdes opgør.",
+ "faq_h2": "Ofte stillede spørgsmål",
+ "faq_weeks_even": "{w} runder med én kamp mod hvert hold og {w2} med ude og hjemme; {pwg} pr. runde.",
+ "faq_weeks_odd": "{w} runder med én kamp mod hvert hold og {w2} med ude og hjemme. Ét hold sidder over hver runde, fordi antallet er ulige; der spilles {pwg} pr. runde.",
+ "faq_ko_pow": "Ingen behøver gå videre uden kamp, da antallet af hold er en potens af to.",
+ "faq_ko_bye": "I første runde går {byt} direkte videre til anden runde.",
+ "app_h2": "Hold også styr på resultaterne",
+ "app_p": "TurnuVolt-appen laver programmet, opdaterer stillingen, når du indtaster resultater, og sætter mesteren på podiet. {games} sportsgrene og spil fra fodbold til skak og FIFA til bordtennis. Ingen reklamer, ingen konto.",
+ "app_btn": "Se TurnuVolt",
+ "others_h2": "Andre antal hold",
+ "lang": "Sprog",
+ "faq": [
+  [
+   "Hvor mange kampe er der med {n} hold alle mod alle?",
+   "Én kamp mod hvert hold giver {m} kampe ({n} × {n1} ÷ 2). Ude og hjemme fordobler det til {dm} kampe."
+  ],
+  [
+   "Hvor mange runder varer en liga med {n} hold?",
+   ""
+  ],
+  [
+   "Hvor mange runder har knockout med {n} hold?",
+   "{kor} runder og {kom} kampe i alt."
+  ],
+  [
+   "Hvordan laver jeg programmet med mine egne holdnavne?",
+   "Tryk på „Lav ligaprogram“, så åbner „Kampprogram-generator“ med {n} hold. Indtast navnene, bland eventuelt rækkefølgen, og slå ude og hjemme til. Udskriv, kopiér eller del via et link."
+  ]
+ ],
+ "table_link": "Sådan laver du en ligatabel",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "plural": {
+  "team": {
+   "one": "{x} hold",
+   "many": "{x} hold"
+  },
+  "game": {
+   "one": "{x} kamp",
+   "many": "{x} kampe"
+  }
+ }
+}

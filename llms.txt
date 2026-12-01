@@ -105,5 +105,36 @@ Guides are available in 33 languages (each language folder has its own slugs).
 Full round robin schedules (round by round), knockout bracket rounds and byes, game and round counts for 3 to 32 teams.
 Pattern: https://anbertech.github.io/TurnuVolt/en/fixture-generator/8-team-round-robin-schedule/ (replace 8 with 3–32).
 - Türkçe: https://anbertech.github.io/TurnuVolt/fikstur/8-takimli-fikstur/
+- العربية: https://anbertech.github.io/TurnuVolt/ar/fixture-generator/8-teams/
+- Čeština: https://anbertech.github.io/TurnuVolt/cs/generator-rozpisu-zapasu/rozpis-8-tymu/
+- Dansk: https://anbertech.github.io/TurnuVolt/da/kampprogram-generator/kampprogram-8-hold/
+- Deutsch: https://anbertech.github.io/TurnuVolt/de/spielplan-generator/spielplan-8-mannschaften/
+- Ελληνικά: https://anbertech.github.io/TurnuVolt/el/fixture-generator/8-omades/
+- Español: https://anbertech.github.io/TurnuVolt/es/generador-de-calendarios/calendario-8-equipos/
+- Español (México): https://anbertech.github.io/TurnuVolt/es-mx/generador-de-rol-de-juegos/rol-de-juegos-8-equipos/
+- فارسی: https://anbertech.github.io/TurnuVolt/fa/fixture-generator/8-teams/
+- Suomi: https://anbertech.github.io/TurnuVolt/fi/otteluohjelma-generaattori/otteluohjelma-8-joukkuetta/
+- Français: https://anbertech.github.io/TurnuVolt/fr/generateur-calendrier/calendrier-8-equipes/
+- עברית: https://anbertech.github.io/TurnuVolt/he/fixture-generator/8-teams/
+- हिन्दी: https://anbertech.github.io/TurnuVolt/hi/fixture-generator/8-teams/
+- Magyar: https://anbertech.github.io/TurnuVolt/hu/sorsolas-generator/menetrend-8-csapat/
+- Bahasa Indonesia: https://anbertech.github.io/TurnuVolt/id/generator-jadwal-pertandingan/jadwal-8-tim/
+- Italiano: https://anbertech.github.io/TurnuVolt/it/generatore-calendario-tornei/calendario-8-squadre/
+- 日本語: https://anbertech.github.io/TurnuVolt/ja/fixture-generator/8-teams/
+- 한국어: https://anbertech.github.io/TurnuVolt/ko/fixture-generator/8-teams/
+- Bahasa Melayu: https://anbertech.github.io/TurnuVolt/ms/penjana-jadual-perlawanan/jadual-8-pasukan/
+- Norsk bokmål: https://anbertech.github.io/TurnuVolt/nb/kampoppsett-generator/kampoppsett-8-lag/
+- Nederlands: https://anbertech.github.io/TurnuVolt/nl/speelschema-generator/speelschema-8-teams/
+- Polski: https://anbertech.github.io/TurnuVolt/pl/generator-terminarza/terminarz-8-druzyn/
+- Português (Brasil): https://anbertech.github.io/TurnuVolt/pt-br/gerador-de-tabela-de-jogos/tabela-de-jogos-8-times/
+- Português (Portugal): https://anbertech.github.io/TurnuVolt/pt-pt/gerador-de-calendarios/calendario-8-equipas/
+- Română: https://anbertech.github.io/TurnuVolt/ro/generator-program-meciuri/program-8-echipe/
+- Русский: https://anbertech.github.io/TurnuVolt/ru/fixture-generator/8-komand/
+- Svenska: https://anbertech.github.io/TurnuVolt/sv/spelschema-generator/spelschema-8-lag/
+- ไทย: https://anbertech.github.io/TurnuVolt/th/fixture-generator/8-teams/
+- Українська: https://anbertech.github.io/TurnuVolt/uk/fixture-generator/8-komand/
+- Tiếng Việt: https://anbertech.github.io/TurnuVolt/vi/tao-lich-thi-dau/lich-thi-dau-8-doi/
+- 简体中文: https://anbertech.github.io/TurnuVolt/zh-hans/fixture-generator/8-teams/
+- 繁體中文: https://anbertech.github.io/TurnuVolt/zh-hant/fixture-generator/8-teams/
 
 Contact: destek.anbertech@gmail.com

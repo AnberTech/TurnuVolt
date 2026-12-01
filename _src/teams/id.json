@@ -1,0 +1,65 @@
+{
+ "slug": "jadwal-{n}-tim",
+ "name": "Jadwal {n} tim",
+ "title": "Jadwal {n} tim: {w} pekan, {m} pertandingan",
+ "desc": "Jadwal gratis untuk {n} tim: {w} pekan, {m} pertandingan, {pw} laga per pekan. Kandang-tandang: {dm} laga. Bagan gugur, cetak, dan bagikan.",
+ "h1": "Jadwal liga satu putaran untuk {n} tim",
+ "lead_even": "Dalam liga satu putaran dengan {n} tim, setiap tim bertemu {n1} lawan sekali: {w} pekan, total {m} pertandingan, dan {pw} laga per pekan. Di bawah ini tersedia jadwal lengkap, bagan sistem gugur, serta perhitungan kandang-tandang. Masukkan nama timmu untuk membuat jadwal sendiri dalam hitungan detik.",
+ "lead_odd": "Dalam liga satu putaran dengan {n} tim, setiap tim bertemu {n1} lawan sekali. Karena jumlah tim ganjil, satu tim mendapat bye setiap pekan. Jadi liga berlangsung {w} pekan: total {m} pertandingan dan {pw} laga per pekan. Di bawah ini ada jadwal, bagan gugur, dan perhitungan kandang-tandang.",
+ "facts": [
+  "Pertandingan (satu putaran)",
+  "Pekan",
+  "Pertandingan per pekan",
+  "Pertandingan (kandang-tandang)",
+  "Pertandingan sistem gugur",
+  "Babak sistem gugur"
+ ],
+ "cta_h2": "Buat jadwal dengan timmu sendiri",
+ "cta_p": "Alat “Generator Jadwal Pertandingan” terbuka dengan {n} tim yang sudah disiapkan. Masukkan nama, acak urutan jika perlu, lalu aktifkan kandang dan tandang. Cetak, salin, atau bagikan tautannya. Gratis, tanpa pendaftaran.",
+ "cta_league": "Buat jadwal liga",
+ "cta_ko": "Buat bagan gugur",
+ "sched_h2": "Jadwal liga {n} tim (satu putaran)",
+ "sched_p": "Menggunakan metode lingkaran: setiap tim bertemu setiap lawan sekali, dengan status kandang dan tandang bergantian antarpekan. Untuk dua putaran, ulangi urutan yang sama dengan menukar tuan rumah dan tamu: {w2} pekan dan {dm} pertandingan.",
+ "bye_h2": "Jumlah tim ganjil: bye",
+ "bye_p": "Karena {n} ganjil, satu tim tidak bermain setiap pekan. Itu sebabnya liga berlangsung {w} pekan dan setiap tim mendapat tepat satu bye selama semusim. Di tengah musim, jumlah laga yang sudah dimainkan bisa berbeda; perhatikan hal ini saat membandingkan klasemen.",
+ "ko_h2": "Bagan sistem gugur {n} tim",
+ "ko_p_pow": "{n} adalah hasil perpangkatan dengan basis 2, jadi tidak perlu bye: {kor} babak dan total {kom} pertandingan. Satu tim tersingkir di setiap laga; semua tim selain juara kalah tepat sekali.",
+ "ko_p_bye": "Bagan diisi hingga {p}, hasil perpangkatan dengan basis 2 terkecil yang cukup menampung semua tim. Pada babak pertama, {byes} tim mendapat bye dan langsung lolos, sementara {fr} tim bermain. Total {kor} babak dan {kom} pertandingan; satu tim tersingkir per laga.",
+ "ko_round_row": "{name}: {k} pertandingan",
+ "ko_round_row_one": "{name}: {k} pertandingan",
+ "groups_h2": "Membagi menjadi grup",
+ "groups_p": "Jika satu liga dengan {n} tim terlalu lama, bagi tim menjadi grup dan loloskan dua tim teratas tiap grup ke sistem gugur:",
+ "group_row": "{g} grup berisi {s} tim: {gm} laga grup, lalu sistem gugur {q} tim ({qm} pertandingan)",
+ "table_h2": "Klasemen",
+ "table_p": "Sistem paling umum memberi 3 poin untuk menang, 1 untuk seri, dan 0 untuk kalah. Jika poin sama, bandingkan selisih gol, lalu jumlah gol, kemudian hasil pertemuan langsung.",
+ "faq_h2": "Pertanyaan umum",
+ "faq_weeks_even": "{w} pekan untuk satu putaran dan {w2} untuk kandang-tandang, dengan {pw} pertandingan per pekan.",
+ "faq_weeks_odd": "{w} pekan untuk satu putaran dan {w2} untuk kandang-tandang. Karena jumlah tim ganjil, satu tim mendapat bye setiap pekan dan ada {pw} pertandingan.",
+ "faq_ko_pow": "Tidak perlu bye karena jumlah tim adalah hasil perpangkatan dengan basis 2.",
+ "faq_ko_bye": "Pada babak pertama, {byes} tim mendapat bye dan langsung lolos ke babak kedua.",
+ "app_h2": "Catat skornya juga",
+ "app_p": "Aplikasi TurnuVolt membuat jadwal, memperbarui klasemen saat skor dimasukkan, dan menampilkan juara di podium. {games} olahraga dan permainan, dari sepak bola hingga catur dan FIFA hingga tenis meja. Tanpa iklan, tanpa akun.",
+ "app_btn": "Lihat TurnuVolt",
+ "others_h2": "Jumlah tim lainnya",
+ "lang": "Bahasa",
+ "faq": [
+  [
+   "Berapa pertandingan dalam liga satu putaran dengan {n} tim?",
+   "Satu putaran menghasilkan {m} pertandingan ({n} × {n1} ÷ 2). Kandang-tandang menggandakannya menjadi {dm} pertandingan."
+  ],
+  [
+   "Berapa pekan liga dengan {n} tim?",
+   ""
+  ],
+  [
+   "Berapa babak sistem gugur dengan {n} tim?",
+   "{kor} babak dan total {kom} pertandingan."
+  ],
+  [
+   "Bagaimana membuat jadwal memakai nama tim sendiri?",
+   "Ketuk “Buat jadwal liga” untuk membuka “Generator Jadwal Pertandingan” dengan {n} tim. Masukkan nama, acak jika perlu, dan aktifkan kandang-tandang. Lalu cetak, salin, atau bagikan lewat tautan."
+  ]
+ ],
+ "table_link": "Cara membuat klasemen liga",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}."
+}

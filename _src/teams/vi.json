@@ -1,0 +1,65 @@
+{
+ "slug": "lich-thi-dau-{n}-doi",
+ "name": "Lịch thi đấu {n} đội",
+ "title": "Lịch {n} đội: {w} vòng, {m} trận",
+ "desc": "Lịch miễn phí cho {n} đội: {w} vòng, {m} trận, mỗi vòng {pw} trận. Lượt đi lượt về: {dm} trận. Có nhánh loại trực tiếp, in và chia sẻ.",
+ "h1": "Lịch vòng tròn một lượt cho {n} đội",
+ "lead_even": "Với {n} đội đá vòng tròn một lượt, mỗi đội gặp {n1} đối thủ còn lại một lần: {w} vòng, tổng cộng {m} trận, mỗi vòng {pw} trận. Bên dưới là lịch đầy đủ, nhánh loại trực tiếp và số liệu cho lượt đi lượt về. Nhập tên đội để có lịch riêng chỉ trong vài giây.",
+ "lead_odd": "Với {n} đội đá vòng tròn một lượt, mỗi đội gặp {n1} đối thủ còn lại một lần. Vì số đội lẻ nên mỗi vòng có một đội được nghỉ. Giải kéo dài {w} vòng: tổng cộng {m} trận, mỗi vòng {pw} trận. Bên dưới là lịch, nhánh loại trực tiếp và số liệu cho lượt đi lượt về.",
+ "facts": [
+  "Số trận (một lượt)",
+  "Số vòng",
+  "Số trận mỗi vòng",
+  "Số trận (lượt đi lượt về)",
+  "Số trận loại trực tiếp",
+  "Số vòng loại trực tiếp"
+ ],
+ "cta_h2": "Tạo lịch với các đội của bạn",
+ "cta_p": "Công cụ “Công Cụ Tạo Lịch Thi Đấu” mở sẵn với {n} đội. Nhập tên, xáo trộn thứ tự nếu muốn và bật lượt đi lượt về. Sau đó in, sao chép hoặc chia sẻ liên kết. Miễn phí, không cần đăng ký.",
+ "cta_league": "Tạo lịch đấu vòng tròn",
+ "cta_ko": "Tạo nhánh loại trực tiếp",
+ "sched_h2": "Lịch {n} đội (vòng tròn một lượt)",
+ "sched_p": "Dùng phương pháp vòng tròn: mỗi đội gặp mọi đối thủ một lần, vai trò sân nhà và sân khách luân phiên giữa các vòng. Với hai lượt, giữ nguyên thứ tự ở lượt về và đổi sân nhà, sân khách: {w2} vòng và {dm} trận.",
+ "bye_h2": "Số đội lẻ: lượt nghỉ",
+ "bye_p": "Vì {n} là số lẻ, mỗi vòng có một đội không thi đấu. Do đó giải kéo dài {w} vòng và mỗi đội nghỉ đúng một lần trong mùa. Giữa mùa, các đội có thể đã chơi số trận khác nhau; hãy lưu ý khi so sánh bảng xếp hạng.",
+ "ko_h2": "Nhánh loại trực tiếp {n} đội",
+ "ko_p_pow": "{n} là lũy thừa của 2 nên không cần suất miễn đấu: {kor} vòng và tổng cộng {kom} trận. Mỗi trận loại một đội; tất cả trừ nhà vô địch đều thua đúng một lần.",
+ "ko_p_bye": "Nhánh đấu được bổ sung tới {p}, lũy thừa nhỏ nhất của 2 đủ chứa các đội. Ở vòng đầu, {byes} đội được miễn đấu và đi tiếp, còn {fr} đội thi đấu. Tổng cộng {kor} vòng và {kom} trận; mỗi trận loại một đội.",
+ "ko_round_row": "{name}: {k} trận",
+ "ko_round_row_one": "{name}: {k} trận",
+ "groups_h2": "Chia thành các bảng",
+ "groups_p": "Nếu một giải vòng tròn với {n} đội kéo dài quá lâu, hãy chia bảng và cho hai đội đầu mỗi bảng vào vòng loại trực tiếp:",
+ "group_row": "{g} bảng, mỗi bảng {s} đội: {gm} trận vòng bảng, sau đó loại trực tiếp {q} đội ({qm} trận)",
+ "table_h2": "Bảng xếp hạng",
+ "table_p": "Cách tính phổ biến là thắng 3 điểm, hòa 1 điểm và thua 0 điểm. Khi bằng điểm, xét hiệu số bàn thắng bại trước, rồi số bàn thắng, sau đó thành tích đối đầu.",
+ "faq_h2": "Câu hỏi thường gặp",
+ "faq_weeks_even": "Một lượt cần {w} vòng, lượt đi lượt về cần {w2} vòng, mỗi vòng {pw} trận.",
+ "faq_weeks_odd": "Một lượt cần {w} vòng, lượt đi lượt về cần {w2} vòng. Vì số đội lẻ nên mỗi vòng có một đội nghỉ và diễn ra {pw} trận.",
+ "faq_ko_pow": "Không cần suất miễn đấu vì số đội là lũy thừa của 2.",
+ "faq_ko_bye": "Vòng đầu có {byes} đội được miễn đấu và vào thẳng vòng hai.",
+ "app_h2": "Ghi lại cả tỉ số",
+ "app_p": "Ứng dụng TurnuVolt tạo lịch, cập nhật bảng xếp hạng khi bạn nhập tỉ số và đưa nhà vô địch lên bục vinh quang. {games} môn thể thao và trò chơi, từ bóng đá đến cờ vua, FIFA đến bóng bàn. Không quảng cáo, không cần tài khoản.",
+ "app_btn": "Xem TurnuVolt",
+ "others_h2": "Số đội khác",
+ "lang": "Ngôn ngữ",
+ "faq": [
+  [
+   "Vòng tròn một lượt với {n} đội có bao nhiêu trận?",
+   "Một lượt có {m} trận ({n} × {n1} ÷ 2). Lượt đi lượt về tăng gấp đôi thành {dm} trận."
+  ],
+  [
+   "Giải vòng tròn {n} đội cần bao nhiêu vòng?",
+   ""
+  ],
+  [
+   "Loại trực tiếp {n} đội có bao nhiêu vòng?",
+   "{kor} vòng và tổng cộng {kom} trận."
+  ],
+  [
+   "Làm sao tạo lịch với tên đội của tôi?",
+   "Nhấn “Tạo lịch đấu vòng tròn” để mở “Công Cụ Tạo Lịch Thi Đấu” với {n} đội. Nhập tên, xáo trộn nếu muốn và bật lượt đi lượt về. Sau đó in, sao chép hoặc chia sẻ qua liên kết."
+  ]
+ ],
+ "table_link": "Cách lập bảng xếp hạng",
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}."
+}

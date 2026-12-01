@@ -39,9 +39,29 @@ def e(s):
     return html.escape(str(s), quote=True)
 
 
+def plural_cat(code, n):
+    """Sayıdan sonra gelen ismin biçimi (CLDR'nin sadeleştirilmiş hali; yalnız 3–32 için)."""
+    b = code.split('-')[0]
+    if n == 1:
+        return 'one'
+    if b in ('ru', 'uk'):
+        return 'one' if n % 10 == 1 and n % 100 != 11 else 'few' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'many'
+    if b == 'pl':
+        return 'few' if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else 'many'
+    if b == 'cs':
+        return 'few' if 2 <= n <= 4 else 'many'
+    if b == 'ro':
+        return 'few' if 2 <= n % 100 <= 19 else 'many'
+    if b == 'ar' and n == 2:
+        return 'two'
+    if b == 'ar':
+        return 'few' if 3 <= n % 100 <= 10 else 'many'
+    return 'many'
+
+
 def check(code, t):
     errs = [f'eksik: {k}' for k in REQ if k not in t]
-    extra = set(t) - set(REQ) - {'_note'}
+    extra = set(t) - set(REQ) - {'_note', 'plural'}
     if extra:
         errs.append(f'bilinmeyen anahtar: {sorted(extra)}')
     if not errs:
@@ -50,8 +70,8 @@ def check(code, t):
         if not (isinstance(t['faq'], list) and len(t['faq']) == 4 and all(isinstance(p, list) and len(p) == 2 for p in t['faq'])):
             errs.append('faq: 4 adet [soru, cevap] olmalı')
         try:
-            for n in (8, 9):
-                v = nums(n, 80)
+            for n in (3, 7, 8, 9, 21, 22):
+                v = nums(n, 80, code, t)
                 for k in REQ:
                     x = t[k]
                     for s in (x if isinstance(x, list) else [x]):
@@ -60,19 +80,25 @@ def check(code, t):
         except (KeyError, IndexError, ValueError) as ex:
             errs.append(f'bozuk yer tutucu: {ex}')
         for n in RANGE:
-            if len(t['title'].format(**nums(n, 80))) > 65:
+            if len(t['title'].format(**nums(n, 80, code, t))) > 65:
                 errs.append(f'title {n}: 65 karakterden uzun')
                 break
     return errs
 
 
-def nums(n, games):
+def nums(n, games, code='en', t=None):
+    P = (t or {}).get('plural') or {}
+
+    def pl(noun, x):
+        f = P.get(noun) or {}
+        return (f.get(plural_cat(code, x)) or f.get('many') or '{x}').format(x=x)
     p = 1
     while p < n:
         p *= 2
     w = n - 1 if n % 2 == 0 else n
     return {'n': n, 'n1': n - 1, 'm': n * (n - 1) // 2, 'dm': n * (n - 1), 'w': w, 'w2': 2 * w, 'pw': n // 2,
-            'kom': n - 1, 'kor': int(math.log2(p)), 'byes': p - n, 'p': p, 'fr': n - (p - n), 'games': games}
+            'kom': n - 1, 'kor': int(math.log2(p)), 'byes': p - n, 'p': p, 'fr': n - (p - n), 'games': games,
+            'nt': pl('team', n), 'byt': pl('team', p - n), 'pwg': pl('game', n // 2)}
 
 
 def group_options(n):
@@ -100,7 +126,7 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
             return {2: s['Bracket.final'], 4: s['Bracket.semiFinal'], 8: s['Bracket.quarterFinal']}.get(size) or fmt(s['Bracket.roundOfFormat'], size)
 
         for n in RANGE:
-            v = nums(n, games)
+            v = nums(n, games, c, t)
             u = url(c, n)
             teams = [f'{app["teamWord"]} {i}' for i in range(1, n + 1)]
             q = lambda f: fx_url(c, T) + '?' + urllib.parse.urlencode({'t': '|'.join(teams), 'f': f}, safe='|')
