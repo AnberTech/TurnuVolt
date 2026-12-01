@@ -1,0 +1,65 @@
+{
+ "_note": "Team-count pages. Placeholders: {n} {m} {dm} {w} {w2} {pw} {kom} {kor} {byes} {p} {fr} {n1} {games}; row-only: ko_round_row {name} {k}, group_row {g} {s} {gm} {q} {qm}.",
+ "slug": "{n}-team-round-robin-schedule",
+ "name": "{n}-team schedule",
+ "title": "{n}-Team Round Robin Schedule: {w} Rounds, {m} Games",
+ "desc": "Free {n}-team round robin schedule: {w} rounds, {m} games, {pw} per round; {dm} with home and away. Knockout bracket: {kor} rounds. Add names, print, share.",
+ "h1": "{n}-team round robin schedule",
+ "lead_even": "In a single round robin with {n} teams, every team plays the other {n1} once: {w} rounds, {m} games in total, {pw} games per round. Below is the full schedule round by round, the knockout bracket and the double round robin numbers. Type your team names to get the same schedule with your own teams in seconds.",
+ "lead_odd": "In a single round robin with {n} teams, every team plays the other {n1} once. With an odd number of teams one team sits out (has a bye) every round, so the league takes {w} rounds: {m} games in total, {pw} per round. Below is the full schedule round by round, the knockout bracket and the double round robin numbers.",
+ "facts": [
+  "games (single round robin)",
+  "rounds",
+  "games per round",
+  "games (home and away)",
+  "games (knockout)",
+  "knockout rounds"
+ ],
+ "cta_h2": "Make it with your own teams",
+ "cta_p": "The fixture generator opens ready with {n} teams. Type the team names, shuffle if you like and turn on home and away, then print, copy or share a link. Free, no sign-up.",
+ "cta_league": "Create league schedule",
+ "cta_ko": "Create knockout bracket",
+ "sched_h2": "{n}-team league schedule (single round robin)",
+ "sched_p": "Built with the circle (round robin) method: every team meets every opponent once and home and away alternate from round to round. For a double round robin, play the second half in the same order with home and away swapped: {w2} rounds and {dm} games.",
+ "bye_h2": "Odd number of teams: the bye",
+ "bye_p": "Because {n} is odd, one team does not play each round (a bye). That is why the league takes {w} rounds and every team has exactly one bye over the season. Mid-season, teams may have played a different number of games, so keep that in mind when comparing the standings.",
+ "ko_h2": "{n}-team knockout bracket",
+ "ko_p_pow": "{n} is a power of two, so the bracket needs no byes: {kor} rounds and {kom} games in total. One team is eliminated per game; everyone except the champion loses exactly once.",
+ "ko_p_bye": "The bracket is filled up to {p}, the next power of two: {byes} teams get a first-round bye and go straight to the next round, while {fr} teams play in round one. That makes {kor} rounds and {kom} games in total; one team is eliminated per game.",
+ "ko_round_row": "{name}: {k} games",
+ "ko_round_row_one": "{name}: {k} game",
+ "groups_h2": "Splitting into groups",
+ "groups_p": "If one league with {n} teams takes too long, split the teams into groups and send the top two of each group into a knockout:",
+ "group_row": "{g} groups of {s}: {gm} group games, then a {q}-team knockout ({qm} games)",
+ "table_h2": "Standings",
+ "table_p": "The most common system is 3 points for a win, 1 for a draw and 0 for a loss. When points are level, look at goal difference first, then goals scored, then head-to-head.",
+ "table_link": "How to make a league table",
+ "faq_h2": "Frequently asked questions",
+ "faq": [
+  [
+   "How many games does a round robin with {n} teams have?",
+   "A single round robin has {m} games ({n} × {n1} ÷ 2). A double round robin (home and away) doubles that to {dm} games."
+  ],
+  [
+   "How many rounds does a league with {n} teams take?",
+   ""
+  ],
+  [
+   "How many rounds is a knockout with {n} teams?",
+   "{kor} rounds and {kom} games in total."
+  ],
+  [
+   "How do I make the schedule for {n} teams with my own team names?",
+   "Tap “Create league schedule” on this page and the fixture generator opens with {n} teams. Type the names, shuffle if you like and turn on home and away. You can print it, copy it or share it with a link."
+  ]
+ ],
+ "faq_weeks_even": "{w} rounds for a single round robin and {w2} for home and away, with {pw} games per round.",
+ "faq_weeks_odd": "{w} rounds for a single round robin and {w2} for home and away. Because the number of teams is odd, one team has a bye each round and {pw} games are played.",
+ "faq_ko_pow": "No byes are needed because the number of teams is a power of two.",
+ "faq_ko_bye": "{byes} teams get a bye in the first round and go straight to round two.",
+ "app_h2": "Keep the scores too",
+ "app_p": "The TurnuVolt app builds the fixture, updates the standings as you enter scores and puts the champion on a podium. {games} games from football to chess and FIFA to table tennis; no ads, no account.",
+ "app_btn": "See TurnuVolt",
+ "others_h2": "Other team counts",
+ "lang": "Language"
+}

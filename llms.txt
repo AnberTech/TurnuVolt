@@ -100,4 +100,10 @@ The generator can be pre-filled with a link, so you can hand the user a ready-ma
 
 Guides are available in 33 languages (each language folder has its own slugs).
 
+## Ready-made schedules by team count
+
+Full round robin schedules (round by round), knockout bracket rounds and byes, game and round counts for 3 to 32 teams.
+Pattern: https://anbertech.github.io/TurnuVolt/en/fixture-generator/8-team-round-robin-schedule/ (replace 8 with 3–32).
+- Türkçe: https://anbertech.github.io/TurnuVolt/fikstur/8-takimli-fikstur/
+
 Contact: destek.anbertech@gmail.com

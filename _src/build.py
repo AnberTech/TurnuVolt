@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import guide_page  # noqa: E402  (rehber şablonu; WeddingInvite/NobetFormal/PinkOrBlue ile ortak dosya)
+import team_pages  # noqa: E402  (takım sayısına göre fikstür sayfaları)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
@@ -491,14 +492,16 @@ def build_home(code, T, A, built, tpl, css, legal_built):
     write(os.path.join(ROOT, lang_dir(code), 'index.html'), render(tpl, ctx, f'{code}/index.html'))
 
 
-def build_fixture(code, T, A, built, tpl, css, fx_css, legal_built):
+def build_fixture(code, T, A, built, tpl, css, fx_css, legal_built, TP=None):
     t, app = T[code], A['langs'][code]
     base = '../' if code == 'tr' else '../../'
     ctx = common_ctx(code, t, app, base, '../', legal_built)
     url = fx_url(code, T)
     s = app['strings']
 
-    rows = ''.join(f'<tr><td>{n}</td><td>{n * (n - 1) // 2}</td><td>{n - 1 if n % 2 == 0 else n}</td><td>{n * (n - 1)}</td></tr>'
+    tp = (TP or {}).get(code)
+    cell = (lambda n: f'<a href="{e(tp["slug"].format(n=n))}/">{n}</a>') if tp else str
+    rows = ''.join(f'<tr><td>{cell(n)}</td><td>{n * (n - 1) // 2}</td><td>{n - 1 if n % 2 == 0 else n}</td><td>{n * (n - 1)}</td></tr>'
                    for n in range(3, 17))
     names = [f'{app["teamWord"]} {i}' for i in range(1, 5)]
     ex = ''
@@ -556,11 +559,13 @@ def build_docs(code, T, L, legal_built, tpl, css):
         write(os.path.join(ROOT, lang_dir(code), page), render(tpl, ctx, f'{code}/{page}'))
 
 
-def build_sitemap(built, T, legal_built, G=None, gbuilt=()):
+def build_sitemap(built, T, legal_built, G=None, gbuilt=(), team_url=None, tbuilt=()):
     today = datetime.date.today().isoformat()
     groups = [(home_url, '1.0', built), (lambda c: fx_url(c, T), '0.9', built)] + \
              [((lambda c, x=x: guide_url(c, G, x)), '0.8', list(gbuilt)) for x in GUIDE_TOPICS if gbuilt] + [
               (lambda c: doc_url(c, 'support.html'), '0.3', legal_built), (lambda c: doc_url(c, 'privacy.html'), '0.3', legal_built)]
+    if team_url and tbuilt:
+        groups += [((lambda c, n=n: team_url(c, n)), '0.7', list(tbuilt)) for n in team_pages.RANGE]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for url_of, prio, codes in groups:
@@ -574,7 +579,7 @@ def build_sitemap(built, T, legal_built, G=None, gbuilt=()):
     write(os.path.join(ROOT, 'sitemap.xml'), '\n'.join(out) + '\n')
 
 
-def build_llms(built, T, A, G=None):
+def build_llms(built, T, A, G=None, team_url=None, tbuilt=()):
     en = T.get('en') or T['tr']
     n_games = len(A['games'])
     lines = [
@@ -620,6 +625,12 @@ def build_llms(built, T, A, G=None):
     if G and 'en' in G:
         lines += ['', '## Guides', ''] + [f'- [{G["en"][f"{x}_name"]}]({guide_url("en", G, x)}): {G["en"][f"{x}_card"]}' for x in GUIDE_TOPICS]
         lines += ['', f'Guides are available in {len(G)} languages (each language folder has its own slugs).']
+    if team_url and tbuilt:
+        c0 = 'en' if 'en' in tbuilt else tbuilt[0]
+        lines += ['', '## Ready-made schedules by team count', '',
+                  f'Full round robin schedules (round by round), knockout bracket rounds and byes, game and round counts for 3 to 32 teams.',
+                  f'Pattern: {team_url(c0, 8)} (replace 8 with 3–32).']
+        lines += [f'- {LANG[c][2]}: {team_url(c, 8)}' for c in tbuilt if c != c0]
     lines += ['', f'Contact: {EMAIL}', '']
     write(os.path.join(ROOT, 'llms.txt'), '\n'.join(lines))
 
@@ -655,9 +666,18 @@ def main():
     home_tpl = read(os.path.join(SRC, 'home.html'))
     fx_tpl = read(os.path.join(SRC, 'fixture.html'))
     doc_tpl, doc_css = read(os.path.join(SRC, 'doc.html')), read(os.path.join(SRC, 'doc.css'))
+    TP = {}
+    tdir = os.path.join(SRC, 'teams')
+    if os.path.isdir(tdir):
+        TP = {c: json.loads(read(os.path.join(tdir, f'{c}.json'))) for c in built if os.path.exists(os.path.join(tdir, f'{c}.json'))}
+        for c, tp in TP.items():
+            errs = team_pages.check(c, tp)
+            if errs:
+                sys.exit(f'teams/{c}.json hatalı:\n  ' + '\n  '.join(errs))
+    tbuilt = [c for c in built if c in TP]
     for c in built:
         build_home(c, T, A, built, home_tpl, css, legal_built)
-        build_fixture(c, T, A, built, fx_tpl, css, fx_css, legal_built)
+        build_fixture(c, T, A, built, fx_tpl, css, fx_css, legal_built, TP)
     for c in legal_built:
         build_docs(c, T, L, legal_built, doc_tpl, doc_css)
     G, gbuilt = {}, []
@@ -675,8 +695,17 @@ def main():
                 sys.exit(f'guides/{c}.json: slug sitedeki başka bir adresle çakışıyor')
         gbuilt = [c for c in built if c in G]
         build_guides(G, T, gbuilt)
-    build_sitemap(built, T, legal_built, G, gbuilt)
-    build_llms(built, T, A, G)
+    team_url = None
+    if tbuilt:
+        team_url = team_pages.build(codes=tbuilt, TP=TP, T=T, A=A, LANG=LANG, SITE=SITE, lang_dir=lang_dir, fx_url=fx_url, home_url=home_url,
+                                    guide_url=(lambda c, x: guide_url(c, G, x)) if G and all(c in G for c in tbuilt) else None,
+                                    league_rounds=league_rounds, fmt=fmt, theme_css=GUIDE_THEME, analytics=GC, extra_head=FONT_LINK,
+                                    icon=SITE + 'assets/img/favicon.png?v=2', org=org(), write=lambda pth, txt: write(pth, txt), root=ROOT,
+                                    stores=stores)
+    build_sitemap(built, T, legal_built, G, gbuilt, team_url, tbuilt)
+    build_llms(built, T, A, G, team_url, tbuilt)
+    if tbuilt:
+        print('takım sayfaları:', ', '.join(tbuilt), f'({len(team_pages.RANGE)} × {len(tbuilt)})')
     print('üretildi:', ', '.join(built))
     print('gizlilik/destek:', ', '.join(legal_built))
 
