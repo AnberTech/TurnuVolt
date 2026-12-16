@@ -194,7 +194,7 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
 <meta property="og:locale" content="{LANG[c][3]}">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
-<meta property="og:image" content="{SITE}assets/img/og.jpg">
+<meta property="og:image" content="{SITE}assets/img/og-{c.lower()}.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{icon}">
 {extra_head}<style>{theme_css}

@@ -281,7 +281,7 @@ def build_guides(G, T, gbuilt):
         for x in GUIDE_TOPICS:
             page = guide_page.render(code=c, dirn=LANG[c][1], og_locale=LANG[c][3], lang_names=names, built=gbuilt, x=x, t=G[c], topics=GUIDE_TOPICS,
                                      url_of=lambda k, y: guide_url(k, G, y), home_url=home_url, cta_url=fx_url(c, T), brand='TurnuVolt',
-                                     site_name='TurnuVolt', org=org, email=EMAIL, theme_css=GUIDE_THEME, analytics=GC, extra_head=FONT_LINK,
+                                     site_name='TurnuVolt', org=org, email=EMAIL, theme_css=GUIDE_THEME, analytics=GC, extra_head=f'<meta property="og:image" content="{SITE}assets/img/og-{c.lower()}.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n' + FONT_LINK,
                                      icon=SITE + 'assets/img/favicon.png?v=2')
             write(os.path.join(ROOT, lang_dir(c), G[c][f'{x}_slug'], 'index.html'), page)
 
@@ -342,10 +342,14 @@ def lang_menu(code, built, url_of, t, base):
             'd.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})(document);</script>')
 
 
-def head_meta(code, title, desc, url, base, built, url_of):
+KART = json.loads(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kart.json'), encoding='utf-8').read())   # ana sayfanın paylaşım kartı: {dil: [kısa başlık, kısa açıklama]}; görseller og-<dil>.jpg (üretim: anbertech.app_Local/kartlar/uret_diller.py)
+
+
+def head_meta(code, title, desc, url, base, built, url_of, kart=None):
+    kb, ka = kart or (title, desc)
     alts = ''.join(f'<link rel="alternate" hreflang="{c}" href="{e(url_of(c))}" />\n' for c in built)
     xdef = 'en' if 'en' in built else 'tr'
-    img = SITE + 'assets/img/og.jpg'
+    img = SITE + f'assets/img/og-{code.lower()}.jpg'
     return (f'<title>{e(title)}</title>\n'
             f'<meta name="description" content="{e(desc)}" />\n'
             f'<link rel="icon" type="image/png" sizes="64x64" href="{base}assets/img/favicon.png?v=2" />\n'
@@ -356,16 +360,16 @@ def head_meta(code, title, desc, url, base, built, url_of):
             f'<meta property="og:type" content="website" />\n'
             f'<meta property="og:site_name" content="TurnuVolt" />\n'
             f'<meta property="og:locale" content="{LANG[code][3]}" />\n'
-            f'<meta property="og:title" content="{e(title)}" />\n'
-            f'<meta property="og:description" content="{e(desc)}" />\n'
+            f'<meta property="og:title" content="{e(kb)}" />\n'
+            f'<meta property="og:description" content="{e(ka)}" />\n'
             f'<meta property="og:url" content="{e(url)}" />\n'
             f'<meta property="og:image" content="{img}" />\n'
             f'<meta property="og:image:width" content="1200" />\n'
             f'<meta property="og:image:height" content="630" />\n'
             f'<meta property="og:image:alt" content="TurnuVolt" />\n'
             f'<meta name="twitter:card" content="summary_large_image" />\n'
-            f'<meta name="twitter:title" content="{e(title)}" />\n'
-            f'<meta name="twitter:description" content="{e(desc)}" />\n'
+            f'<meta name="twitter:title" content="{e(kb)}" />\n'
+            f'<meta name="twitter:description" content="{e(ka)}" />\n'
             f'<meta name="twitter:image" content="{img}" />')
 
 
@@ -483,7 +487,7 @@ def build_home(code, T, A, built, tpl, css, legal_built):
         dict(faq_ld(t['faq_home']), **{'@id': url + '#faq'}),
     ]
     ctx.update({
-        'head_meta': head_meta(code, t['title'], t['meta_desc'], url, base, built, home_url),
+        'head_meta': head_meta(code, t['title'], t['meta_desc'], url, base, built, home_url, KART[code]),
         'lang_menu': lang_menu(code, built, home_url, t, base),
         'stores_top': stores(code, t, base, 'ust'), 'stores_bottom': stores(code, t, base, 'alt'),
         'chips_html': chips, 'tv_data': json.dumps(tv, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/'),

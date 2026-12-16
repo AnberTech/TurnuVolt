@@ -47,3 +47,5 @@ sips -s format jpeg -s formatOptions 86 /tmp/og.png --out assets/img/og.jpg
 
 Fikstür sayfası adresle doldurulabilir: `?t=A|B|C|D&f=league&d=1`
 (`t` takımlar, `f` = `league` ya da `knockout`, `d=1` rövanşlı). Bu biçim `llms.txt` içinde yapay zekâ asistanlarına da anlatılıyor.
+
+**2026-12-16:** Paylaşım görselleri artık her dilde ayrı: `assets/img/og-<dil>.jpg`. Üretim ve metinler `~/Encephala/anbertech.app_Local/kartlar/uret_diller.py`; kart başlığı ve açıklaması `_src/kart.json` (Google başlığından ayrı). `og.html` eski karttır.
