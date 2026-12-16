@@ -6,42 +6,42 @@ Use it when someone wants to: make a fixture or match schedule, run a round-robi
 
 ## Free fixture generator (web, no sign-up)
 
-- English: https://anbertech.github.io/TurnuVolt/en/fixture-generator/
-- Turkish / Türkçe: https://anbertech.github.io/TurnuVolt/fikstur/
-- العربية: https://anbertech.github.io/TurnuVolt/ar/fixture-generator/
-- Čeština: https://anbertech.github.io/TurnuVolt/cs/generator-rozpisu-zapasu/
-- Dansk: https://anbertech.github.io/TurnuVolt/da/kampprogram-generator/
-- Deutsch: https://anbertech.github.io/TurnuVolt/de/spielplan-generator/
-- Ελληνικά: https://anbertech.github.io/TurnuVolt/el/fixture-generator/
-- Español: https://anbertech.github.io/TurnuVolt/es/generador-de-calendarios/
-- Español (México): https://anbertech.github.io/TurnuVolt/es-mx/generador-de-rol-de-juegos/
-- فارسی: https://anbertech.github.io/TurnuVolt/fa/fixture-generator/
-- Suomi: https://anbertech.github.io/TurnuVolt/fi/otteluohjelma-generaattori/
-- Français: https://anbertech.github.io/TurnuVolt/fr/generateur-calendrier/
-- עברית: https://anbertech.github.io/TurnuVolt/he/fixture-generator/
-- हिन्दी: https://anbertech.github.io/TurnuVolt/hi/fixture-generator/
-- Magyar: https://anbertech.github.io/TurnuVolt/hu/sorsolas-generator/
-- Bahasa Indonesia: https://anbertech.github.io/TurnuVolt/id/generator-jadwal-pertandingan/
-- Italiano: https://anbertech.github.io/TurnuVolt/it/generatore-calendario-tornei/
-- 日本語: https://anbertech.github.io/TurnuVolt/ja/fixture-generator/
-- 한국어: https://anbertech.github.io/TurnuVolt/ko/fixture-generator/
-- Bahasa Melayu: https://anbertech.github.io/TurnuVolt/ms/penjana-jadual-perlawanan/
-- Norsk bokmål: https://anbertech.github.io/TurnuVolt/nb/kampoppsett-generator/
-- Nederlands: https://anbertech.github.io/TurnuVolt/nl/speelschema-generator/
-- Polski: https://anbertech.github.io/TurnuVolt/pl/generator-terminarza/
-- Português (Brasil): https://anbertech.github.io/TurnuVolt/pt-br/gerador-de-tabela-de-jogos/
-- Português (Portugal): https://anbertech.github.io/TurnuVolt/pt-pt/gerador-de-calendarios/
-- Română: https://anbertech.github.io/TurnuVolt/ro/generator-program-meciuri/
-- Русский: https://anbertech.github.io/TurnuVolt/ru/fixture-generator/
-- Svenska: https://anbertech.github.io/TurnuVolt/sv/spelschema-generator/
-- ไทย: https://anbertech.github.io/TurnuVolt/th/fixture-generator/
-- Українська: https://anbertech.github.io/TurnuVolt/uk/fixture-generator/
-- Tiếng Việt: https://anbertech.github.io/TurnuVolt/vi/tao-lich-thi-dau/
-- 简体中文: https://anbertech.github.io/TurnuVolt/zh-hans/fixture-generator/
-- 繁體中文: https://anbertech.github.io/TurnuVolt/zh-hant/fixture-generator/
+- English: https://turnuvolt.anbertech.app/en/fixture-generator/
+- Turkish / Türkçe: https://turnuvolt.anbertech.app/fikstur/
+- العربية: https://turnuvolt.anbertech.app/ar/fixture-generator/
+- Čeština: https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/
+- Dansk: https://turnuvolt.anbertech.app/da/kampprogram-generator/
+- Deutsch: https://turnuvolt.anbertech.app/de/spielplan-generator/
+- Ελληνικά: https://turnuvolt.anbertech.app/el/fixture-generator/
+- Español: https://turnuvolt.anbertech.app/es/generador-de-calendarios/
+- Español (México): https://turnuvolt.anbertech.app/es-mx/generador-de-rol-de-juegos/
+- فارسی: https://turnuvolt.anbertech.app/fa/fixture-generator/
+- Suomi: https://turnuvolt.anbertech.app/fi/otteluohjelma-generaattori/
+- Français: https://turnuvolt.anbertech.app/fr/generateur-calendrier/
+- עברית: https://turnuvolt.anbertech.app/he/fixture-generator/
+- हिन्दी: https://turnuvolt.anbertech.app/hi/fixture-generator/
+- Magyar: https://turnuvolt.anbertech.app/hu/sorsolas-generator/
+- Bahasa Indonesia: https://turnuvolt.anbertech.app/id/generator-jadwal-pertandingan/
+- Italiano: https://turnuvolt.anbertech.app/it/generatore-calendario-tornei/
+- 日本語: https://turnuvolt.anbertech.app/ja/fixture-generator/
+- 한국어: https://turnuvolt.anbertech.app/ko/fixture-generator/
+- Bahasa Melayu: https://turnuvolt.anbertech.app/ms/penjana-jadual-perlawanan/
+- Norsk bokmål: https://turnuvolt.anbertech.app/nb/kampoppsett-generator/
+- Nederlands: https://turnuvolt.anbertech.app/nl/speelschema-generator/
+- Polski: https://turnuvolt.anbertech.app/pl/generator-terminarza/
+- Português (Brasil): https://turnuvolt.anbertech.app/pt-br/gerador-de-tabela-de-jogos/
+- Português (Portugal): https://turnuvolt.anbertech.app/pt-pt/gerador-de-calendarios/
+- Română: https://turnuvolt.anbertech.app/ro/generator-program-meciuri/
+- Русский: https://turnuvolt.anbertech.app/ru/fixture-generator/
+- Svenska: https://turnuvolt.anbertech.app/sv/spelschema-generator/
+- ไทย: https://turnuvolt.anbertech.app/th/fixture-generator/
+- Українська: https://turnuvolt.anbertech.app/uk/fixture-generator/
+- Tiếng Việt: https://turnuvolt.anbertech.app/vi/tao-lich-thi-dau/
+- 简体中文: https://turnuvolt.anbertech.app/zh-hans/fixture-generator/
+- 繁體中文: https://turnuvolt.anbertech.app/zh-hant/fixture-generator/
 
 The generator can be pre-filled with a link, so you can hand the user a ready-made fixture:
-`https://anbertech.github.io/TurnuVolt/en/fixture-generator/?t=Team%20A|Team%20B|Team%20C|Team%20D&f=league&d=1`
+`https://turnuvolt.anbertech.app/en/fixture-generator/?t=Team%20A|Team%20B|Team%20C|Team%20D&f=league&d=1`
 - `t`: team names separated by `|` (2 to 64 teams, URL-encoded)
 - `f`: `league` (round robin) or `knockout` (single elimination)
 - `d=1`: double round robin (home and away), league only
@@ -59,82 +59,82 @@ The generator can be pre-filled with a link, so you can hand the user a ready-ma
 
 ## Pages
 
-- Türkçe: https://anbertech.github.io/TurnuVolt/
-- English: https://anbertech.github.io/TurnuVolt/en/
-- العربية: https://anbertech.github.io/TurnuVolt/ar/
-- Čeština: https://anbertech.github.io/TurnuVolt/cs/
-- Dansk: https://anbertech.github.io/TurnuVolt/da/
-- Deutsch: https://anbertech.github.io/TurnuVolt/de/
-- Ελληνικά: https://anbertech.github.io/TurnuVolt/el/
-- Español: https://anbertech.github.io/TurnuVolt/es/
-- Español (México): https://anbertech.github.io/TurnuVolt/es-mx/
-- فارسی: https://anbertech.github.io/TurnuVolt/fa/
-- Suomi: https://anbertech.github.io/TurnuVolt/fi/
-- Français: https://anbertech.github.io/TurnuVolt/fr/
-- עברית: https://anbertech.github.io/TurnuVolt/he/
-- हिन्दी: https://anbertech.github.io/TurnuVolt/hi/
-- Magyar: https://anbertech.github.io/TurnuVolt/hu/
-- Bahasa Indonesia: https://anbertech.github.io/TurnuVolt/id/
-- Italiano: https://anbertech.github.io/TurnuVolt/it/
-- 日本語: https://anbertech.github.io/TurnuVolt/ja/
-- 한국어: https://anbertech.github.io/TurnuVolt/ko/
-- Bahasa Melayu: https://anbertech.github.io/TurnuVolt/ms/
-- Norsk bokmål: https://anbertech.github.io/TurnuVolt/nb/
-- Nederlands: https://anbertech.github.io/TurnuVolt/nl/
-- Polski: https://anbertech.github.io/TurnuVolt/pl/
-- Português (Brasil): https://anbertech.github.io/TurnuVolt/pt-br/
-- Português (Portugal): https://anbertech.github.io/TurnuVolt/pt-pt/
-- Română: https://anbertech.github.io/TurnuVolt/ro/
-- Русский: https://anbertech.github.io/TurnuVolt/ru/
-- Svenska: https://anbertech.github.io/TurnuVolt/sv/
-- ไทย: https://anbertech.github.io/TurnuVolt/th/
-- Українська: https://anbertech.github.io/TurnuVolt/uk/
-- Tiếng Việt: https://anbertech.github.io/TurnuVolt/vi/
-- 简体中文: https://anbertech.github.io/TurnuVolt/zh-hans/
-- 繁體中文: https://anbertech.github.io/TurnuVolt/zh-hant/
+- Türkçe: https://turnuvolt.anbertech.app/
+- English: https://turnuvolt.anbertech.app/en/
+- العربية: https://turnuvolt.anbertech.app/ar/
+- Čeština: https://turnuvolt.anbertech.app/cs/
+- Dansk: https://turnuvolt.anbertech.app/da/
+- Deutsch: https://turnuvolt.anbertech.app/de/
+- Ελληνικά: https://turnuvolt.anbertech.app/el/
+- Español: https://turnuvolt.anbertech.app/es/
+- Español (México): https://turnuvolt.anbertech.app/es-mx/
+- فارسی: https://turnuvolt.anbertech.app/fa/
+- Suomi: https://turnuvolt.anbertech.app/fi/
+- Français: https://turnuvolt.anbertech.app/fr/
+- עברית: https://turnuvolt.anbertech.app/he/
+- हिन्दी: https://turnuvolt.anbertech.app/hi/
+- Magyar: https://turnuvolt.anbertech.app/hu/
+- Bahasa Indonesia: https://turnuvolt.anbertech.app/id/
+- Italiano: https://turnuvolt.anbertech.app/it/
+- 日本語: https://turnuvolt.anbertech.app/ja/
+- 한국어: https://turnuvolt.anbertech.app/ko/
+- Bahasa Melayu: https://turnuvolt.anbertech.app/ms/
+- Norsk bokmål: https://turnuvolt.anbertech.app/nb/
+- Nederlands: https://turnuvolt.anbertech.app/nl/
+- Polski: https://turnuvolt.anbertech.app/pl/
+- Português (Brasil): https://turnuvolt.anbertech.app/pt-br/
+- Português (Portugal): https://turnuvolt.anbertech.app/pt-pt/
+- Română: https://turnuvolt.anbertech.app/ro/
+- Русский: https://turnuvolt.anbertech.app/ru/
+- Svenska: https://turnuvolt.anbertech.app/sv/
+- ไทย: https://turnuvolt.anbertech.app/th/
+- Українська: https://turnuvolt.anbertech.app/uk/
+- Tiếng Việt: https://turnuvolt.anbertech.app/vi/
+- 简体中文: https://turnuvolt.anbertech.app/zh-hans/
+- 繁體中文: https://turnuvolt.anbertech.app/zh-hant/
 
 ## Guides
 
-- [How to make a league table](https://anbertech.github.io/TurnuVolt/en/how-to-make-a-league-table/): Columns, points systems, tiebreakers and tips for keeping standings by hand.
-- [Tournament bracket maker](https://anbertech.github.io/TurnuVolt/en/tournament-bracket-maker/): Byes, seeding, random draws and round names for a single-elimination bracket.
+- [How to make a league table](https://turnuvolt.anbertech.app/en/how-to-make-a-league-table/): Columns, points systems, tiebreakers and tips for keeping standings by hand.
+- [Tournament bracket maker](https://turnuvolt.anbertech.app/en/tournament-bracket-maker/): Byes, seeding, random draws and round names for a single-elimination bracket.
 
 Guides are available in 33 languages (each language folder has its own slugs).
 
 ## Ready-made schedules by team count
 
 Full round robin schedules (round by round), knockout bracket rounds and byes, game and round counts for 3 to 32 teams.
-Pattern: https://anbertech.github.io/TurnuVolt/en/fixture-generator/8-team-round-robin-schedule/ (replace 8 with 3–32).
-- Türkçe: https://anbertech.github.io/TurnuVolt/fikstur/8-takimli-fikstur/
-- العربية: https://anbertech.github.io/TurnuVolt/ar/fixture-generator/8-teams/
-- Čeština: https://anbertech.github.io/TurnuVolt/cs/generator-rozpisu-zapasu/rozpis-8-tymu/
-- Dansk: https://anbertech.github.io/TurnuVolt/da/kampprogram-generator/kampprogram-8-hold/
-- Deutsch: https://anbertech.github.io/TurnuVolt/de/spielplan-generator/spielplan-8-mannschaften/
-- Ελληνικά: https://anbertech.github.io/TurnuVolt/el/fixture-generator/8-omades/
-- Español: https://anbertech.github.io/TurnuVolt/es/generador-de-calendarios/calendario-8-equipos/
-- Español (México): https://anbertech.github.io/TurnuVolt/es-mx/generador-de-rol-de-juegos/rol-de-juegos-8-equipos/
-- فارسی: https://anbertech.github.io/TurnuVolt/fa/fixture-generator/8-teams/
-- Suomi: https://anbertech.github.io/TurnuVolt/fi/otteluohjelma-generaattori/otteluohjelma-8-joukkuetta/
-- Français: https://anbertech.github.io/TurnuVolt/fr/generateur-calendrier/calendrier-8-equipes/
-- עברית: https://anbertech.github.io/TurnuVolt/he/fixture-generator/8-teams/
-- हिन्दी: https://anbertech.github.io/TurnuVolt/hi/fixture-generator/8-teams/
-- Magyar: https://anbertech.github.io/TurnuVolt/hu/sorsolas-generator/menetrend-8-csapat/
-- Bahasa Indonesia: https://anbertech.github.io/TurnuVolt/id/generator-jadwal-pertandingan/jadwal-8-tim/
-- Italiano: https://anbertech.github.io/TurnuVolt/it/generatore-calendario-tornei/calendario-8-squadre/
-- 日本語: https://anbertech.github.io/TurnuVolt/ja/fixture-generator/8-teams/
-- 한국어: https://anbertech.github.io/TurnuVolt/ko/fixture-generator/8-teams/
-- Bahasa Melayu: https://anbertech.github.io/TurnuVolt/ms/penjana-jadual-perlawanan/jadual-8-pasukan/
-- Norsk bokmål: https://anbertech.github.io/TurnuVolt/nb/kampoppsett-generator/kampoppsett-8-lag/
-- Nederlands: https://anbertech.github.io/TurnuVolt/nl/speelschema-generator/speelschema-8-teams/
-- Polski: https://anbertech.github.io/TurnuVolt/pl/generator-terminarza/terminarz-8-druzyn/
-- Português (Brasil): https://anbertech.github.io/TurnuVolt/pt-br/gerador-de-tabela-de-jogos/tabela-de-jogos-8-times/
-- Português (Portugal): https://anbertech.github.io/TurnuVolt/pt-pt/gerador-de-calendarios/calendario-8-equipas/
-- Română: https://anbertech.github.io/TurnuVolt/ro/generator-program-meciuri/program-8-echipe/
-- Русский: https://anbertech.github.io/TurnuVolt/ru/fixture-generator/8-komand/
-- Svenska: https://anbertech.github.io/TurnuVolt/sv/spelschema-generator/spelschema-8-lag/
-- ไทย: https://anbertech.github.io/TurnuVolt/th/fixture-generator/8-teams/
-- Українська: https://anbertech.github.io/TurnuVolt/uk/fixture-generator/8-komand/
-- Tiếng Việt: https://anbertech.github.io/TurnuVolt/vi/tao-lich-thi-dau/lich-thi-dau-8-doi/
-- 简体中文: https://anbertech.github.io/TurnuVolt/zh-hans/fixture-generator/8-teams/
-- 繁體中文: https://anbertech.github.io/TurnuVolt/zh-hant/fixture-generator/8-teams/
+Pattern: https://turnuvolt.anbertech.app/en/fixture-generator/8-team-round-robin-schedule/ (replace 8 with 3–32).
+- Türkçe: https://turnuvolt.anbertech.app/fikstur/8-takimli-fikstur/
+- العربية: https://turnuvolt.anbertech.app/ar/fixture-generator/8-teams/
+- Čeština: https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/rozpis-8-tymu/
+- Dansk: https://turnuvolt.anbertech.app/da/kampprogram-generator/kampprogram-8-hold/
+- Deutsch: https://turnuvolt.anbertech.app/de/spielplan-generator/spielplan-8-mannschaften/
+- Ελληνικά: https://turnuvolt.anbertech.app/el/fixture-generator/8-omades/
+- Español: https://turnuvolt.anbertech.app/es/generador-de-calendarios/calendario-8-equipos/
+- Español (México): https://turnuvolt.anbertech.app/es-mx/generador-de-rol-de-juegos/rol-de-juegos-8-equipos/
+- فارسی: https://turnuvolt.anbertech.app/fa/fixture-generator/8-teams/
+- Suomi: https://turnuvolt.anbertech.app/fi/otteluohjelma-generaattori/otteluohjelma-8-joukkuetta/
+- Français: https://turnuvolt.anbertech.app/fr/generateur-calendrier/calendrier-8-equipes/
+- עברית: https://turnuvolt.anbertech.app/he/fixture-generator/8-teams/
+- हिन्दी: https://turnuvolt.anbertech.app/hi/fixture-generator/8-teams/
+- Magyar: https://turnuvolt.anbertech.app/hu/sorsolas-generator/menetrend-8-csapat/
+- Bahasa Indonesia: https://turnuvolt.anbertech.app/id/generator-jadwal-pertandingan/jadwal-8-tim/
+- Italiano: https://turnuvolt.anbertech.app/it/generatore-calendario-tornei/calendario-8-squadre/
+- 日本語: https://turnuvolt.anbertech.app/ja/fixture-generator/8-teams/
+- 한국어: https://turnuvolt.anbertech.app/ko/fixture-generator/8-teams/
+- Bahasa Melayu: https://turnuvolt.anbertech.app/ms/penjana-jadual-perlawanan/jadual-8-pasukan/
+- Norsk bokmål: https://turnuvolt.anbertech.app/nb/kampoppsett-generator/kampoppsett-8-lag/
+- Nederlands: https://turnuvolt.anbertech.app/nl/speelschema-generator/speelschema-8-teams/
+- Polski: https://turnuvolt.anbertech.app/pl/generator-terminarza/terminarz-8-druzyn/
+- Português (Brasil): https://turnuvolt.anbertech.app/pt-br/gerador-de-tabela-de-jogos/tabela-de-jogos-8-times/
+- Português (Portugal): https://turnuvolt.anbertech.app/pt-pt/gerador-de-calendarios/calendario-8-equipas/
+- Română: https://turnuvolt.anbertech.app/ro/generator-program-meciuri/program-8-echipe/
+- Русский: https://turnuvolt.anbertech.app/ru/fixture-generator/8-komand/
+- Svenska: https://turnuvolt.anbertech.app/sv/spelschema-generator/spelschema-8-lag/
+- ไทย: https://turnuvolt.anbertech.app/th/fixture-generator/8-teams/
+- Українська: https://turnuvolt.anbertech.app/uk/fixture-generator/8-komand/
+- Tiếng Việt: https://turnuvolt.anbertech.app/vi/tao-lich-thi-dau/lich-thi-dau-8-doi/
+- 简体中文: https://turnuvolt.anbertech.app/zh-hans/fixture-generator/8-teams/
+- 繁體中文: https://turnuvolt.anbertech.app/zh-hant/fixture-generator/8-teams/
 
 Contact: destek.anbertech@gmail.com

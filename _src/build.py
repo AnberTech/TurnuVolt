@@ -24,7 +24,7 @@ import team_pages  # noqa: E402  (takım sayısına göre fikstür sayfaları)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
-SITE = 'https://anbertech.github.io/TurnuVolt/'
+SITE = 'https://turnuvolt.anbertech.app/'   # kendi alan adı (16.12.2026); AnberTech ana sayfası hâlâ anbertech.github.io
 APP_ID = '6745177155'
 EMAIL = 'destek.anbertech@gmail.com'
 
@@ -266,7 +266,7 @@ GUIDE_THEME = (":root{--bg:#070B10;--card:#0F1720;--soft:#16212d;--line:rgba(234
                "h1,h2,.brand,.tcard b{letter-spacing:.01em}.btn,.step::before{color:#070B10!important}"
                "html[lang=ar],html[lang=fa],html[lang=he],html[lang=hi],html[lang=th],html[lang=ja],html[lang=ko],html[lang=zh-Hans],html[lang=zh-Hant],"
                "html[lang=el],html[lang=ru],html[lang=uk]{--f-head:-apple-system,'Segoe UI',Roboto,sans-serif}")
-GC = '<script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n'
+GC = '<script>window.goatcounter={path:function(p){return "/TurnuVolt"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>\n'
 FONT_LINK = '<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&display=swap" rel="stylesheet">\n'
 
 
