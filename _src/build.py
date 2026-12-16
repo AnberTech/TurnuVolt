@@ -24,7 +24,7 @@ import team_pages  # noqa: E402  (takım sayısına göre fikstür sayfaları)
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_src')
-SITE = 'https://turnuvolt.anbertech.app/'   # kendi alan adı (16.12.2026); AnberTech ana sayfası hâlâ anbertech.github.io
+SITE = 'https://turnuvolt.anbertech.app/'   # kendi alan adı (16.12.2026)
 APP_ID = '6745177155'
 EMAIL = 'destek.anbertech@gmail.com'
 
@@ -275,7 +275,7 @@ def guide_url(code, G, x):
 
 
 def build_guides(G, T, gbuilt):
-    org = {'@type': 'Organization', '@id': 'https://anbertech.github.io/#org', 'name': 'AnberTech', 'url': 'https://anbertech.github.io/', 'email': EMAIL}
+    org = {'@type': 'Organization', '@id': 'https://anbertech.app/#org', 'name': 'AnberTech', 'url': 'https://anbertech.app/', 'email': EMAIL}
     names = {c: LANG[c][2] for c in gbuilt}
     for c in gbuilt:
         for x in GUIDE_TOPICS:
@@ -387,8 +387,8 @@ def jsonld(graph):
 
 
 def org():
-    return {'@type': 'Organization', '@id': 'https://anbertech.github.io/#org', 'name': 'AnberTech',
-            'url': 'https://anbertech.github.io/', 'email': EMAIL}
+    return {'@type': 'Organization', '@id': 'https://anbertech.app/#org', 'name': 'AnberTech',
+            'url': 'https://anbertech.app/', 'email': EMAIL}
 
 
 def offer(code):
@@ -469,7 +469,7 @@ def build_home(code, T, A, built, tpl, css, legal_built):
     url = home_url(code)
     graph = [
         org(),
-        {'@type': 'WebSite', '@id': SITE + '#website', 'name': 'TurnuVolt', 'url': SITE, 'publisher': {'@id': 'https://anbertech.github.io/#org'},
+        {'@type': 'WebSite', '@id': SITE + '#website', 'name': 'TurnuVolt', 'url': SITE, 'publisher': {'@id': 'https://anbertech.app/#org'},
          'inLanguage': [c for c in built]},
         {'@type': 'MobileApplication', '@id': SITE + '#app', 'name': 'TurnuVolt', 'alternateName': 'TurnuVolt: Tournament Maker',
          'url': url, 'description': t['about_lead'], 'applicationCategory': 'SportsApplication',
@@ -477,7 +477,7 @@ def build_home(code, T, A, built, tpl, css, legal_built):
          'downloadUrl': app_store_url(code), 'installUrl': app_store_url(code), 'image': SITE + 'assets/img/tv_icon.jpg',
          'screenshot': [SITE + 'assets/img/' + f for f in ('tv_ss_fikstur.png', 'tv_ss_podyum.png', 'tv_ss_yeni_turnuva.png', 'tv_ss_ana.png')],
          'featureList': [a for a, _ in t['feats']], 'inLanguage': [c for c, *_ in LANGS],
-         'offers': offer(code), 'author': {'@id': 'https://anbertech.github.io/#org'}, 'publisher': {'@id': 'https://anbertech.github.io/#org'}},
+         'offers': offer(code), 'author': {'@id': 'https://anbertech.app/#org'}, 'publisher': {'@id': 'https://anbertech.app/#org'}},
         {'@type': 'WebPage', '@id': url + '#page', 'url': url, 'name': t['title'], 'description': t['meta_desc'], 'inLanguage': code,
          'isPartOf': {'@id': SITE + '#website'}, 'about': {'@id': SITE + '#app'}},
         dict(faq_ld(t['faq_home']), **{'@id': url + '#faq'}),
@@ -521,7 +521,7 @@ def build_fixture(code, T, A, built, tpl, css, fx_css, legal_built, TP=None):
          'isAccessibleForFree': True, 'inLanguage': code,
          'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'},
          'featureList': [s['TournamentFormat.league'], t['fx_knockout'], t['fx_double'], t['fx_print'], t['fx_share']],
-         'publisher': {'@id': 'https://anbertech.github.io/#org'}},
+         'publisher': {'@id': 'https://anbertech.app/#org'}},
         {'@type': 'BreadcrumbList', 'itemListElement': [
             {'@type': 'ListItem', 'position': 1, 'name': 'TurnuVolt', 'item': home_url(code)},
             {'@type': 'ListItem', 'position': 2, 'name': t['fx_name'], 'item': url}]},

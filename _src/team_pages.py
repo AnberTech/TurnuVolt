@@ -222,7 +222,7 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
 <section class="box cta"><h2>{e(F("app_h2"))}</h2><p>{e(F("app_p"))}</p><a class="btn" href="{home_url(c)}">{e(F("app_btn"))}</a></section>
 <section><h2>{e(F("others_h2"))}</h2><nav class="nums">{others}</nav></section>
 </main>
-<footer>© 2026 TurnuVolt · <a href="https://anbertech.github.io/">AnberTech</a></footer>
+<footer>© 2026 TurnuVolt · <a href="https://anbertech.app/">AnberTech</a></footer>
 </body>
 </html>
 '''
