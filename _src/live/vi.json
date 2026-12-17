@@ -1,0 +1,85 @@
+{
+  "card_h": "Tạo liên kết cho giải đấu của bạn",
+  "card_p": "Chỉ cần gửi liên kết vào nhóm một lần. Bạn nhập tỉ số, mọi người xem trận đấu và bảng xếp hạng trực tiếp. Miễn phí, không cần đăng ký.",
+  "name": "Tên giải đấu",
+  "name_ph": "Cúp Mùa Hè",
+  "win": "Điểm cho trận thắng",
+  "create": "Tạo liên kết",
+  "creating": "Đang tạo…",
+  "err_name": "Hãy đặt tên cho giải đấu.",
+  "err_net": "Không lưu được. Hãy kiểm tra kết nối và thử lại.",
+  "err_long": "Tên đội quá dài, hãy rút ngắn lại.",
+  "ready": "Liên kết đã sẵn sàng. Giờ hãy gửi vào nhóm.",
+  "wa": "Chia sẻ qua WhatsApp",
+  "wa_text": "%s: trận đấu và bảng xếp hạng trực tiếp",
+  "copy": "Sao chép liên kết",
+  "admin": "Sao chép liên kết ban tổ chức",
+  "admin_p": "Tỉ số được nhập trên thiết bị này. Để dùng thêm thiết bị khác, hãy giữ liên kết ban tổ chức. Ai có liên kết này đều có thể sửa tỉ số, vì vậy đừng đăng vào nhóm.",
+  "del": "Xóa giải đấu",
+  "del2": "Bạn chắc chứ? Chạm lần nữa để xóa",
+  "deleted": "Đã xóa giải đấu.",
+  "hint": "Nhập tỉ số, hệ thống tự lưu.",
+  "hint_ko": "Nếu trận loại trực tiếp kết thúc hòa, hãy chạm vào đội đi tiếp.",
+  "saving": "Đang lưu…",
+  "saved": "Đã lưu",
+  "live": "Trực tiếp",
+  "table": "Bảng xếp hạng",
+  "matches": "Trận đấu",
+  "missing": "Không tìm thấy giải đấu",
+  "missing_p": "Liên kết có thể sai hoặc giải đấu đã bị xóa.",
+  "loading": "Đang mở giải đấu…",
+  "own": "Tạo giải đấu của riêng bạn",
+  "mine": "Các giải đấu của bạn",
+  "keep": "Giải đấu bị xóa sau 180 ngày kể từ tỉ số cuối cùng.",
+  "through": "Đi tiếp: %s",
+  "cmp_h2": "Nên quản lý một giải đấu nhỏ bằng gì?",
+  "cmp_p": "Với giải đấu nhỏ, Excel cũng đủ dùng. Khác biệt thấy rõ khi tỉ số thay đổi và ai cũng muốn xem bảng xếp hạng mới nhất.",
+  "cmp_head": [
+    "",
+    "Trang web TurnuVolt",
+    "Ứng dụng TurnuVolt",
+    "Excel",
+    "Nhắn trong nhóm"
+  ],
+  "cmp_rows": [
+    [
+      "Xếp lịch thi đấu cho bạn",
+      "Có",
+      "Có",
+      "Không, phải tự viết",
+      "Không"
+    ],
+    [
+      "Tính bảng xếp hạng",
+      "Có",
+      "Có",
+      "Nếu bạn tự tạo công thức",
+      "Không"
+    ],
+    [
+      "Mọi người xem tỉ số mới nhất qua liên kết",
+      "Có",
+      "Không, tỉ số nằm trong điện thoại của bạn",
+      "Nếu bạn chia sẻ tệp trực tuyến",
+      "Không, phải viết lại từng tỉ số"
+    ],
+    [
+      "Cách tính điểm theo môn",
+      "Thắng được 3 hoặc 2 điểm",
+      "Có, hơn 60 môn",
+      "Nếu bạn tự tạo công thức",
+      "Không"
+    ],
+    [
+      "Dùng được khi không có mạng",
+      "Không",
+      "Có",
+      "Có",
+      "Không"
+    ]
+  ],
+  "privacy": [
+    "Liên kết giải đấu trực tiếp trên trang web",
+    "<p>Phần này nói về liên kết giải đấu không bắt buộc trên trang web, không phải ứng dụng. Nếu bạn tạo liên kết, tên giải đấu, tên đội, tỉ số và thời điểm thay đổi gần nhất được lưu tại Supabase trên máy chủ ở Đức. Ai biết liên kết đều có thể xem.</p><ul><li>Chúng tôi không yêu cầu tài khoản, email hay số điện thoại.</li><li>Bạn có thể xóa giải đấu bất cứ lúc nào. Dữ liệu được gỡ khỏi máy chủ ngay lập tức.</li><li>Giải đấu không được cập nhật trong 180 ngày sẽ tự động bị xóa.</li><li>Bạn không nên dùng thông tin cá nhân làm tên đội.</li></ul><p>Nếu bạn không tạo liên kết, các đội bạn nhập không được lưu trên máy chủ nào. Lượt truy cập trang web được đếm ẩn danh và không dùng cookie (GoatCounter).</p>"
+  ]
+}

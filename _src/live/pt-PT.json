@@ -1,0 +1,85 @@
+{
+  "card_h": "Crie um link para o seu torneio",
+  "card_p": "Envie o link para o grupo uma só vez. Basta inserir os resultados e todos veem os jogos e a classificação em direto. Grátis, sem registo.",
+  "name": "Nome do torneio",
+  "name_ph": "Taça de Verão",
+  "win": "Pontos por vitória",
+  "create": "Criar o link",
+  "creating": "A criar…",
+  "err_name": "Dê um nome ao torneio.",
+  "err_net": "Não foi possível guardar. Verifique a ligação e tente outra vez.",
+  "err_long": "Os nomes das equipas são demasiado longos, encurte-os.",
+  "ready": "O seu link está pronto. Agora envie-o para o grupo.",
+  "wa": "Partilhar no WhatsApp",
+  "wa_text": "%s: jogos e classificação em direto",
+  "copy": "Copiar link",
+  "admin": "Copiar link do organizador",
+  "admin_p": "Os resultados são inseridos neste dispositivo. Para usar outro, guarde o link do organizador. Quem o tiver pode alterar resultados, por isso não o publique no grupo.",
+  "del": "Eliminar torneio",
+  "del2": "Tem a certeza? Toque outra vez para eliminar",
+  "deleted": "Torneio eliminado.",
+  "hint": "Escreva os resultados, são guardados automaticamente.",
+  "hint_ko": "Se um jogo a eliminar acabar empatado, toque na equipa que passa.",
+  "saving": "A guardar…",
+  "saved": "Guardado",
+  "live": "Em direto",
+  "table": "Classificação",
+  "matches": "Jogos",
+  "missing": "Torneio não encontrado",
+  "missing_p": "O link pode estar errado ou o torneio pode ter sido eliminado.",
+  "loading": "A abrir o torneio…",
+  "own": "Crie o seu torneio",
+  "mine": "Os seus torneios",
+  "keep": "O torneio é eliminado 180 dias depois do último resultado.",
+  "through": "Passa: %s",
+  "cmp_h2": "Qual é a melhor forma de gerir um torneio pequeno?",
+  "cmp_p": "Para um torneio pequeno, o Excel também serve. A diferença nota-se quando os resultados mudam e todos querem ver a classificação atualizada.",
+  "cmp_head": [
+    "",
+    "Site TurnuVolt",
+    "App TurnuVolt",
+    "Excel",
+    "Escrever no grupo"
+  ],
+  "cmp_rows": [
+    [
+      "Prepara o calendário por si",
+      "Sim",
+      "Sim",
+      "Não, é feito à mão",
+      "Não"
+    ],
+    [
+      "Calcula a classificação",
+      "Sim",
+      "Sim",
+      "Se criar as fórmulas",
+      "Não"
+    ],
+    [
+      "Todos veem os resultados atualizados por um link",
+      "Sim",
+      "Não, ficam no seu telemóvel",
+      "Se partilhar o ficheiro online",
+      "Não, é preciso reescrever cada resultado"
+    ],
+    [
+      "Pontuação de cada jogo",
+      "3 ou 2 pontos por vitória",
+      "Sim, mais de 60 jogos",
+      "Se criar as fórmulas",
+      "Não"
+    ],
+    [
+      "Funciona sem internet",
+      "Não",
+      "Sim",
+      "Sim",
+      "Não"
+    ]
+  ],
+  "privacy": [
+    "Links de torneio em direto no site",
+    "<p>Esta secção é sobre o link opcional de torneio no site, não sobre a app. Se criar um link, o nome do torneio, os nomes das equipas, os resultados e a hora da última atualização ficam guardados no Supabase, em servidores na Alemanha. Quem conhecer o link pode vê-los.</p><ul><li>Não pedimos conta, e-mail nem número de telefone.</li><li>Pode eliminar o torneio quando quiser. É removido do servidor de imediato.</li><li>Os torneios sem atualização durante 180 dias são eliminados automaticamente.</li><li>Recomendamos que não use dados pessoais como nomes de equipa.</li></ul><p>Se não criar um link, as equipas que escreve não são guardadas em nenhum servidor. As visitas ao site são contadas de forma anónima e sem cookies (GoatCounter).</p>"
+  ]
+}

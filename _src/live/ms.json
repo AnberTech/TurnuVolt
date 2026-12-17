@@ -1,0 +1,85 @@
+{
+  "card_h": "Cipta pautan untuk kejohanan anda",
+  "card_p": "Hantar pautan ke kumpulan sekali sahaja. Anda isi skor, semua orang lihat perlawanan dan kedudukan secara langsung. Percuma, tanpa daftar.",
+  "name": "Nama kejohanan",
+  "name_ph": "Piala Komuniti",
+  "win": "Mata kemenangan",
+  "create": "Cipta pautan",
+  "creating": "Sedang dicipta…",
+  "err_name": "Beri nama kepada kejohanan anda.",
+  "err_net": "Tidak dapat disimpan. Semak sambungan dan cuba lagi.",
+  "err_long": "Nama pasukan terlalu panjang, sila pendekkan.",
+  "ready": "Pautan anda sudah siap. Sekarang hantar ke kumpulan.",
+  "wa": "Kongsi di WhatsApp",
+  "wa_text": "%s: perlawanan dan kedudukan langsung",
+  "copy": "Salin pautan",
+  "admin": "Salin pautan penganjur",
+  "admin_p": "Skor diisi pada peranti ini. Untuk guna peranti lain juga, simpan pautan penganjur. Sesiapa yang memilikinya boleh mengubah skor, jadi jangan siarkan dalam kumpulan.",
+  "del": "Padam kejohanan",
+  "del2": "Pasti? Ketik sekali lagi untuk padam",
+  "deleted": "Kejohanan telah dipadam.",
+  "hint": "Tulis skor, ia disimpan sendiri.",
+  "hint_ko": "Jika perlawanan kalah mati berakhir seri, ketik pasukan yang mara.",
+  "saving": "Menyimpan…",
+  "saved": "Disimpan",
+  "live": "Langsung",
+  "table": "Kedudukan",
+  "matches": "Perlawanan",
+  "missing": "Kejohanan tidak dijumpai",
+  "missing_p": "Pautan mungkin salah atau kejohanan telah dipadam.",
+  "loading": "Membuka kejohanan…",
+  "own": "Cipta kejohanan sendiri",
+  "mine": "Kejohanan anda",
+  "keep": "Kejohanan dipadam 180 hari selepas skor terakhir.",
+  "through": "Mara: %s",
+  "cmp_h2": "Apakah cara terbaik mengurus kejohanan kecil?",
+  "cmp_p": "Untuk kejohanan kecil, Excel pun memadai. Bezanya terasa apabila skor berubah dan semua orang mahu melihat kedudukan terkini.",
+  "cmp_head": [
+    "",
+    "Laman TurnuVolt",
+    "Aplikasi TurnuVolt",
+    "Excel",
+    "Tulis dalam kumpulan"
+  ],
+  "cmp_rows": [
+    [
+      "Menyusun jadual untuk anda",
+      "Ya",
+      "Ya",
+      "Tidak, ditulis sendiri",
+      "Tidak"
+    ],
+    [
+      "Mengira kedudukan",
+      "Ya",
+      "Ya",
+      "Jika anda buat formula",
+      "Tidak"
+    ],
+    [
+      "Semua melihat skor terkini melalui pautan",
+      "Ya",
+      "Tidak, kekal dalam telefon anda",
+      "Jika fail dikongsi dalam talian",
+      "Tidak, setiap skor ditulis semula"
+    ],
+    [
+      "Mata mengikut permainan",
+      "3 atau 2 mata kemenangan",
+      "Ya, lebih 60 permainan",
+      "Jika anda buat formula",
+      "Tidak"
+    ],
+    [
+      "Berfungsi tanpa internet",
+      "Tidak",
+      "Ya",
+      "Ya",
+      "Tidak"
+    ]
+  ],
+  "privacy": [
+    "Pautan kejohanan langsung di laman web",
+    "<p>Bahagian ini mengenai pautan kejohanan pilihan di laman web, bukan aplikasi. Jika anda mencipta pautan, nama kejohanan, nama pasukan, skor dan masa perubahan terakhir disimpan di Supabase pada pelayan di Jerman. Sesiapa yang tahu pautan itu boleh melihatnya.</p><ul><li>Kami tidak meminta akaun, e-mel atau nombor telefon.</li><li>Anda boleh memadam kejohanan pada bila-bila masa. Ia terus dibuang daripada pelayan.</li><li>Kejohanan yang tidak dikemas kini selama 180 hari dipadam secara automatik.</li><li>Kami syorkan agar data peribadi tidak digunakan sebagai nama pasukan.</li></ul><p>Jika anda tidak mencipta pautan, pasukan yang ditulis tidak disimpan pada mana-mana pelayan. Lawatan laman web dikira secara tanpa nama dan tanpa kuki (GoatCounter).</p>"
+  ]
+}

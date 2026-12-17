@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Czy generator terminarza jest darmowy?",
-      "Tak. Bez rejestracji i reklam. Terminarz powstaje w przeglądarce; nazwy drużyn nie są zapisywane na żadnym serwerze, zawiera je tylko adres linku do udostępniania."
+      "Tak. Bez rejestracji i bez reklam. Nazwy drużyn są zapisywane na serwerze tylko wtedy, gdy utworzysz link do turnieju; w innym razie terminarz zostaje w Twojej przeglądarce."
     ],
     [
       "Ile drużyn mogę dodać?",
@@ -178,7 +178,7 @@
     ],
     [
       "Jak śledzić wyniki i tabelę?",
-      "Utwórz ten sam turniej w aplikacji TurnuVolt. Gdy wpisujesz wyniki, tabela, bilans bramek i klasyfikacja obliczają się automatycznie, a zwycięzcy awansują do kolejnych rund w drabince."
+      "Po ułożeniu terminarza utwórz link do turnieju. Ty wpisujesz wyniki, a każdy, kto otworzy link, widzi mecze i tabelę na żywo. Jeśli chcesz działać bez internetu albo użyć punktacji konkretnej gry, utwórz ten turniej w aplikacji TurnuVolt."
     ]
   ]
 }

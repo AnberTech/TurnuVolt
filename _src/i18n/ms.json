@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Adakah penjana jadual perlawanan ini percuma?",
-      "Ya. Tiada pendaftaran dan tiada iklan. Jadual perlawanan dijana dalam pelayar anda; nama pasukan anda tidak disimpan di mana-mana pelayan, ia hanya dibawa dalam alamat pautan kongsi."
+      "Ya. Tanpa daftar dan tanpa iklan. Nama pasukan hanya disimpan pada pelayan jika anda mencipta pautan kejohanan; jika tidak, jadual kekal dalam pelayar anda."
     ],
     [
       "Berapa banyak pasukan yang boleh saya tambah?",
@@ -178,7 +178,7 @@
     ],
     [
       "Bagaimanakah saya merekod skor dan kedudukan liga?",
-      "Sediakan kejohanan yang sama dalam aplikasi TurnuVolt. Apabila anda memasukkan skor, kedudukan liga, perbezaan gol dan ranking dikira secara automatik, dan pemenang mara sendiri melalui carta kalah mati."
+      "Selepas jadual siap, cipta pautan kejohanan. Anda isi skor dan sesiapa yang membuka pautan dapat melihat perlawanan dan kedudukan secara langsung. Untuk kegunaan tanpa internet atau dengan mata permainan tertentu, sediakan kejohanan yang sama dalam aplikasi TurnuVolt."
     ]
   ]
 }

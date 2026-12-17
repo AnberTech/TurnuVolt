@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "O gerador de calendários é grátis?",
-      "Sim. Sem registo e sem anúncios. O calendário é criado no seu navegador; os nomes das equipas não são guardados em nenhum servidor, seguem apenas no endereço da ligação de partilha."
+      "Sim. Sem registo e sem anúncios. Os nomes das equipas só são guardados num servidor se criar um link do torneio; caso contrário, o calendário fica no seu navegador."
     ],
     [
       "Quantas equipas posso adicionar?",
@@ -178,7 +178,7 @@
     ],
     [
       "Como acompanho os resultados e a classificação?",
-      "Crie o mesmo torneio na app TurnuVolt. À medida que regista os resultados, a classificação, a diferença de golos e as posições são calculadas automaticamente, e os vencedores avançam no quadro de eliminatórias."
+      "Depois de gerar o calendário, crie um link para o torneio. Vai inserindo os resultados e quem abrir o link vê os jogos e a classificação em direto. Para usar sem internet ou com a pontuação de um jogo específico, crie o mesmo torneio na app TurnuVolt."
     ]
   ]
 }

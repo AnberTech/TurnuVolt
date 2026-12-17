@@ -1,0 +1,85 @@
+{
+  "card_h": "Maak een link voor je toernooi",
+  "card_p": "Stuur de link één keer naar de groep. Jij vult de uitslagen in, iedereen ziet de wedstrijden en de stand live. Gratis, zonder account.",
+  "name": "Naam van het toernooi",
+  "name_ph": "Zomercup",
+  "win": "Punten voor winst",
+  "create": "Link maken",
+  "creating": "Bezig…",
+  "err_name": "Geef je toernooi een naam.",
+  "err_net": "Opslaan is mislukt. Controleer je verbinding en probeer het opnieuw.",
+  "err_long": "De teamnamen zijn te lang, maak ze korter.",
+  "ready": "Je link is klaar. Stuur hem nu naar de groep.",
+  "wa": "Delen via WhatsApp",
+  "wa_text": "%s: wedstrijden en live stand",
+  "copy": "Link kopiëren",
+  "admin": "Organisatorlink kopiëren",
+  "admin_p": "Je vult de uitslagen op dit apparaat in. Wil je ook een ander apparaat gebruiken, bewaar dan de organisatorlink. Wie die link heeft, kan uitslagen wijzigen, dus zet hem niet in de groep.",
+  "del": "Toernooi verwijderen",
+  "del2": "Zeker weten? Tik nog eens om te verwijderen",
+  "deleted": "Toernooi verwijderd.",
+  "hint": "Vul de uitslagen in, ze worden vanzelf opgeslagen.",
+  "hint_ko": "Eindigt een knock-outwedstrijd gelijk, tik dan op het team dat doorgaat.",
+  "saving": "Opslaan…",
+  "saved": "Opgeslagen",
+  "live": "Live",
+  "table": "Stand",
+  "matches": "Wedstrijden",
+  "missing": "Toernooi niet gevonden",
+  "missing_p": "De link klopt misschien niet of het toernooi is verwijderd.",
+  "loading": "Toernooi wordt geopend…",
+  "own": "Maak je eigen toernooi",
+  "mine": "Jouw toernooien",
+  "keep": "Een toernooi wordt 180 dagen na de laatste uitslag verwijderd.",
+  "through": "Door: %s",
+  "cmp_h2": "Wat is de handigste manier om een klein toernooi bij te houden?",
+  "cmp_p": "Voor een klein toernooi is Excel prima. Het verschil merk je als uitslagen veranderen en iedereen de actuele stand wil zien.",
+  "cmp_head": [
+    "",
+    "TurnuVolt-website",
+    "TurnuVolt-app",
+    "Excel",
+    "Groepsapp"
+  ],
+  "cmp_rows": [
+    [
+      "Maakt het speelschema voor je",
+      "Ja",
+      "Ja",
+      "Nee, met de hand",
+      "Nee"
+    ],
+    [
+      "Berekent de stand",
+      "Ja",
+      "Ja",
+      "Als je zelf formules maakt",
+      "Nee"
+    ],
+    [
+      "Iedereen ziet de actuele uitslagen via een link",
+      "Ja",
+      "Nee, ze blijven op je telefoon",
+      "Als je het bestand online deelt",
+      "Nee, elke uitslag opnieuw typen"
+    ],
+    [
+      "Puntentelling per spel",
+      "3 of 2 punten voor winst",
+      "Ja, meer dan 60 spellen",
+      "Als je zelf formules maakt",
+      "Nee"
+    ],
+    [
+      "Werkt offline",
+      "Nee",
+      "Ja",
+      "Ja",
+      "Nee"
+    ]
+  ],
+  "privacy": [
+    "Live toernooilinks op de website",
+    "<p>Dit deel gaat over de optionele toernooilink op de website, niet over de app. Als je een link maakt, worden de naam van het toernooi, de teamnamen, de uitslagen en het tijdstip van de laatste wijziging bij Supabase opgeslagen, op servers in Duitsland. Iedereen die de link kent, kan ze zien.</p><ul><li>We vragen geen account, e-mailadres of telefoonnummer.</li><li>Je kunt het toernooi altijd verwijderen. Het wordt dan meteen van de server gehaald.</li><li>Toernooien die 180 dagen niet zijn bijgewerkt, worden automatisch verwijderd.</li><li>Gebruik liever geen persoonlijke gegevens als teamnaam.</li></ul><p>Maak je geen link, dan worden de teams die je invult niet op een server opgeslagen. Bezoeken aan de website worden anoniem en zonder cookies geteld (GoatCounter).</p>"
+  ]
+}

@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Ist der Spielplan-Generator kostenlos?",
-      "Ja. Ohne Registrierung und ohne Werbung. Der Spielplan wird in deinem Browser erstellt; deine Teamnamen werden auf keinem Server gespeichert, sie stehen nur in der Adresse des Teilen-Links."
+      "Ja. Ohne Anmeldung und ohne Werbung. Deine Teamnamen werden nur dann auf einem Server gespeichert, wenn du einen Turnierlink erstellst; sonst bleibt der Spielplan in deinem Browser."
     ],
     [
       "Wie viele Teams kann ich hinzufügen?",
@@ -178,7 +178,7 @@
     ],
     [
       "Wie kann ich Ergebnisse und Tabelle verfolgen?",
-      "Lege dasselbe Turnier in der TurnuVolt-App an. Sobald du Ergebnisse einträgst, werden Tabelle, Tordifferenz und Platzierungen automatisch berechnet. Die Sieger rücken im Turnierbaum von selbst weiter."
+      "Erstelle nach dem Spielplan einen Link für dein Turnier. Du trägst die Ergebnisse ein, und alle mit dem Link sehen Spiele und Tabelle live. Für die Nutzung ohne Internet oder Punkteregeln für eine bestimmte Sportart kannst du das Turnier in der TurnuVolt-App anlegen."
     ]
   ]
 }

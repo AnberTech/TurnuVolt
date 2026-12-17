@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Er kampprogram-generatoren gratis?",
-      "Ja. Ingen tilmelding og ingen reklamer. Kampprogrammet laves i din browser; dine holdnavne gemmes ikke på en server, de ligger kun i adressen på delingslinket."
+      "Ja. Ingen konto og ingen reklamer. Holdnavnene gemmes kun på en server, hvis du opretter et turneringslink; ellers bliver programmet i din browser."
     ],
     [
       "Hvor mange hold kan jeg tilføje?",
@@ -178,7 +178,7 @@
     ],
     [
       "Hvordan holder jeg styr på resultater og stilling?",
-      "Opret den samme turnering i TurnuVolt-appen. Når du indtaster resultater, beregnes stilling, målforskel og placeringer automatisk, og vinderne går selv videre i knockout-træet."
+      "Opret et link til turneringen, når kampprogrammet er klar. Du skriver resultaterne, og alle med linket ser kampene og stillingen live. Vil du arbejde offline eller bruge pointregler for et bestemt spil, kan du oprette turneringen i TurnuVolt-appen."
     ]
   ]
 }

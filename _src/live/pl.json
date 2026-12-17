@@ -1,0 +1,85 @@
+{
+  "card_h": "Utwórz link do swojego turnieju",
+  "card_p": "Wyślij link do grupy tylko raz. Ty wpisujesz wyniki, a wszyscy widzą mecze i tabelę na żywo. Za darmo, bez rejestracji.",
+  "name": "Nazwa turnieju",
+  "name_ph": "Puchar Lata",
+  "win": "Punkty za zwycięstwo",
+  "create": "Utwórz link",
+  "creating": "Tworzenie…",
+  "err_name": "Nadaj turniejowi nazwę.",
+  "err_net": "Nie udało się zapisać. Sprawdź połączenie i spróbuj ponownie.",
+  "err_long": "Nazwy drużyn są za długie, skróć je.",
+  "ready": "Link jest gotowy. Teraz wyślij go do grupy.",
+  "wa": "Udostępnij w WhatsAppie",
+  "wa_text": "%s: mecze i tabela na żywo",
+  "copy": "Kopiuj link",
+  "admin": "Kopiuj link organizatora",
+  "admin_p": "Wyniki wpisujesz na tym urządzeniu. Aby użyć także innego, zachowaj link organizatora. Każdy, kto go ma, może zmieniać wyniki, więc nie publikuj go w grupie.",
+  "del": "Usuń turniej",
+  "del2": "Na pewno? Dotknij ponownie, aby usunąć",
+  "deleted": "Turniej usunięty.",
+  "hint": "Wpisuj wyniki, zapisują się same.",
+  "hint_ko": "Jeśli mecz pucharowy kończy się remisem, dotknij drużyny, która awansuje.",
+  "saving": "Zapisywanie…",
+  "saved": "Zapisano",
+  "live": "Na żywo",
+  "table": "Tabela",
+  "matches": "Mecze",
+  "missing": "Nie znaleziono turnieju",
+  "missing_p": "Link może być błędny albo turniej został usunięty.",
+  "loading": "Otwieranie turnieju…",
+  "own": "Utwórz własny turniej",
+  "mine": "Twoje turnieje",
+  "keep": "Turniej jest usuwany 180 dni po ostatnim wpisanym wyniku.",
+  "through": "Awans: %s",
+  "cmp_h2": "Jak najwygodniej prowadzić mały turniej?",
+  "cmp_p": "Do małego turnieju wystarczy Excel. Różnicę widać, gdy wyniki się zmieniają i wszyscy chcą zobaczyć aktualną tabelę.",
+  "cmp_head": [
+    "",
+    "Strona TurnuVolt",
+    "Aplikacja TurnuVolt",
+    "Excel",
+    "Wiadomości w grupie"
+  ],
+  "cmp_rows": [
+    [
+      "Sam układa terminarz",
+      "Tak",
+      "Tak",
+      "Nie, ręcznie",
+      "Nie"
+    ],
+    [
+      "Liczy tabelę",
+      "Tak",
+      "Tak",
+      "Jeśli zrobisz formuły",
+      "Nie"
+    ],
+    [
+      "Wszyscy widzą aktualne wyniki z linku",
+      "Tak",
+      "Nie, zostają w Twoim telefonie",
+      "Jeśli udostępnisz plik online",
+      "Nie, każdy wynik piszesz od nowa"
+    ],
+    [
+      "Punktacja zależna od gry",
+      "3 lub 2 punkty za zwycięstwo",
+      "Tak, ponad 60 gier",
+      "Jeśli zrobisz formuły",
+      "Nie"
+    ],
+    [
+      "Działa bez internetu",
+      "Nie",
+      "Tak",
+      "Tak",
+      "Nie"
+    ]
+  ],
+  "privacy": [
+    "Linki do turniejów na żywo na stronie",
+    "<p>Ta część dotyczy opcjonalnego linku do turnieju na stronie, a nie aplikacji. Jeśli utworzysz link, nazwa turnieju, nazwy drużyn, wyniki i czas ostatniej zmiany są przechowywane w Supabase na serwerach w Niemczech. Może je zobaczyć każdy, kto zna link.</p><ul><li>Nie prosimy o konto, adres e-mail ani numer telefonu.</li><li>Turniej możesz usunąć w każdej chwili. Znika wtedy od razu z serwera.</li><li>Turnieje nieaktualizowane przez 180 dni są usuwane automatycznie.</li><li>Zalecamy nie używać danych osobowych w nazwach drużyn.</li></ul><p>Jeśli nie utworzysz linku, wpisane drużyny nie są zapisywane na serwerze. Odwiedziny strony liczymy anonimowo i bez plików cookie (GoatCounter).</p>"
+  ]
+}

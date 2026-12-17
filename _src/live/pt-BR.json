@@ -1,0 +1,85 @@
+{
+  "card_h": "Crie um link para o seu torneio",
+  "card_p": "Mande o link no grupo uma vez só. Você coloca os placares e todos veem os jogos e a classificação ao vivo. Grátis, sem cadastro.",
+  "name": "Nome do torneio",
+  "name_ph": "Copa do Bairro",
+  "win": "Pontos por vitória",
+  "create": "Criar o link",
+  "creating": "Criando…",
+  "err_name": "Dê um nome ao torneio.",
+  "err_net": "Não foi possível salvar. Verifique a conexão e tente de novo.",
+  "err_long": "Os nomes dos times são longos demais, encurte um pouco.",
+  "ready": "Seu link está pronto. Agora mande no grupo.",
+  "wa": "Compartilhar no WhatsApp",
+  "wa_text": "%s: jogos e classificação ao vivo",
+  "copy": "Copiar link",
+  "admin": "Copiar link do organizador",
+  "admin_p": "Você coloca os placares neste aparelho. Para usar outro também, guarde o link do organizador. Quem tiver esse link pode mudar os placares, então não mande no grupo.",
+  "del": "Excluir torneio",
+  "del2": "Tem certeza? Toque de novo para excluir",
+  "deleted": "Torneio excluído.",
+  "hint": "Digite os placares, eles são salvos sozinhos.",
+  "hint_ko": "Se um jogo do mata-mata terminar empatado, toque no time que passa.",
+  "saving": "Salvando…",
+  "saved": "Salvo",
+  "live": "Ao vivo",
+  "table": "Classificação",
+  "matches": "Jogos",
+  "missing": "Torneio não encontrado",
+  "missing_p": "O link pode estar errado ou o torneio pode ter sido excluído.",
+  "loading": "Abrindo o torneio…",
+  "own": "Crie o seu torneio",
+  "mine": "Seus torneios",
+  "keep": "O torneio é excluído 180 dias depois do último placar.",
+  "through": "Passou: %s",
+  "cmp_h2": "Qual é a melhor forma de organizar um torneio pequeno?",
+  "cmp_p": "Para um torneio pequeno, uma planilha resolve. A diferença aparece quando os placares mudam e todos querem ver a classificação atualizada.",
+  "cmp_head": [
+    "",
+    "Site TurnuVolt",
+    "App TurnuVolt",
+    "Excel",
+    "Escrever no grupo"
+  ],
+  "cmp_rows": [
+    [
+      "Monta a tabela de jogos para você",
+      "Sim",
+      "Sim",
+      "Não, é feita à mão",
+      "Não"
+    ],
+    [
+      "Calcula a classificação",
+      "Sim",
+      "Sim",
+      "Se você criar as fórmulas",
+      "Não"
+    ],
+    [
+      "Todos veem os placares atualizados por um link",
+      "Sim",
+      "Não, ficam no seu celular",
+      "Se você compartilhar o arquivo online",
+      "Não, cada placar é escrito de novo"
+    ],
+    [
+      "Pontuação de cada jogo",
+      "3 ou 2 pontos por vitória",
+      "Sim, mais de 60 jogos",
+      "Se você criar as fórmulas",
+      "Não"
+    ],
+    [
+      "Funciona sem internet",
+      "Não",
+      "Sim",
+      "Sim",
+      "Não"
+    ]
+  ],
+  "privacy": [
+    "Links de torneio ao vivo no site",
+    "<p>Esta seção trata do link opcional de torneio no site, não do app. Se você criar um link, o nome do torneio, os nomes dos times, os placares e a hora da última atualização ficam guardados no Supabase, em servidores na Alemanha. Quem tiver o link pode ver essas informações.</p><ul><li>Não pedimos conta, e-mail nem telefone.</li><li>Você pode excluir o torneio quando quiser. Ele é removido do servidor na hora.</li><li>Torneios sem atualização por 180 dias são excluídos automaticamente.</li><li>Recomendamos não usar dados pessoais como nome de time.</li></ul><p>Se você não criar um link, os times digitados não são salvos em nenhum servidor. As visitas ao site são contadas de forma anônima e sem cookies (GoatCounter).</p>"
+  ]
+}

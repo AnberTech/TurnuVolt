@@ -1,0 +1,85 @@
+{
+  "card_h": "Créez un lien pour votre tournoi",
+  "card_p": "Envoyez le lien au groupe une seule fois. Vous saisissez les scores, tout le monde voit les matchs et le classement en direct. Gratuit, sans inscription.",
+  "name": "Nom du tournoi",
+  "name_ph": "Coupe d'été",
+  "win": "Points pour une victoire",
+  "create": "Créer le lien",
+  "creating": "Création…",
+  "err_name": "Donnez un nom à votre tournoi.",
+  "err_net": "Enregistrement impossible. Vérifiez votre connexion et réessayez.",
+  "err_long": "Les noms d'équipe sont trop longs, raccourcissez-les.",
+  "ready": "Votre lien est prêt. Envoyez-le maintenant au groupe.",
+  "wa": "Partager sur WhatsApp",
+  "wa_text": "%s : matchs et classement en direct",
+  "copy": "Copier le lien",
+  "admin": "Copier le lien organisateur",
+  "admin_p": "Vous saisissez les scores sur cet appareil. Pour en utiliser un autre, gardez le lien organisateur. Toute personne qui l'a peut modifier les scores, ne le publiez donc pas dans le groupe.",
+  "del": "Supprimer le tournoi",
+  "del2": "Vous confirmez ? Touchez encore pour supprimer",
+  "deleted": "Tournoi supprimé.",
+  "hint": "Saisissez les scores, ils s'enregistrent tout seuls.",
+  "hint_ko": "Si un match à élimination se termine par un nul, touchez l'équipe qualifiée.",
+  "saving": "Enregistrement…",
+  "saved": "Enregistré",
+  "live": "En direct",
+  "table": "Classement",
+  "matches": "Matchs",
+  "missing": "Tournoi introuvable",
+  "missing_p": "Le lien est peut-être incorrect ou le tournoi a été supprimé.",
+  "loading": "Ouverture du tournoi…",
+  "own": "Créez votre propre tournoi",
+  "mine": "Vos tournois",
+  "keep": "Un tournoi est supprimé 180 jours après le dernier score.",
+  "through": "Qualifié : %s",
+  "cmp_h2": "Quel outil choisir pour un petit tournoi ?",
+  "cmp_p": "Pour un petit tournoi, un tableur suffit. La différence se voit quand les scores changent et que tout le monde veut le classement à jour.",
+  "cmp_head": [
+    "",
+    "Site TurnuVolt",
+    "Application TurnuVolt",
+    "Tableur",
+    "Message au groupe"
+  ],
+  "cmp_rows": [
+    [
+      "Prépare le calendrier pour vous",
+      "Oui",
+      "Oui",
+      "Non, à la main",
+      "Non"
+    ],
+    [
+      "Calcule le classement",
+      "Oui",
+      "Oui",
+      "Si vous créez les formules",
+      "Non"
+    ],
+    [
+      "Tout le monde voit les scores à jour par un lien",
+      "Oui",
+      "Non, les scores restent sur votre téléphone",
+      "Si vous partagez le fichier en ligne",
+      "Non, il faut réécrire chaque score"
+    ],
+    [
+      "Points adaptés au jeu",
+      "3 ou 2 points par victoire",
+      "Oui, plus de 60 jeux",
+      "Si vous créez les formules",
+      "Non"
+    ],
+    [
+      "Fonctionne hors ligne",
+      "Non",
+      "Oui",
+      "Oui",
+      "Non"
+    ]
+  ],
+  "privacy": [
+    "Liens de tournoi en direct sur le site",
+    "<p>Cette section concerne le lien de tournoi facultatif du site, pas l'application. Si vous créez un lien, le nom du tournoi, les noms des équipes, les scores et l'heure de la dernière mise à jour sont conservés chez Supabase, sur des serveurs en Allemagne. Toute personne qui connaît le lien peut les voir.</p><ul><li>Aucun compte, e-mail ou numéro de téléphone n'est demandé.</li><li>Vous pouvez supprimer le tournoi à tout moment. Il est aussitôt effacé du serveur.</li><li>Les tournois sans mise à jour pendant 180 jours sont supprimés automatiquement.</li><li>Nous conseillons de ne pas utiliser de données personnelles comme noms d'équipe.</li></ul><p>Sans lien, les équipes que vous saisissez ne sont enregistrées sur aucun serveur. Les visites du site sont comptées de façon anonyme et sans cookies (GoatCounter).</p>"
+  ]
+}

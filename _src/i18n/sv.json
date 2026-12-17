@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Är spelschemageneratorn gratis?",
-      "Ja. Ingen registrering och inga annonser. Spelschemat skapas i din webbläsare; dina lagnamn sparas inte på någon server, de finns bara i adressen till delningslänken."
+      "Ja. Inget konto och ingen reklam. Lagnamnen sparas på en server bara om du skapar en turneringslänk; annars stannar schemat i din webbläsare."
     ],
     [
       "Hur många lag kan jag lägga till?",
@@ -178,7 +178,7 @@
     ],
     [
       "Hur håller jag koll på resultat och tabell?",
-      "Lägg upp samma turnering i TurnuVolt-appen. När du fyller i resultaten räknas tabell, målskillnad och placeringar ut automatiskt, och vinnarna går vidare i slutspelsträdet av sig själva."
+      "Skapa en länk till turneringen när schemat är klart. Du fyller i resultaten och alla som öppnar länken ser matcherna och tabellen live. Vill du arbeta offline eller använda poängregler för ett visst spel kan du skapa turneringen i TurnuVolt-appen."
     ]
   ]
 }

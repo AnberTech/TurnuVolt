@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Il generatore di calendari è gratis?",
-      "Sì. Senza registrazione e senza pubblicità. Il calendario viene creato nel browser; i nomi delle squadre non vengono salvati su alcun server, viaggiano solo nell'indirizzo del link di condivisione."
+      "Sì. Senza registrazione né pubblicità. I nomi delle squadre vengono salvati su un server solo se crei un link del torneo; altrimenti il calendario resta nel tuo browser."
     ],
     [
       "Quante squadre posso aggiungere?",
@@ -178,7 +178,7 @@
     ],
     [
       "Come tengo traccia dei risultati e della classifica?",
-      "Crea lo stesso torneo nell'app TurnuVolt. Mentre inserisci i risultati, la classifica, la differenza reti e le posizioni vengono calcolate automaticamente e le squadre vincenti avanzano da sole nel tabellone."
+      "Dopo aver generato il calendario, crea un link per il torneo. Tu inserisci i risultati e chi apre il link vede partite e classifica in diretta. Per usarlo offline o con il punteggio di un gioco specifico, crea lo stesso torneo nell'app TurnuVolt."
     ]
   ]
 }

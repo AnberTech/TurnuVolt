@@ -1,0 +1,85 @@
+{
+  "card_h": "Link für dein Turnier erstellen",
+  "card_p": "Schick den Link einmal in die Gruppe. Du trägst die Ergebnisse ein, alle sehen Spiele und Tabelle live. Kostenlos, ohne Anmeldung.",
+  "name": "Name des Turniers",
+  "name_ph": "Sommer-Cup",
+  "win": "Punkte für einen Sieg",
+  "create": "Link erstellen",
+  "creating": "Wird erstellt…",
+  "err_name": "Gib deinem Turnier einen Namen.",
+  "err_net": "Speichern nicht möglich. Prüfe deine Verbindung und versuche es erneut.",
+  "err_long": "Die Teamnamen sind zu lang, bitte kürze sie.",
+  "ready": "Dein Link ist fertig. Schick ihn jetzt in die Gruppe.",
+  "wa": "Über WhatsApp teilen",
+  "wa_text": "%s: Spiele und Live-Tabelle",
+  "copy": "Link kopieren",
+  "admin": "Organisator-Link kopieren",
+  "admin_p": "Du trägst die Ergebnisse auf diesem Gerät ein. Für ein weiteres Gerät brauchst du den Organisator-Link. Wer ihn hat, kann Ergebnisse ändern, also poste ihn nicht in der Gruppe.",
+  "del": "Turnier löschen",
+  "del2": "Sicher? Zum Löschen noch einmal tippen",
+  "deleted": "Turnier gelöscht.",
+  "hint": "Trag die Ergebnisse ein, sie werden automatisch gespeichert.",
+  "hint_ko": "Endet ein K.-o.-Spiel unentschieden, tippe auf das Team, das weiterkommt.",
+  "saving": "Wird gespeichert…",
+  "saved": "Gespeichert",
+  "live": "Live",
+  "table": "Tabelle",
+  "matches": "Spiele",
+  "missing": "Turnier nicht gefunden",
+  "missing_p": "Der Link ist vielleicht falsch oder das Turnier wurde gelöscht.",
+  "loading": "Turnier wird geöffnet…",
+  "own": "Eigenes Turnier erstellen",
+  "mine": "Deine Turniere",
+  "keep": "Ein Turnier wird 180 Tage nach dem letzten Ergebnis gelöscht.",
+  "through": "Weiter: %s",
+  "cmp_h2": "Womit lässt sich ein kleines Turnier am besten verwalten?",
+  "cmp_p": "Für ein kleines Turnier reicht auch eine Excel-Tabelle. Der Unterschied zeigt sich, wenn sich Ergebnisse ändern und alle den aktuellen Stand sehen sollen.",
+  "cmp_head": [
+    "",
+    "TurnuVolt-Website",
+    "TurnuVolt-App",
+    "Excel-Tabelle",
+    "Gruppenchat"
+  ],
+  "cmp_rows": [
+    [
+      "Erstellt den Spielplan für dich",
+      "Ja",
+      "Ja",
+      "Nein, von Hand",
+      "Nein"
+    ],
+    [
+      "Berechnet die Tabelle",
+      "Ja",
+      "Ja",
+      "Mit eigenen Formeln",
+      "Nein"
+    ],
+    [
+      "Alle sehen den aktuellen Stand über einen Link",
+      "Ja",
+      "Nein, Ergebnisse bleiben auf deinem Handy",
+      "Wenn du die Datei online teilst",
+      "Nein, jedes Ergebnis neu schreiben"
+    ],
+    [
+      "Punkteregeln je nach Spiel",
+      "3 oder 2 Punkte pro Sieg",
+      "Ja, über 60 Spiele",
+      "Mit eigenen Formeln",
+      "Nein"
+    ],
+    [
+      "Funktioniert offline",
+      "Nein",
+      "Ja",
+      "Ja",
+      "Nein"
+    ]
+  ],
+  "privacy": [
+    "Live-Turnierlinks auf der Website",
+    "<p>Dieser Abschnitt betrifft den optionalen Turnierlink auf der Website, nicht die App. Wenn Sie einen Link erstellen, werden Turniername, Teamnamen, Ergebnisse und der Zeitpunkt der letzten Änderung bei Supabase auf Servern in Deutschland gespeichert. Jeder, der den Link kennt, kann sie sehen.</p><ul><li>Es werden kein Konto, keine E-Mail-Adresse und keine Telefonnummer verlangt.</li><li>Sie können das Turnier jederzeit löschen. Es wird dann sofort vom Server entfernt.</li><li>Turniere, die 180 Tage nicht aktualisiert werden, werden automatisch gelöscht.</li><li>Wir empfehlen, keine persönlichen Daten als Teamnamen zu verwenden.</li></ul><p>Ohne Link werden Ihre Teams nicht auf einem Server gespeichert. Website-Besuche werden anonym und ohne Cookies gezählt (GoatCounter).</p>"
+  ]
+}

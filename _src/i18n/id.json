@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Apakah generator jadwal pertandingan ini gratis?",
-      "Ya. Tanpa pendaftaran dan tanpa iklan. Jadwal dibuat di browser; nama tim Anda tidak disimpan di server mana pun, hanya terbawa di alamat tautan berbagi."
+      "Ya. Tanpa daftar dan tanpa iklan. Nama tim hanya disimpan di server jika Anda membuat tautan turnamen; jika tidak, jadwal tetap berada di browser Anda."
     ],
     [
       "Berapa banyak tim yang dapat saya tambahkan?",
@@ -178,7 +178,7 @@
     ],
     [
       "Bagaimana cara mencatat skor dan klasemen?",
-      "Siapkan turnamen yang sama di aplikasi TurnuVolt. Saat Anda memasukkan skor, klasemen, selisih gol, dan peringkat dihitung otomatis, sementara para pemenang melaju sendiri melalui bagan turnamen."
+      "Setelah jadwal jadi, buat tautan turnamen. Anda mengisi skor dan siapa pun yang membuka tautan melihat pertandingan serta klasemen secara langsung. Untuk penggunaan tanpa internet atau dengan poin permainan tertentu, buat turnamen yang sama di aplikasi TurnuVolt."
     ]
   ]
 }

@@ -1,0 +1,85 @@
+{
+  "card_h": "Skapa en länk till din turnering",
+  "card_p": "Skicka länken till gruppen en gång. Du fyller i resultaten, alla ser matcherna och tabellen live. Gratis, utan konto.",
+  "name": "Turneringens namn",
+  "name_ph": "Sommarcupen",
+  "win": "Poäng för vinst",
+  "create": "Skapa länken",
+  "creating": "Skapar…",
+  "err_name": "Ge turneringen ett namn.",
+  "err_net": "Det gick inte att spara. Kontrollera anslutningen och försök igen.",
+  "err_long": "Lagnamnen är för långa, korta ner dem.",
+  "ready": "Länken är klar. Skicka den till gruppen nu.",
+  "wa": "Dela på WhatsApp",
+  "wa_text": "%s: matcher och tabell live",
+  "copy": "Kopiera länk",
+  "admin": "Kopiera arrangörslänk",
+  "admin_p": "Du fyller i resultaten på den här enheten. Spara arrangörslänken om du vill använda en till. Alla som har den kan ändra resultat, så lägg inte ut den i gruppen.",
+  "del": "Ta bort turneringen",
+  "del2": "Är du säker? Tryck igen för att ta bort",
+  "deleted": "Turneringen är borttagen.",
+  "hint": "Skriv in resultaten, de sparas automatiskt.",
+  "hint_ko": "Om en utslagsmatch slutar lika trycker du på laget som går vidare.",
+  "saving": "Sparar…",
+  "saved": "Sparat",
+  "live": "Live",
+  "table": "Tabell",
+  "matches": "Matcher",
+  "missing": "Turneringen hittades inte",
+  "missing_p": "Länken kan vara fel eller så har turneringen tagits bort.",
+  "loading": "Öppnar turneringen…",
+  "own": "Skapa en egen turnering",
+  "mine": "Dina turneringar",
+  "keep": "En turnering tas bort 180 dagar efter det senaste resultatet.",
+  "through": "Vidare: %s",
+  "cmp_h2": "Hur sköter man en liten turnering enklast?",
+  "cmp_p": "För en liten turnering räcker Excel. Skillnaden märks när resultaten ändras och alla vill se den aktuella tabellen.",
+  "cmp_head": [
+    "",
+    "TurnuVolts webbplats",
+    "TurnuVolt-appen",
+    "Excel",
+    "Gruppchatt"
+  ],
+  "cmp_rows": [
+    [
+      "Gör spelschemat åt dig",
+      "Ja",
+      "Ja",
+      "Nej, för hand",
+      "Nej"
+    ],
+    [
+      "Räknar ut tabellen",
+      "Ja",
+      "Ja",
+      "Om du gör formlerna",
+      "Nej"
+    ],
+    [
+      "Alla ser aktuella resultat via en länk",
+      "Ja",
+      "Nej, de stannar i din telefon",
+      "Om du delar filen online",
+      "Nej, varje resultat skrivs om"
+    ],
+    [
+      "Poängregler för varje spel",
+      "3 eller 2 poäng för vinst",
+      "Ja, över 60 spel",
+      "Om du gör formlerna",
+      "Nej"
+    ],
+    [
+      "Fungerar offline",
+      "Nej",
+      "Ja",
+      "Ja",
+      "Nej"
+    ]
+  ],
+  "privacy": [
+    "Turneringslänkar live på webbplatsen",
+    "<p>Det här avsnittet gäller den valfria turneringslänken på webbplatsen, inte appen. Om du skapar en länk sparas turneringens namn, lagnamnen, resultaten och tiden för senaste ändringen hos Supabase på servrar i Tyskland. Alla som känner till länken kan se dem.</p><ul><li>Inget konto, ingen e-postadress och inget telefonnummer krävs.</li><li>Du kan ta bort turneringen när som helst. Den raderas då direkt från servern.</li><li>Turneringar som inte uppdateras på 180 dagar tas bort automatiskt.</li><li>Vi rekommenderar att du inte använder personuppgifter som lagnamn.</li></ul><p>Om du inte skapar en länk sparas inte lagen på någon server. Besök på webbplatsen räknas anonymt och utan kakor (GoatCounter).</p>"
+  ]
+}

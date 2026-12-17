@@ -1,0 +1,85 @@
+{
+  "card_h": "Lag en lenke til turneringen din",
+  "card_p": "Send lenken til gruppa én gang. Du skriver inn resultatene, alle ser kampene og tabellen direkte. Gratis og uten konto.",
+  "name": "Navn på turneringen",
+  "name_ph": "Sommercup",
+  "win": "Poeng for seier",
+  "create": "Lag lenken",
+  "creating": "Lager…",
+  "err_name": "Gi turneringen et navn.",
+  "err_net": "Kunne ikke lagre. Sjekk tilkoblingen og prøv igjen.",
+  "err_long": "Lagnavnene er for lange, gjør dem kortere.",
+  "ready": "Lenken er klar. Send den til gruppa nå.",
+  "wa": "Del på WhatsApp",
+  "wa_text": "%s: kamper og tabell direkte",
+  "copy": "Kopier lenke",
+  "admin": "Kopier arrangørlenke",
+  "admin_p": "Du skriver inn resultatene på denne enheten. Ta vare på arrangørlenken hvis du vil bruke en til. Alle som har den, kan endre resultater, så ikke legg den ut i gruppa.",
+  "del": "Slett turneringen",
+  "del2": "Er du sikker? Trykk igjen for å slette",
+  "deleted": "Turneringen er slettet.",
+  "hint": "Skriv inn resultatene, de lagres automatisk.",
+  "hint_ko": "Ender en utslagskamp uavgjort, trykker du på laget som går videre.",
+  "saving": "Lagrer…",
+  "saved": "Lagret",
+  "live": "Direkte",
+  "table": "Tabell",
+  "matches": "Kamper",
+  "missing": "Fant ikke turneringen",
+  "missing_p": "Lenken kan være feil, eller turneringen kan være slettet.",
+  "loading": "Åpner turneringen…",
+  "own": "Lag din egen turnering",
+  "mine": "Dine turneringer",
+  "keep": "En turnering slettes 180 dager etter det siste resultatet.",
+  "through": "Videre: %s",
+  "cmp_h2": "Hva er enklest for en liten turnering?",
+  "cmp_p": "Til en liten turnering holder det med Excel. Forskjellen merkes når resultatene endres og alle vil se den ferskeste tabellen.",
+  "cmp_head": [
+    "",
+    "TurnuVolts nettside",
+    "TurnuVolt-appen",
+    "Excel",
+    "Gruppechat"
+  ],
+  "cmp_rows": [
+    [
+      "Lager kampoppsettet for deg",
+      "Ja",
+      "Ja",
+      "Nei, for hånd",
+      "Nei"
+    ],
+    [
+      "Regner ut tabellen",
+      "Ja",
+      "Ja",
+      "Hvis du lager formlene",
+      "Nei"
+    ],
+    [
+      "Alle ser ferske resultater via en lenke",
+      "Ja",
+      "Nei, de blir på telefonen din",
+      "Hvis du deler filen på nett",
+      "Nei, hvert resultat skrives på nytt"
+    ],
+    [
+      "Poengregler for hvert spill",
+      "3 eller 2 poeng for seier",
+      "Ja, over 60 spill",
+      "Hvis du lager formlene",
+      "Nei"
+    ],
+    [
+      "Virker uten nett",
+      "Nei",
+      "Ja",
+      "Ja",
+      "Nei"
+    ]
+  ],
+  "privacy": [
+    "Direkte turneringslenker på nettsiden",
+    "<p>Denne delen gjelder den valgfrie turneringslenken på nettsiden, ikke appen. Hvis du lager en lenke, lagres turneringens navn, lagnavn, resultater og tidspunktet for siste endring hos Supabase på servere i Tyskland. Alle som kjenner lenken, kan se dem.</p><ul><li>Vi ber ikke om konto, e-post eller telefonnummer.</li><li>Du kan slette turneringen når som helst. Den fjernes da fra serveren med en gang.</li><li>Turneringer som ikke oppdateres på 180 dager, slettes automatisk.</li><li>Vi anbefaler å ikke bruke personopplysninger som lagnavn.</li></ul><p>Lager du ikke en lenke, lagres ikke lagene på noen server. Besøk på nettsiden telles anonymt og uten informasjonskapsler (GoatCounter).</p>"
+  ]
+}

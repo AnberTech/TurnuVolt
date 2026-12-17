@@ -1,0 +1,85 @@
+{
+  "card_h": "Vytvořte odkaz na svůj turnaj",
+  "card_p": "Pošlete odkaz do skupiny jen jednou. Vy zapisujete výsledky a všichni vidí zápasy i tabulku živě. Zdarma a bez registrace.",
+  "name": "Název turnaje",
+  "name_ph": "Letní pohár",
+  "win": "Body za výhru",
+  "create": "Vytvořit odkaz",
+  "creating": "Vytváříme…",
+  "err_name": "Pojmenujte turnaj.",
+  "err_net": "Nepodařilo se uložit. Zkontrolujte připojení a zkuste to znovu.",
+  "err_long": "Názvy týmů jsou příliš dlouhé, zkraťte je.",
+  "ready": "Odkaz je hotový. Teď ho pošlete do skupiny.",
+  "wa": "Sdílet přes WhatsApp",
+  "wa_text": "%s: zápasy a tabulka živě",
+  "copy": "Kopírovat odkaz",
+  "admin": "Kopírovat odkaz pořadatele",
+  "admin_p": "Výsledky zapisujete na tomto zařízení. Chcete-li použít i jiné, uschovejte si odkaz pořadatele. Každý, kdo ho má, může měnit výsledky, proto ho do skupiny nedávejte.",
+  "del": "Smazat turnaj",
+  "del2": "Opravdu? Klepněte znovu pro smazání",
+  "deleted": "Turnaj byl smazán.",
+  "hint": "Zapisujte výsledky, ukládají se samy.",
+  "hint_ko": "Skončí-li vyřazovací zápas remízou, klepněte na tým, který postupuje.",
+  "saving": "Ukládáme…",
+  "saved": "Uloženo",
+  "live": "Živě",
+  "table": "Tabulka",
+  "matches": "Zápasy",
+  "missing": "Turnaj nebyl nalezen",
+  "missing_p": "Odkaz může být chybný nebo byl turnaj smazán.",
+  "loading": "Otevíráme turnaj…",
+  "own": "Vytvořit vlastní turnaj",
+  "mine": "Vaše turnaje",
+  "keep": "Turnaj se smaže 180 dní po posledním zapsaném výsledku.",
+  "through": "Postupuje: %s",
+  "cmp_h2": "Jak nejlépe vést malý turnaj?",
+  "cmp_p": "Na malý turnaj stačí i Excel. Rozdíl poznáte, když se výsledky mění a všichni chtějí vidět aktuální tabulku.",
+  "cmp_head": [
+    "",
+    "Web TurnuVolt",
+    "Aplikace TurnuVolt",
+    "Excel",
+    "Zprávy ve skupině"
+  ],
+  "cmp_rows": [
+    [
+      "Sestaví rozpis za vás",
+      "Ano",
+      "Ano",
+      "Ne, ručně",
+      "Ne"
+    ],
+    [
+      "Počítá tabulku",
+      "Ano",
+      "Ano",
+      "Když si uděláte vzorce",
+      "Ne"
+    ],
+    [
+      "Všichni vidí aktuální výsledky z odkazu",
+      "Ano",
+      "Ne, zůstávají ve vašem telefonu",
+      "Když soubor sdílíte online",
+      "Ne, každý výsledek se píše znovu"
+    ],
+    [
+      "Bodování podle hry",
+      "3 nebo 2 body za výhru",
+      "Ano, přes 60 her",
+      "Když si uděláte vzorce",
+      "Ne"
+    ],
+    [
+      "Funguje bez internetu",
+      "Ne",
+      "Ano",
+      "Ano",
+      "Ne"
+    ]
+  ],
+  "privacy": [
+    "Živé odkazy na turnaje na webu",
+    "<p>Tato část se týká volitelného odkazu na turnaj na webu, ne aplikace. Pokud odkaz vytvoříte, název turnaje, názvy týmů, výsledky a čas poslední změny se uloží u služby Supabase na serverech v Německu. Uvidí je každý, kdo odkaz zná.</p><ul><li>Nepožadujeme účet, e-mail ani telefonní číslo.</li><li>Turnaj můžete kdykoli smazat. Ze serveru se odstraní ihned.</li><li>Turnaje neaktualizované 180 dní se mažou automaticky.</li><li>Doporučujeme nepoužívat v názvech týmů osobní údaje.</li></ul><p>Pokud odkaz nevytvoříte, zadané týmy se na server neukládají. Návštěvy webu se počítají anonymně a bez cookies (GoatCounter).</p>"
+  ]
+}

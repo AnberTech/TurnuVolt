@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Công cụ tạo lịch thi đấu này có miễn phí không?",
-      "Có. Hoàn toàn miễn phí, không cần đăng ký và không có quảng cáo. Lịch thi đấu được tạo ngay trên trình duyệt của bạn; tên các đội không được lưu trên máy chủ nào, chỉ nằm trong địa chỉ của liên kết chia sẻ."
+      "Có. Không cần đăng ký và không có quảng cáo. Tên đội chỉ được lưu trên máy chủ khi bạn tạo liên kết giải đấu; nếu không, lịch thi đấu chỉ nằm trong trình duyệt của bạn."
     ],
     [
       "Tôi có thể thêm tối đa bao nhiêu đội?",
@@ -178,7 +178,7 @@
     ],
     [
       "Làm sao để cập nhật tỉ số và theo dõi bảng xếp hạng?",
-      "Hãy tạo giải đấu tương tự trong ứng dụng TurnuVolt. Khi bạn nhập tỉ số, bảng xếp hạng, hiệu số và thứ hạng sẽ được tính tự động, đồng thời đội thắng trong nhánh đấu loại trực tiếp cũng tự động đi tiếp vào vòng trong."
+      "Sau khi xếp lịch, hãy tạo liên kết cho giải đấu. Bạn nhập tỉ số, ai mở liên kết cũng xem được trận đấu và bảng xếp hạng trực tiếp. Nếu muốn dùng khi không có mạng hoặc theo cách tính điểm của một môn cụ thể, hãy tạo giải đấu này trong ứng dụng TurnuVolt."
     ]
   ]
 }

@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Er generatoren for kampoppsett gratis?",
-      "Ja. Ingen registrering og ingen annonser. Kampoppsettet lages i nettleseren; lagnavnene dine lagres ikke på noen server, de ligger bare i adressen til delingslenken."
+      "Ja. Ingen konto og ingen reklame. Lagnavnene lagres på en server bare hvis du lager en turneringslenke; ellers blir oppsettet i nettleseren din."
     ],
     [
       "Hvor mange lag kan jeg legge til?",
@@ -178,7 +178,7 @@
     ],
     [
       "Hvordan følger jeg resultater og tabell?",
-      "Sett opp den samme turneringen i TurnuVolt-appen. Når du registrerer resultater, beregnes tabell, målforskjell og plasseringer automatisk, og vinnerne går videre i sluttspilltreet av seg selv."
+      "Lag en lenke til turneringen når kampoppsettet er klart. Du skriver inn resultatene, og alle som åpner lenken, ser kampene og tabellen direkte. Vil du bruke det uten nett eller med poengregler for et bestemt spill, kan du lage turneringen i TurnuVolt-appen."
     ]
   ]
 }

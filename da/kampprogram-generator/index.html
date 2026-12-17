@@ -575,9 +575,33 @@ a.toolcta{width:calc(100% - 32px)}
   .rc li .ph,.rc li .v,.rc li.bye{color:#555}
 }
 
+.lv-new,.lv,.lv-mine{margin-top:22px}.lv>*+*{margin-top:18px}
+.lv-h{margin:0 0 8px;font:800 clamp(22px,4.6vw,30px)/1.1 var(--display);letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.lv-p{margin:0 0 14px;color:#B9C5D3;font-size:16px;line-height:1.5;max-width:64ch}.lv-p b{color:var(--gold)}
+#lv-form{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}#lv-form label{display:grid;gap:8px;font-weight:600;color:var(--muted);font-size:14.5px}#lv-form label:first-child{flex:1 1 240px}
+#lv-form input,#lv-form select{min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid rgba(234,242,255,.14);background:#070B10;color:var(--flood);font:600 16px/1.2 var(--sans);width:100%}
+#lv-form .btn-gold,.lv-btns .btn-gold{margin:0;border:0;cursor:pointer}
+.lv-btns .btn-gold{text-decoration:none}.lv-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}.lv a.fx-ghost{display:inline-flex;align-items:center;text-decoration:none}
+.lv details summary{cursor:pointer;color:var(--muted);font-weight:600;min-height:44px;display:flex;align-items:center}.lv-del{color:#FF9483}
+.lv-msg{margin:0;color:var(--muted);font-weight:600;text-align:center}.lv-msg:empty{display:none}
+.lv-live{color:var(--gold)}.lv-champ{margin:0;text-align:center;font:800 clamp(26px,6vw,40px)/1.1 var(--display);color:var(--gold);text-transform:uppercase}
+.lv-tbl .fx-table{max-width:none}.lv-tbl .fx-table th:nth-child(2),.lv-tbl .fx-table td:nth-child(2){text-align:start;width:60%;font-family:var(--sans);font-size:15px;letter-spacing:0;overflow-wrap:anywhere}
+.lv .rc li .v{display:flex;gap:4px;align-items:center;letter-spacing:.04em}.lv .rc li .sc{color:#fff;font-size:18px;white-space:nowrap}
+.lv .rc li input{width:42px;min-width:0;height:44px;padding:0;text-align:center;border-radius:10px;border:1px solid rgba(234,242,255,.2);background:#070B10;color:#fff;font:700 17px/1 var(--sans);-moz-appearance:textfield}
+.lv .rc li input::-webkit-inner-spin-button{display:none}
+.lv .rc li.won-h .h,.lv .rc li.won-a .a{color:var(--gold)}
+.lv .rc li button.tm{all:unset;cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px}.lv .rc li button.tm:focus-visible{outline:2px solid var(--gold)}
+.lv-foot{justify-content:center;margin-top:26px!important}
+.lv-mine{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;color:var(--muted)}.lv-mine a{color:var(--gold);font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.cmp{max-width:none!important;font:500 15px/1.35 var(--sans)!important;letter-spacing:0!important;min-width:680px}.cmp th{text-transform:none!important;color:#fff!important}.cmp td,.cmp th{text-align:start!important;vertical-align:top}.cmp td:nth-child(2){color:#fff;font-weight:700}
+.is-live .fx>:not(.lv):not(.fx-app):not([hidden]){display:none}.is-live .dsub{display:none}.fx [hidden]{display:none!important}
+@media print{.lv-btns,.lv details,.lv-p,.lv-new,.lv-mine{display:none!important}}
+.lv .rc li .thr{grid-column:1/-1;text-align:center;color:var(--gold);font-size:14px}
+@media (max-width:819px){.fx-app .stores{justify-content:center}}
+
 </style>
 <script>window.goatcounter={path:function(p){return "/TurnuVolt"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","sameAs":["https://apps.apple.com/developer/id1811127694","https://play.google.com/store/apps/dev?id=8544528764901482268","https://github.com/AnberTech","https://alternativeto.net/user/anbertech/"]},{"@type":"WebApplication","@id":"https://turnuvolt.anbertech.app/da/kampprogram-generator/#app","name":"Kampprogram-generator","url":"https://turnuvolt.anbertech.app/da/kampprogram-generator/","description":"Indtast holdnavnene, og få en turneringsplan med kampprogram og stilling til alle-mod-alle eller knockout på få sekunder. Mulighed for ude og hjemme, og hold, der sidder over, håndteres automatisk. Gratis, uden tilmelding og direkte i browseren; udskriv eller del planen.","applicationCategory":"SportsApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"da","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Liga","Knockout","Ude og hjemme (dobbelt alle-mod-alle)","Udskriv","Kopiér link"],"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TurnuVolt","item":"https://turnuvolt.anbertech.app/da/"},{"@type":"ListItem","position":2,"name":"Kampprogram-generator","item":"https://turnuvolt.anbertech.app/da/kampprogram-generator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Er kampprogram-generatoren gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Ingen tilmelding og ingen reklamer. Kampprogrammet laves i din browser; dine holdnavne gemmes ikke på en server, de ligger kun i adressen på delingslinket."}},{"@type":"Question","name":"Hvor mange hold kan jeg tilføje?","acceptedAnswer":{"@type":"Answer","text":"Du kan lave et kampprogram til liga eller knockout med 2 til 64 hold."}},{"@type":"Question","name":"Kan jeg lave et ligakampprogram med et ulige antal hold?","acceptedAnswer":{"@type":"Answer","text":"Ja. Ét hold sidder over i hver runde, og når ligaen er slut, har alle hold spillet det samme antal kampe."}},{"@type":"Question","name":"Hvad er dobbelt alle-mod-alle?","acceptedAnswer":{"@type":"Answer","text":"Et kampprogram, hvor hvert opgør spilles to gange, og ude- og hjemmehold byttes om i anden halvdel. Det fordobler antallet af kampe."}},{"@type":"Question","name":"Kan jeg udskrive eller dele kampprogrammet?","acceptedAnswer":{"@type":"Answer","text":"Ja. Udskriv giver dig en overskuelig udskrift, Kopiér lægger kampprogrammet på din udklipsholder som tekst, og Kopiér link opretter et link, der åbner det samme kampprogram."}},{"@type":"Question","name":"Hvordan holder jeg styr på resultater og stilling?","acceptedAnswer":{"@type":"Answer","text":"Opret den samme turnering i TurnuVolt-appen. Når du indtaster resultater, beregnes stilling, målforskel og placeringer automatisk, og vinderne går selv videre i knockout-træet."}}],"@id":"https://turnuvolt.anbertech.app/da/kampprogram-generator/#faq"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","sameAs":["https://apps.apple.com/developer/id1811127694","https://play.google.com/store/apps/dev?id=8544528764901482268","https://github.com/AnberTech","https://alternativeto.net/user/anbertech/"]},{"@type":"WebApplication","@id":"https://turnuvolt.anbertech.app/da/kampprogram-generator/#app","name":"Kampprogram-generator","url":"https://turnuvolt.anbertech.app/da/kampprogram-generator/","description":"Indtast holdnavnene, og få en turneringsplan med kampprogram og stilling til alle-mod-alle eller knockout på få sekunder. Mulighed for ude og hjemme, og hold, der sidder over, håndteres automatisk. Gratis, uden tilmelding og direkte i browseren; udskriv eller del planen.","applicationCategory":"SportsApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"da","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Liga","Knockout","Ude og hjemme (dobbelt alle-mod-alle)","Udskriv","Kopiér link"],"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TurnuVolt","item":"https://turnuvolt.anbertech.app/da/"},{"@type":"ListItem","position":2,"name":"Kampprogram-generator","item":"https://turnuvolt.anbertech.app/da/kampprogram-generator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Er kampprogram-generatoren gratis?","acceptedAnswer":{"@type":"Answer","text":"Ja. Ingen konto og ingen reklamer. Holdnavnene gemmes kun på en server, hvis du opretter et turneringslink; ellers bliver programmet i din browser."}},{"@type":"Question","name":"Hvor mange hold kan jeg tilføje?","acceptedAnswer":{"@type":"Answer","text":"Du kan lave et kampprogram til liga eller knockout med 2 til 64 hold."}},{"@type":"Question","name":"Kan jeg lave et ligakampprogram med et ulige antal hold?","acceptedAnswer":{"@type":"Answer","text":"Ja. Ét hold sidder over i hver runde, og når ligaen er slut, har alle hold spillet det samme antal kampe."}},{"@type":"Question","name":"Hvad er dobbelt alle-mod-alle?","acceptedAnswer":{"@type":"Answer","text":"Et kampprogram, hvor hvert opgør spilles to gange, og ude- og hjemmehold byttes om i anden halvdel. Det fordobler antallet af kampe."}},{"@type":"Question","name":"Kan jeg udskrive eller dele kampprogrammet?","acceptedAnswer":{"@type":"Answer","text":"Ja. Udskriv giver dig en overskuelig udskrift, Kopiér lægger kampprogrammet på din udklipsholder som tekst, og Kopiér link opretter et link, der åbner det samme kampprogram."}},{"@type":"Question","name":"Hvordan holder jeg styr på resultater og stilling?","acceptedAnswer":{"@type":"Answer","text":"Opret et link til turneringen, når kampprogrammet er klar. Du skriver resultaterne, og alle med linket ser kampene og stillingen live. Vil du arbejde offline eller bruge pointregler for et bestemt spil, kan du oprette turneringen i TurnuVolt-appen."}}],"@id":"https://turnuvolt.anbertech.app/da/kampprogram-generator/#faq"}]}</script>
 </head>
 <body>
 <details class="lang-menu"><summary aria-label="Sprog / Language"><img src="../../assets/img/flags/da.svg" alt="" width="20" height="14" decoding="async" />DA</summary><nav class="lm-list" aria-label="Sprog / Language"><a href="https://turnuvolt.anbertech.app/fikstur/" hreflang="tr" lang="tr"><img src="../../assets/img/flags/tr.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Türkçe</span></a><a href="https://turnuvolt.anbertech.app/en/fixture-generator/" hreflang="en" lang="en"><img src="../../assets/img/flags/en.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">English</span></a><a href="https://turnuvolt.anbertech.app/ar/fixture-generator/" hreflang="ar" lang="ar"><img src="../../assets/img/flags/ar.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">العربية</span></a><a href="https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/" hreflang="cs" lang="cs"><img src="../../assets/img/flags/cs.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Čeština</span></a><a href="https://turnuvolt.anbertech.app/da/kampprogram-generator/" hreflang="da" lang="da" aria-current="page"><img src="../../assets/img/flags/da.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Dansk</span></a><a href="https://turnuvolt.anbertech.app/de/spielplan-generator/" hreflang="de" lang="de"><img src="../../assets/img/flags/de.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Deutsch</span></a><a href="https://turnuvolt.anbertech.app/el/fixture-generator/" hreflang="el" lang="el"><img src="../../assets/img/flags/el.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Ελληνικά</span></a><a href="https://turnuvolt.anbertech.app/es/generador-de-calendarios/" hreflang="es" lang="es"><img src="../../assets/img/flags/es.png" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Español</span></a><a href="https://turnuvolt.anbertech.app/es-mx/generador-de-rol-de-juegos/" hreflang="es-MX" lang="es-MX"><img src="../../assets/img/flags/es-mx.png" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Español (México)</span></a><a href="https://turnuvolt.anbertech.app/fa/fixture-generator/" hreflang="fa" lang="fa"><img src="../../assets/img/flags/fa.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">فارسی</span></a><a href="https://turnuvolt.anbertech.app/fi/otteluohjelma-generaattori/" hreflang="fi" lang="fi"><img src="../../assets/img/flags/fi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Suomi</span></a><a href="https://turnuvolt.anbertech.app/fr/generateur-calendrier/" hreflang="fr" lang="fr"><img src="../../assets/img/flags/fr.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Français</span></a><a href="https://turnuvolt.anbertech.app/he/fixture-generator/" hreflang="he" lang="he"><img src="../../assets/img/flags/he.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">עברית</span></a><a href="https://turnuvolt.anbertech.app/hi/fixture-generator/" hreflang="hi" lang="hi"><img src="../../assets/img/flags/hi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">हिन्दी</span></a><a href="https://turnuvolt.anbertech.app/hu/sorsolas-generator/" hreflang="hu" lang="hu"><img src="../../assets/img/flags/hu.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Magyar</span></a><a href="https://turnuvolt.anbertech.app/id/generator-jadwal-pertandingan/" hreflang="id" lang="id"><img src="../../assets/img/flags/id.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Bahasa Indonesia</span></a><a href="https://turnuvolt.anbertech.app/it/generatore-calendario-tornei/" hreflang="it" lang="it"><img src="../../assets/img/flags/it.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Italiano</span></a><a href="https://turnuvolt.anbertech.app/ja/fixture-generator/" hreflang="ja" lang="ja"><img src="../../assets/img/flags/ja.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">日本語</span></a><a href="https://turnuvolt.anbertech.app/ko/fixture-generator/" hreflang="ko" lang="ko"><img src="../../assets/img/flags/ko.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">한국어</span></a><a href="https://turnuvolt.anbertech.app/ms/penjana-jadual-perlawanan/" hreflang="ms" lang="ms"><img src="../../assets/img/flags/ms.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Bahasa Melayu</span></a><a href="https://turnuvolt.anbertech.app/nb/kampoppsett-generator/" hreflang="nb" lang="nb"><img src="../../assets/img/flags/nb.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Norsk bokmål</span></a><a href="https://turnuvolt.anbertech.app/nl/speelschema-generator/" hreflang="nl" lang="nl"><img src="../../assets/img/flags/nl.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Nederlands</span></a><a href="https://turnuvolt.anbertech.app/pl/generator-terminarza/" hreflang="pl" lang="pl"><img src="../../assets/img/flags/pl.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Polski</span></a><a href="https://turnuvolt.anbertech.app/pt-br/gerador-de-tabela-de-jogos/" hreflang="pt-BR" lang="pt-BR"><img src="../../assets/img/flags/pt-br.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Português (Brasil)</span></a><a href="https://turnuvolt.anbertech.app/pt-pt/gerador-de-calendarios/" hreflang="pt-PT" lang="pt-PT"><img src="../../assets/img/flags/pt-pt.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Português (Portugal)</span></a><a href="https://turnuvolt.anbertech.app/ro/generator-program-meciuri/" hreflang="ro" lang="ro"><img src="../../assets/img/flags/ro.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Română</span></a><a href="https://turnuvolt.anbertech.app/ru/fixture-generator/" hreflang="ru" lang="ru"><img src="../../assets/img/flags/ru.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Русский</span></a><a href="https://turnuvolt.anbertech.app/sv/spelschema-generator/" hreflang="sv" lang="sv"><img src="../../assets/img/flags/sv.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Svenska</span></a><a href="https://turnuvolt.anbertech.app/th/fixture-generator/" hreflang="th" lang="th"><img src="../../assets/img/flags/th.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">ไทย</span></a><a href="https://turnuvolt.anbertech.app/uk/fixture-generator/" hreflang="uk" lang="uk"><img src="../../assets/img/flags/uk.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Українська</span></a><a href="https://turnuvolt.anbertech.app/vi/tao-lich-thi-dau/" hreflang="vi" lang="vi"><img src="../../assets/img/flags/vi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Tiếng Việt</span></a><a href="https://turnuvolt.anbertech.app/zh-hans/fixture-generator/" hreflang="zh-Hans" lang="zh-Hans"><img src="../../assets/img/flags/zh-hans.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">简体中文</span></a><a href="https://turnuvolt.anbertech.app/zh-hant/fixture-generator/" hreflang="zh-Hant" lang="zh-Hant"><img src="../../assets/img/flags/zh-hant.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">繁體中文</span></a></nav></details><script>(function(d){var m=d.querySelector(".lang-menu");if(!m)return;d.addEventListener("click",function(e){if(m.open&&!m.contains(e.target))m.open=false});d.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})(document);</script>
@@ -635,6 +659,33 @@ Ulve" spellcheck="false" autocapitalize="words"></textarea>
     </div>
     <div class="fx-rounds" id="fx-rounds"></div>
   </section>
+  <section class="fx-card lv-new" id="lv-new" hidden>
+    <h2 class="lv-h">Lav et link til din turnering</h2>
+    <p class="lv-p">Send linket til gruppen én gang. Du skriver resultaterne, alle ser kampene og stillingen live. Gratis og uden konto.</p>
+    <form id="lv-form" novalidate>
+      <label>Turneringens navn<input id="lv-name" maxlength="60" placeholder="Sommercup" autocomplete="off" /></label>
+      <label id="lv-win-w">Point for sejr<select id="lv-win"><option>3</option><option>2</option></select></label>
+      <button type="submit" class="btn-gold" id="lv-go">Opret linket</button>
+    </form>
+    <p class="fx-err" id="lv-err" role="alert"></p>
+  </section>
+
+  <section class="lv" id="lv" hidden>
+    <div class="fx-card lv-top" id="lv-owner" hidden>
+      <h2 class="lv-h" id="lv-ready">Dit link er klar. Send det til gruppen nu.</h2>
+      <div class="lv-btns"><a class="btn-gold lv-wa" target="_blank" rel="noopener">Del på WhatsApp</a><button type="button" class="fx-ghost lv-copy">Kopiér link</button></div>
+      <p class="lv-p">Skriv resultaterne, de gemmes automatisk. <span id="lv-ko-hint" hidden>Ender en knockoutkamp uafgjort, så tryk på det hold, der går videre.</span> <b id="lv-state" role="status"></b></p>
+      <details><summary>Kopiér arrangørlink</summary><p class="lv-p">Du skriver resultaterne på denne enhed. Gem arrangørlinket, hvis du også vil bruge en anden. Alle, der har det, kan ændre resultater, så læg det ikke i gruppen. En turnering slettes 180 dage efter det seneste resultat.</p>
+        <div class="lv-btns"><button type="button" class="fx-ghost" id="lv-admin">Kopiér arrangørlink</button><button type="button" class="fx-ghost lv-del" id="lv-del">Slet turneringen</button></div></details>
+    </div>
+    <p class="lv-msg" id="lv-msg" role="status"></p>
+    <p class="lv-champ" id="lv-champ" hidden></p>
+    <div class="fx-card lv-tbl" id="lv-tbl" hidden><h2 class="lv-h">Stilling</h2><div class="tbl-wrap"><table class="fx-table"><thead><tr id="lv-th"></tr></thead><tbody id="lv-tb"></tbody></table></div></div>
+    <h2 class="fx-sum" id="lv-mh" hidden>Kampe</h2>
+    <div class="fx-rounds" id="lv-rounds"></div>
+    <div class="lv-btns lv-foot" id="lv-guest" hidden><a class="fx-ghost lv-wa" target="_blank" rel="noopener">Del på WhatsApp</a><button type="button" class="fx-ghost lv-copy">Kopiér link</button><a class="btn-gold" id="lv-own" href="?">Lav din egen turnering</a></div>
+  </section>
+  <nav class="lv-mine" id="lv-mine" hidden><b>Dine turneringer</b></nav>
 
 
   <section class="toolcta fx-app" aria-labelledby="fx-app-h">
@@ -671,12 +722,15 @@ Ulve" spellcheck="false" autocapitalize="words"></textarea>
 
     <h2>Hvordan beregnes stillingen i en liga?</h2>
     <p>I spil som fodbold giver en sejr <b>3</b> point, en uafgjort kamp <b>1</b> og et nederlag <b>0</b>; hold med lige mange point adskilles først på målforskel og derefter på scorede mål. I spil uden uafgjorte kampe, som basketball, giver en sejr 2 point. I volleyball giver en sejr på 3-0 eller 3-1 3 point, en sejr på 3-2 giver 2 point, og et nederlag på 2-3 giver 1 point. TurnuVolt anvender automatisk reglerne for det spil, du vælger.</p>
+    <h2>Hvordan styrer man nemmest en lille turnering?</h2>
+    <p>Til en lille turnering er Excel fint nok. Forskellen ses, når resultaterne ændrer sig, og alle vil se den aktuelle stilling.</p>
+    <div class="tbl-wrap"><table class="fx-table cmp"><thead><tr><th scope="col"></th><th scope="col">TurnuVolts hjemmeside</th><th scope="col">TurnuVolt-appen</th><th scope="col">Excel</th><th scope="col">Gruppechat</th></tr></thead><tbody><tr><th scope="row">Laver kampprogrammet for dig</th><td>Ja</td><td>Ja</td><td>Nej, i hånden</td><td>Nej</td></tr><tr><th scope="row">Beregner stillingen</th><td>Ja</td><td>Ja</td><td>Hvis du laver formlerne</td><td>Nej</td></tr><tr><th scope="row">Alle ser de nyeste resultater via et link</th><td>Ja</td><td>Nej, de bliver på din telefon</td><td>Hvis du deler filen online</td><td>Nej, hvert resultat skrives igen</td></tr><tr><th scope="row">Pointregler for hvert spil</th><td>3 eller 2 point for sejr</td><td>Ja, over 60 spil</td><td>Hvis du laver formlerne</td><td>Nej</td></tr><tr><th scope="row">Virker offline</th><td>Nej</td><td>Ja</td><td>Ja</td><td>Nej</td></tr></tbody></table></div>
   </article>
 
   <section class="faq" aria-labelledby="fx-faq-h">
   <p class="eyebrow">Ofte stillede spørgsmål</p>
   <h2 class="h2" id="fx-faq-h">Spørgsmål om kampprogrammer</h2>
-  <details class="qa"><summary>Er kampprogram-generatoren gratis?</summary><p>Ja. Ingen tilmelding og ingen reklamer. Kampprogrammet laves i din browser; dine holdnavne gemmes ikke på en server, de ligger kun i adressen på delingslinket.</p></details><details class="qa"><summary>Hvor mange hold kan jeg tilføje?</summary><p>Du kan lave et kampprogram til liga eller knockout med 2 til 64 hold.</p></details><details class="qa"><summary>Kan jeg lave et ligakampprogram med et ulige antal hold?</summary><p>Ja. Ét hold sidder over i hver runde, og når ligaen er slut, har alle hold spillet det samme antal kampe.</p></details><details class="qa"><summary>Hvad er dobbelt alle-mod-alle?</summary><p>Et kampprogram, hvor hvert opgør spilles to gange, og ude- og hjemmehold byttes om i anden halvdel. Det fordobler antallet af kampe.</p></details><details class="qa"><summary>Kan jeg udskrive eller dele kampprogrammet?</summary><p>Ja. Udskriv giver dig en overskuelig udskrift, Kopiér lægger kampprogrammet på din udklipsholder som tekst, og Kopiér link opretter et link, der åbner det samme kampprogram.</p></details><details class="qa"><summary>Hvordan holder jeg styr på resultater og stilling?</summary><p>Opret den samme turnering i TurnuVolt-appen. Når du indtaster resultater, beregnes stilling, målforskel og placeringer automatisk, og vinderne går selv videre i knockout-træet.</p></details>
+  <details class="qa"><summary>Er kampprogram-generatoren gratis?</summary><p>Ja. Ingen konto og ingen reklamer. Holdnavnene gemmes kun på en server, hvis du opretter et turneringslink; ellers bliver programmet i din browser.</p></details><details class="qa"><summary>Hvor mange hold kan jeg tilføje?</summary><p>Du kan lave et kampprogram til liga eller knockout med 2 til 64 hold.</p></details><details class="qa"><summary>Kan jeg lave et ligakampprogram med et ulige antal hold?</summary><p>Ja. Ét hold sidder over i hver runde, og når ligaen er slut, har alle hold spillet det samme antal kampe.</p></details><details class="qa"><summary>Hvad er dobbelt alle-mod-alle?</summary><p>Et kampprogram, hvor hvert opgør spilles to gange, og ude- og hjemmehold byttes om i anden halvdel. Det fordobler antallet af kampe.</p></details><details class="qa"><summary>Kan jeg udskrive eller dele kampprogrammet?</summary><p>Ja. Udskriv giver dig en overskuelig udskrift, Kopiér lægger kampprogrammet på din udklipsholder som tekst, og Kopiér link opretter et link, der åbner det samme kampprogram.</p></details><details class="qa"><summary>Hvordan holder jeg styr på resultater og stilling?</summary><p>Opret et link til turneringen, når kampprogrammet er klar. Du skriver resultaterne, og alle med linket ser kampene og stillingen live. Vil du arbejde offline eller bruge pointregler for et bestemt spil, kan du oprette turneringen i TurnuVolt-appen.</p></details>
 </section>
 </main>
 
@@ -686,7 +740,7 @@ Ulve" spellcheck="false" autocapitalize="words"></textarea>
   &copy; <span id="y"></span> TurnuVolt &ndash; AnberTech
 </footer>
 
-<script>window.FX={"lang":"da","locale":"da","teamWord":"Hold","r":{"final":"Finale","semi":"Semifinale","quarter":"Kvartfinale","roundOf":"Runde med %d"},"t":{"week":"Spillerunde %d","byeRow":"%s sidder over i denne runde","koBye":"%s sidder over og går videre til næste runde","winnerOf":"Vinder af #%d","sumLeague":"%1$d hold · %2$d runder · %3$d kampe","sumKo":"%1$d hold · %2$d runder · %3$d kampe","copied":"Kopieret","linkCopied":"Link kopieret","errMin":"Indtast mindst 2 hold.","errMax":"Du kan højst have 64 hold.","errDup":"To hold har samme navn: %s"}};</script>
+<script>window.FX={"lang":"da","locale":"da","teamWord":"Hold","r":{"final":"Finale","semi":"Semifinale","quarter":"Kvartfinale","roundOf":"Runde med %d"},"t":{"week":"Spillerunde %d","byeRow":"%s sidder over i denne runde","koBye":"%s sidder over og går videre til næste runde","winnerOf":"Vinder af #%d","sumLeague":"%1$d hold · %2$d runder · %3$d kampe","sumKo":"%1$d hold · %2$d runder · %3$d kampe","copied":"Kopieret","linkCopied":"Link kopieret","errMin":"Indtast mindst 2 hold.","errMax":"Du kan højst have 64 hold.","errDup":"To hold har samme navn: %s"},"live":{"name":"Turneringens navn","name_ph":"Sommercup","win":"Point for sejr","create":"Opret linket","creating":"Opretter…","err_name":"Giv turneringen et navn.","err_net":"Det kunne ikke gemmes. Tjek din forbindelse, og prøv igen.","err_long":"Holdnavnene er for lange, gør dem kortere.","ready":"Dit link er klar. Send det til gruppen nu.","wa":"Del på WhatsApp","wa_text":"%s: kampe og stilling live","copy":"Kopiér link","admin":"Kopiér arrangørlink","admin_p":"Du skriver resultaterne på denne enhed. Gem arrangørlinket, hvis du også vil bruge en anden. Alle, der har det, kan ændre resultater, så læg det ikke i gruppen.","del":"Slet turneringen","del2":"Er du sikker? Tryk igen for at slette","deleted":"Turneringen er slettet.","hint":"Skriv resultaterne, de gemmes automatisk.","hint_ko":"Ender en knockoutkamp uafgjort, så tryk på det hold, der går videre.","saving":"Gemmer…","saved":"Gemt","live":"Live","table":"Stilling","matches":"Kampe","missing":"Turneringen blev ikke fundet","missing_p":"Linket er måske forkert, eller turneringen er slettet.","loading":"Åbner turneringen…","own":"Lav din egen turnering","mine":"Dine turneringer","keep":"En turnering slettes 180 dage efter det seneste resultat.","through":"Videre: %s"},"champ":"Mester","cols":["Hold","K","V","U","T","MF","P"]};</script>
 <script>
 (function(){
   var D=document, W=window, F=W.FX, T=F.t;
@@ -883,6 +937,149 @@ Ulve" spellcheck="false" autocapitalize="words"></textarea>
     dbl.checked=/^(1|true|yes)$/i.test(q.get('d')||q.get('double')||'');
     run(false);
   } else setFormat('league');
+  /* ---- Canlı turnuva linki (#l=KİMLİK, yönetici: &k=ANAHTAR). Veri: Supabase `turnuvolt` projesi, yalnız tv_* işlevleri; tablo ve testler TurnuVolt_Local/canli ---- */
+  (function(){
+    var L=F.live; if(!L) return;
+    var API='https://upsbsdsknozhymxmlyyd.supabase.co/rest/v1/rpc/', PK='sb_publishable_2RWs-NluC9QK-yiD6tAOpg_bQCtaXqN';   /* PK herkese açık anahtar; tabloya erişim vermez */
+    function $(i){ return D.getElementById('lv-'+i); }
+    function rnd(n){ var A='abcdefghjkmnpqrstuvwxyz23456789',s='',b=new Uint8Array(1); while(s.length<n){ crypto.getRandomValues(b); if(b[0]<248) s+=A[b[0]%31]; } return s; }
+    function store(v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem('tv_live')||'{}')||{}; localStorage.setItem('tv_live',JSON.stringify(v)); }catch(_){ return {}; } }
+    function remember(id,n,k){ var s=store(); s[id]={n:n,k:k}; store(s); }
+    function ev(n){ try{ W.goatcounter.count({path:'tv/'+String(F.lang).toLowerCase()+'/'+n,title:'Canlı turnuva',event:true}); }catch(_){} }
+    function rpc(f,b){ return fetch(API+f,{method:'POST',cache:'no-store',headers:{apikey:PK,'Content-Type':'application/json'},body:JSON.stringify(b)}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
+    function load(id,v){ return rpc('tv_oku',{p_id:id,p_v:v||0}); }
+
+    /* kurma kartı */
+    W.lvOffer=function(res){ $('new').hidden=false; $('win-w').hidden=res.format!=='league'; $('err').textContent=''; };
+    $('form').addEventListener('submit',function(e){
+      e.preventDefault(); if(!last) return;
+      var n=$('name').value.replace(/\s+/g,' ').trim(), go=$('go'), id=rnd(10), key=rnd(20), t=last.teams.join('\n');
+      if(!n){ $('err').textContent=L.err_name; $('name').focus(); return; }
+      if(t.length>4000){ $('err').textContent=L.err_long; return; }
+      go.disabled=true; go.textContent=L.creating; $('err').textContent='';
+      rpc('tv_kur',{p_id:id,p_key:key,p_n:n,p_f:last.format,p_d:!!(last.format==='league'&&last.double),p_w:+$('win').value,p_t:t,p_g:F.lang}).then(function(){
+        remember(id,n,key); ev('canli-kur');
+        history.pushState(null,'',location.pathname+'#l='+id); open(id,key); W.scrollTo(0,0);
+      },function(){ $('err').textContent=L.err_net; }).then(function(){ go.disabled=false; go.textContent=L.create; });
+    });
+    var mine=store(), ids=Object.keys(mine).slice(-8).reverse();
+    if(ids.length){ ids.forEach(function(i){ var a=D.createElement('a'); a.href='#l='+i; a.textContent=mine[i].n; $('mine').appendChild(a); }); $('mine').hidden=false; }
+
+    /* turnuva ekranı */
+    var id, key, P, S, rounds, poll, half={}, shown={}, dirty={}, timer, busy=false, again=false;
+    function parse(s){ var o={}; s.split(';').forEach(function(x){ var m=/^(\d+):(\d{1,3})-(\d{1,3})([ha]?)$/.exec(x); if(m) o[m[1]]=[+m[2],+m[3],m[4]]; }); return o; }
+    function pack(o){ return Object.keys(o).map(function(k){ return k+':'+o[k][0]+'-'+o[k][1]+(o[k][2]||''); }).join(';'); }
+    function take(pub){
+      P=pub; S=parse(P.s); for(var k in dirty){ if(dirty[k]) S[k]=dirty[k]; else delete S[k]; }
+      var t=P.t.split('\n'); rounds=P.f==='league'?league(t,P.d):knockout(t);
+    }
+    function winner(no){ var r=S[no]; return r?(r[0]>r[1]?'h':r[1]>r[0]?'a':r[2]||null):null; }
+    /* eleme: {t:ad} ya da {w:maç no} → takım adı */
+    var byNo={};
+    function team(s){ if(s.t!=null) return s.t; var m=byNo[s.w], w=winner(s.w); return m&&w?team(m[w]):null; }
+    function table(){
+      var T0={}, names=P.t.split('\n'); names.forEach(function(n){ T0[n]={n:n,p:0,w:0,d:0,l:0,f:0,a:0,pt:0}; });
+      var k=0; rounds.forEach(function(rd){ rd.m.forEach(function(p){ var r=S[k++]; if(!r) return; var h=T0[p[0]],a=T0[p[1]];
+        h.p++;a.p++;h.f+=r[0];h.a+=r[1];a.f+=r[1];a.a+=r[0];
+        if(r[0]===r[1]){h.d++;a.d++;h.pt++;a.pt++;}else{ var x=r[0]>r[1]?h:a,y=x===h?a:h; x.w++;y.l++;x.pt+=P.w; } }); });
+      var rows=names.map(function(n){return T0[n]}).sort(function(x,y){ return y.pt-x.pt||(y.f-y.a)-(x.f-x.a)||y.f-x.f||x.n.localeCompare(y.n,F.locale); });
+      $('tb').innerHTML=rows.map(function(r,i){ return '<tr><td>'+[i+1,'<bdi>'+esc(r.n)+'</bdi>',r.p,r.w,r.d,r.l,'<bdi dir="ltr">'+(r.f-r.a>0?'+':'')+(r.f-r.a)+'</bdi>','<b>'+r.pt+'</b>'].join('</td><td>')+'</td></tr>'; }).join('');
+      $('tbl').hidden=false;
+    }
+    function row(k,h,a,ph,pa,ko,no){
+      var r=S[k], q=r||half[k]||['',''], w=ko?winner(k):(r&&r[0]!==r[1]?(r[0]>r[1]?'h':'a'):''), tie=ko&&r&&r[0]===r[1], mid;
+      function nm(t,p,s){ if(t==null) return '<span class="ph">'+esc(p)+'</span>'; return key&&tie?'<button type="button" class="tm" data-k="'+k+'" data-s="'+s+'">'+esc(t)+'</button>':esc(t); }
+      if(key&&h!=null&&a!=null) mid=[0,1].map(function(i){ return '<input type="number" inputmode="numeric" min="0" max="999" data-k="'+k+'" data-i="'+i+'" aria-label="'+esc(i?a:h)+'" value="'+q[i]+'">'; }).join('–');
+      else mid=r?'<span class="sc">'+r[0]+' – '+r[1]+'</span>':'VS';
+      return '<li data-row="'+k+'" class="'+(w?'won-'+w:'')+'">'+(no?'<span class="no">#'+no+'</span>':'')+'<span class="h">'+nm(h,ph,'h')+'</span><span class="v" dir="ltr">'+mid+'</span><span class="a">'+nm(a,pa,'a')+'</span>'+
+        (tie&&w?'<span class="thr">'+esc(fmt(L.through,w==='h'?h:a))+'</span>':'')+'</li>';
+    }
+    function champ(){ var f=rounds[rounds.length-1].m[0], ch=winner(f.no)&&team({w:f.no}); $('champ').hidden=!ch; $('champ').textContent=ch?'🏆 '+F.champ+': '+ch:''; }
+    function draw(full){
+      var html='', k=0, act=D.activeElement, foc=act&&act.dataset&&act.dataset.k!=null&&act.dataset.i!=null?[act.dataset.k,act.dataset.i]:null;
+      if(P.f==='league') rounds.forEach(function(rd,i){
+        html+='<div class="rc"><h3>'+esc(fmt(T.week,i+1))+'</h3><ol>'+rd.m.map(function(p){ return row(k++,p[0],p[1]); }).join('')+(rd.bye!=null?'<li class="bye">'+esc(fmt(T.byeRow,rd.bye))+'</li>':'')+'</ol></div>'; });
+      else {
+        byNo={}; rounds.forEach(function(rd){ rd.m.forEach(function(m){ byNo[m.no]=m; }); });
+        rounds.forEach(function(rd){ html+='<div class="rc ko"><h3>'+esc(rd.name)+'</h3><ol>'+rd.m.map(function(m){ return row(m.no,team(m.h),team(m.a),sideText(m.h),sideText(m.a),true,m.no); }).join('')+
+          rd.byes.map(function(t){ return '<li class="bye">'+esc(fmt(T.koBye,t))+'</li>'; }).join('')+'</ol></div>'; });
+champ();
+      }
+      /* Yalnız değişen satır yenilenir: yazılmakta olan skor ve telefon klavyesi kaybolmasın */
+      var box=$('rounds'), tmp=D.createElement('div'), next={}; tmp.innerHTML=html;
+      [].forEach.call(tmp.querySelectorAll('[data-row]'),function(li){ next[li.dataset.row]=li.outerHTML.replace(/ value="\d*"/g,''); });
+      if(full||!box.firstChild) box.innerHTML=html;
+      else [].forEach.call(tmp.querySelectorAll('[data-row]'),function(li){ var k=li.dataset.row; if(next[k]!==shown[k]) box.querySelector('[data-row="'+k+'"]').replaceWith(li); });
+      shown=next;
+      if(foc){ var el=box.querySelector('input[data-k="'+foc[0]+'"][data-i="'+foc[1]+'"]'); if(el&&el!==D.activeElement) el.focus(); }
+      if(P.f==='league') table();
+    }
+    /* elemede bir maçın sonucu değişirse ondan beslenen sonraki turların skoru geçersizleşir */
+    function clearNext(no){ rounds.forEach(function(rd){ rd.m.forEach(function(m){ if(m.h.w===no||m.a.w===no){ delete half[m.no]; if(S[m.no]){ delete S[m.no]; dirty[m.no]=null; } clearNext(m.no); } }); }); }
+    function change(k,v){
+      var old=P.f==='knockout'?winner(k):null;
+      if(v) S[k]=v; else delete S[k]; dirty[k]=v||null;
+      if(P.f==='knockout'&&winner(k)!==old) clearNext(+k);
+      $('state').textContent=L.saving; clearTimeout(timer); timer=setTimeout(save,700);
+    }
+    function save(tries){
+      if(busy){ again=true; return; } busy=true; tries=typeof tries==='number'?tries:0;
+      var sent=dirty, v=P.v, body=pack(S); dirty={};
+      function back(){ for(var k in sent) if(!(k in dirty)) dirty[k]=sent[k]; }
+      rpc('tv_yaz',{p_id:id,p_key:key,p_v:v,p_s:body}).then(function(nv){
+        if(nv===null){ busy=false; return gone(); }
+        if(nv===0){ back(); if(tries>=3) return fail();   /* başka cihaz önce yazmış: son hali al, üstüne bizimkini ekle */
+          return load(id).then(function(p){ busy=false; if(!p) return gone(); take(p); draw(true); save(tries+1); }); }
+        P.v=nv; P.s=body; busy=false; if(again||Object.keys(dirty).length){ again=false; save(); } else $('state').textContent=L.saved;
+      }).catch(function(){ back(); fail(); });
+      function fail(){ busy=false; $('state').textContent=L.err_net; clearTimeout(timer); timer=setTimeout(save,5000); }
+    }
+    $('rounds').addEventListener('input',function(e){
+      var k=e.target.dataset.k; if(k==null) return;
+      var v=[].map.call($('rounds').querySelectorAll('input[data-k="'+k+'"]'),function(i){ return i.value.trim(); });
+      if(v[0]===''||v[1]===''){ half[k]=v; if(S[k]) change(k,null); }
+      else { delete half[k]; v=v.map(function(x){ return Math.max(0,Math.min(999,parseInt(x,10)||0)); }); change(k,[v[0],v[1],'']); }
+      if(P.f==='league') table(); else champ();
+    });
+    $('rounds').addEventListener('change',function(){ setTimeout(function(){ draw(); },0); });
+    $('rounds').addEventListener('click',function(e){ var b=e.target.closest('button.tm'); if(!b) return; var r=S[b.dataset.k]; if(r){ change(b.dataset.k,[r[0],r[1],b.dataset.s]); draw(); } });
+
+    function gone(){ clearInterval(poll); clearTimeout(timer); $('owner').hidden=$('tbl').hidden=$('mh').hidden=$('champ').hidden=true; $('rounds').innerHTML=''; $('guest').hidden=false;
+      [].forEach.call(D.querySelectorAll('#lv-guest .lv-wa,#lv-guest .lv-copy'),function(x){ x.hidden=true; }); D.querySelector('.dtitle').textContent=L.missing; $('msg').textContent=L.missing_p; }
+    function link(){ return location.origin+location.pathname+'#l='+id; }
+    function show(){
+      D.querySelector('.dtitle').textContent=P.n; D.title=P.n+' | TurnuVolt';
+      $('msg').innerHTML=key?'':'<span class="lv-live">● '+esc(L.live)+'</span>'; $('owner').hidden=!key; $('guest').hidden=!!key; $('mh').hidden=false; $('ko-hint').hidden=P.f==='league';
+      [].forEach.call(D.querySelectorAll('.lv-wa'),function(a){ a.href='https://wa.me/?text='+encodeURIComponent(fmt(L.wa_text,P.n)+'\n'+link()); });
+      draw(true);
+    }
+    function check(){ if(D.hidden||busy||Object.keys(dirty).length) return; load(id,P.v).then(function(p){ if(!p) return gone(); if(p.v>P.v&&p.n&&!busy&&!Object.keys(dirty).length){ take(p); show(); } },function(){}); }
+    function open(i,k){
+      id=i; key=k||null; D.documentElement.classList.add('is-live'); D.getElementById('lv').hidden=false; $('msg').textContent=L.loading;
+      $('th').innerHTML=['#'].concat(F.cols).map(function(c){ return '<th>'+esc(c)+'</th>'; }).join('');
+      $('own').href=location.pathname;
+      load(id).then(function(p){
+        if(!p) return gone();
+        take(p); if(key) remember(id,P.n,key); else ev('canli-izle'); show();
+        /* sayfa açıkken 10 saniyede bir yeni skor var mı diye bakar */
+        poll=setInterval(check,10000); D.addEventListener('visibilitychange',check);
+      },function(){ $('msg').textContent=L.err_net; setTimeout(function(){ open(i,k); },4000); });
+    }
+    [].forEach.call(D.querySelectorAll('.lv-copy'),function(b){ b.addEventListener('click',function(){ copy(link(),this,T.linkCopied); ev('canli-paylas'); }); });
+    [].forEach.call(D.querySelectorAll('.lv-wa'),function(b){ b.addEventListener('click',function(){ ev('canli-paylas'); }); });
+    $('admin').addEventListener('click',function(){ copy(link()+'&k='+key,this,T.linkCopied); });
+    $('del').addEventListener('click',function(){ var b=this;
+      if(!b.dataset.sure){ b.dataset.sure=1; b.textContent=L.del2; setTimeout(function(){ delete b.dataset.sure; b.textContent=L.del; },5000); return; }
+      clearTimeout(timer); rpc('tv_sil',{p_id:id,p_key:key}).then(function(){ var s=store(); delete s[id]; store(s); gone(); D.querySelector('.dtitle').textContent=L.deleted; $('msg').textContent=''; },function(){ $('state').textContent=L.err_net; });
+    });
+    var h=new URLSearchParams(location.hash.slice(1)), hid=h.get('l');
+    W.addEventListener('hashchange',function(){ if(/[#&]l=/.test(location.hash)) location.reload(); });
+    W.addEventListener('popstate',function(){ if(id&&!/[#&]l=/.test(location.hash)) location.reload(); });
+    if(hid&&/^[a-z2-9]{10}$/.test(hid)){
+      var hk=h.get('k'); if(hk&&/^[a-z2-9]{20}$/.test(hk)) history.replaceState(null,'',location.pathname+location.search+'#l='+hid); else hk=(store()[hid]||{}).k;
+      open(hid,hk);
+    } else if(hid){ D.documentElement.classList.add('is-live'); D.getElementById('lv').hidden=false; gone(); }
+  })();
 })();
 </script>
 </body>

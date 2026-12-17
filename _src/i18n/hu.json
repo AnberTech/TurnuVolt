@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Ingyenes a sorsolásgenerátor?",
-      "Igen. Nem kell regisztrálni, és nincsenek reklámok. A sorsolás a böngésződben készül el; a csapatneveket nem tároljuk szerveren, csak a megosztási link címe tartalmazza őket."
+      "Igen. Regisztráció és reklám nélkül. A csapatnevek csak akkor kerülnek szerverre, ha bajnokságlinket készítesz; különben a sorsolás a böngésződben marad."
     ],
     [
       "Hány csapatot adhatok hozzá?",
@@ -178,7 +178,7 @@
     ],
     [
       "Hogyan követhetem az eredményeket és a tabellát?",
-      "Állítsd be ugyanezt a bajnokságot a TurnuVolt alkalmazásban. Az eredmények rögzítésekor a rendszer automatikusan kiszámítja a tabellát, a gólkülönbséget és a helyezéseket, a győztesek pedig maguktól továbbjutnak az ágrajzon."
+      "A sorsolás után készíts linket a bajnoksághoz. Te írod be az eredményeket, és aki megnyitja a linket, élőben látja a meccseket és a tabellát. Ha internet nélkül vagy egy adott játék pontozásával használnád, hozd létre a bajnokságot a TurnuVolt alkalmazásban."
     ]
   ]
 }

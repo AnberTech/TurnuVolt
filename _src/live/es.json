@@ -1,0 +1,85 @@
+{
+  "card_h": "Crea un enlace para tu torneo",
+  "card_p": "Envía el enlace al grupo una sola vez. Tú pones los resultados y todos ven los partidos y la clasificación en directo. Gratis y sin registro.",
+  "name": "Nombre del torneo",
+  "name_ph": "Copa de Verano",
+  "win": "Puntos por victoria",
+  "create": "Crear el enlace",
+  "creating": "Creando…",
+  "err_name": "Ponle un nombre al torneo.",
+  "err_net": "No se pudo guardar. Revisa tu conexión e inténtalo de nuevo.",
+  "err_long": "Los nombres de los equipos son demasiado largos, acórtalos.",
+  "ready": "Tu enlace está listo. Ahora envíalo al grupo.",
+  "wa": "Compartir por WhatsApp",
+  "wa_text": "%s: partidos y clasificación en directo",
+  "copy": "Copiar enlace",
+  "admin": "Copiar enlace de organizador",
+  "admin_p": "Los resultados se ponen desde este dispositivo. Para usar también otro, guarda el enlace de organizador. Quien lo tenga puede cambiar los resultados, así que no lo publiques en el grupo.",
+  "del": "Eliminar torneo",
+  "del2": "¿Seguro? Toca otra vez para eliminar",
+  "deleted": "Torneo eliminado.",
+  "hint": "Escribe los resultados, se guardan solos.",
+  "hint_ko": "Si un partido de eliminatoria acaba en empate, toca el equipo que pasa.",
+  "saving": "Guardando…",
+  "saved": "Guardado",
+  "live": "En directo",
+  "table": "Clasificación",
+  "matches": "Partidos",
+  "missing": "Torneo no encontrado",
+  "missing_p": "Puede que el enlace sea incorrecto o que el torneo se haya eliminado.",
+  "loading": "Abriendo el torneo…",
+  "own": "Crea tu propio torneo",
+  "mine": "Tus torneos",
+  "keep": "El torneo se elimina 180 días después del último resultado.",
+  "through": "Pasa: %s",
+  "cmp_h2": "¿Con qué conviene llevar un torneo pequeño?",
+  "cmp_p": "Para un torneo pequeño también sirve Excel. La diferencia se nota cuando cambian los resultados y todos quieren ver la clasificación al día.",
+  "cmp_head": [
+    "",
+    "Web de TurnuVolt",
+    "App de TurnuVolt",
+    "Excel",
+    "Escribir en el grupo"
+  ],
+  "cmp_rows": [
+    [
+      "Prepara el calendario por ti",
+      "Sí",
+      "Sí",
+      "No, se escribe a mano",
+      "No"
+    ],
+    [
+      "Calcula la clasificación",
+      "Sí",
+      "Sí",
+      "Si creas las fórmulas",
+      "No"
+    ],
+    [
+      "Todos ven los resultados al día con un enlace",
+      "Sí",
+      "No, se quedan en tu teléfono",
+      "Si compartes el archivo en línea",
+      "No, hay que escribir cada resultado"
+    ],
+    [
+      "Puntuación según el juego",
+      "3 o 2 puntos por victoria",
+      "Sí, más de 60 juegos",
+      "Si creas las fórmulas",
+      "No"
+    ],
+    [
+      "Funciona sin internet",
+      "No",
+      "Sí",
+      "Sí",
+      "No"
+    ]
+  ],
+  "privacy": [
+    "Enlaces de torneo en directo en la web",
+    "<p>Este apartado trata del enlace de torneo opcional de la web, no de la app. Si creas un enlace, el nombre del torneo, los nombres de los equipos, los resultados y la hora de la última actualización se guardan en Supabase, en servidores de Alemania. Cualquiera que conozca el enlace puede verlos.</p><ul><li>No se pide cuenta, correo electrónico ni número de teléfono.</li><li>Puedes eliminar el torneo cuando quieras. Se borra del servidor al instante.</li><li>Los torneos que no se actualizan en 180 días se eliminan automáticamente.</li><li>Recomendamos no usar datos personales como nombres de equipo.</li></ul><p>Si no creas un enlace, los equipos que escribes no se guardan en ningún servidor. Las visitas a la web se cuentan de forma anónima y sin cookies (GoatCounter).</p>"
+  ]
+}

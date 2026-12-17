@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Onko otteluohjelmageneraattori ilmainen?",
-      "Kyllä. Rekisteröitymistä tai mainoksia ei ole. Otteluohjelma luodaan selaimessasi; joukkueiden nimiä ei tallenneta palvelimelle, ne kulkevat vain jakolinkin osoitteessa."
+      "Kyllä. Ei rekisteröitymistä eikä mainoksia. Joukkueiden nimet tallennetaan palvelimelle vain, jos luot turnauslinkin; muuten otteluohjelma pysyy selaimessasi."
     ],
     [
       "Kuinka monta joukkuetta voin lisätä?",
@@ -178,7 +178,7 @@
     ],
     [
       "Miten seuraan tuloksia ja sarjataulukkoa?",
-      "Luo sama turnaus TurnuVolt-sovelluksessa. Kun syötät tuloksia, sarjataulukko, maaliero ja sijoitukset lasketaan automaattisesti, ja voittajat etenevät pudotuspelikaaviossa itsestään."
+      "Kun otteluohjelma on valmis, luo turnaukselle linkki. Sinä syötät tulokset, ja kaikki linkin avaavat näkevät ottelut ja sarjataulukon reaaliajassa. Jos haluat toimia ilman nettiä tai käyttää tietyn pelin pisteytystä, luo turnaus TurnuVolt-sovelluksessa."
     ]
   ]
 }

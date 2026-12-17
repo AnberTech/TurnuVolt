@@ -1,0 +1,85 @@
+{
+  "card_h": "Luo linkki turnaukseesi",
+  "card_p": "Lähetä linkki ryhmään kerran. Sinä syötät tulokset, ja kaikki näkevät ottelut ja sarjataulukon reaaliajassa. Ilmainen, ei rekisteröitymistä.",
+  "name": "Turnauksen nimi",
+  "name_ph": "Kesäcup",
+  "win": "Pisteet voitosta",
+  "create": "Luo linkki",
+  "creating": "Luodaan…",
+  "err_name": "Anna turnaukselle nimi.",
+  "err_net": "Tallennus ei onnistunut. Tarkista yhteys ja yritä uudelleen.",
+  "err_long": "Joukkueiden nimet ovat liian pitkiä, lyhennä niitä.",
+  "ready": "Linkki on valmis. Lähetä se nyt ryhmään.",
+  "wa": "Jaa WhatsAppissa",
+  "wa_text": "%s: ottelut ja sarjataulukko reaaliajassa",
+  "copy": "Kopioi linkki",
+  "admin": "Kopioi järjestäjän linkki",
+  "admin_p": "Syötät tulokset tällä laitteella. Jos haluat käyttää toistakin laitetta, säilytä järjestäjän linkki. Kuka tahansa sen saanut voi muuttaa tuloksia, joten älä julkaise sitä ryhmässä.",
+  "del": "Poista turnaus",
+  "del2": "Oletko varma? Poista napauttamalla uudelleen",
+  "deleted": "Turnaus poistettu.",
+  "hint": "Kirjoita tulokset, ne tallentuvat itsestään.",
+  "hint_ko": "Jos pudotuspeli päättyy tasan, napauta jatkoon pääsevää joukkuetta.",
+  "saving": "Tallennetaan…",
+  "saved": "Tallennettu",
+  "live": "Live",
+  "table": "Sarjataulukko",
+  "matches": "Ottelut",
+  "missing": "Turnausta ei löytynyt",
+  "missing_p": "Linkki voi olla väärä tai turnaus on poistettu.",
+  "loading": "Avataan turnausta…",
+  "own": "Luo oma turnaus",
+  "mine": "Omat turnauksesi",
+  "keep": "Turnaus poistetaan 180 päivän kuluttua viimeisestä tuloksesta.",
+  "through": "Jatkoon: %s",
+  "cmp_h2": "Millä pientä turnausta kannattaa pyörittää?",
+  "cmp_p": "Pieneen turnaukseen riittää Excelkin. Ero näkyy, kun tulokset muuttuvat ja kaikki haluavat nähdä ajantasaisen taulukon.",
+  "cmp_head": [
+    "",
+    "TurnuVoltin sivusto",
+    "TurnuVolt-sovellus",
+    "Excel",
+    "Ryhmäviestit"
+  ],
+  "cmp_rows": [
+    [
+      "Laatii otteluohjelman puolestasi",
+      "Kyllä",
+      "Kyllä",
+      "Ei, tehdään käsin",
+      "Ei"
+    ],
+    [
+      "Laskee sarjataulukon",
+      "Kyllä",
+      "Kyllä",
+      "Jos teet kaavat itse",
+      "Ei"
+    ],
+    [
+      "Kaikki näkevät uusimmat tulokset linkistä",
+      "Kyllä",
+      "Ei, ne jäävät puhelimeesi",
+      "Jos jaat tiedoston verkossa",
+      "Ei, jokainen tulos kirjoitetaan uudelleen"
+    ],
+    [
+      "Pelikohtainen pisteytys",
+      "3 tai 2 pistettä voitosta",
+      "Kyllä, yli 60 peliä",
+      "Jos teet kaavat itse",
+      "Ei"
+    ],
+    [
+      "Toimii ilman nettiä",
+      "Ei",
+      "Kyllä",
+      "Kyllä",
+      "Ei"
+    ]
+  ],
+  "privacy": [
+    "Turnauslinkit sivustolla",
+    "<p>Tämä osio koskee sivuston valinnaista turnauslinkkiä, ei sovellusta. Jos luot linkin, turnauksen nimi, joukkueiden nimet, tulokset ja viimeisimmän muutoksen aika tallennetaan Supabaseen, palvelimille Saksassa. Kuka tahansa linkin tunteva voi nähdä ne.</p><ul><li>Emme pyydä tiliä, sähköpostiosoitetta tai puhelinnumeroa.</li><li>Voit poistaa turnauksen milloin tahansa. Se poistuu palvelimelta heti.</li><li>Turnaukset, joita ei päivitetä 180 päivään, poistetaan automaattisesti.</li><li>Suosittelemme, ettet käytä henkilötietoja joukkueiden niminä.</li></ul><p>Jos et luo linkkiä, kirjoittamiasi joukkueita ei tallenneta palvelimelle. Sivuston käynnit lasketaan nimettömästi ja ilman evästeitä (GoatCounter).</p>"
+  ]
+}

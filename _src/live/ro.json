@@ -1,0 +1,85 @@
+{
+  "card_h": "Creează un link pentru turneul tău",
+  "card_p": "Trimite linkul în grup o singură dată. Tu introduci scorurile, iar toți văd meciurile și clasamentul în direct. Gratuit, fără cont.",
+  "name": "Numele turneului",
+  "name_ph": "Cupa Verii",
+  "win": "Puncte pentru victorie",
+  "create": "Creează linkul",
+  "creating": "Se creează…",
+  "err_name": "Dă un nume turneului.",
+  "err_net": "Nu s-a putut salva. Verifică conexiunea și încearcă din nou.",
+  "err_long": "Numele echipelor sunt prea lungi, scurtează-le.",
+  "ready": "Linkul este gata. Acum trimite-l în grup.",
+  "wa": "Distribuie pe WhatsApp",
+  "wa_text": "%s: meciuri și clasament în direct",
+  "copy": "Copiază linkul",
+  "admin": "Copiază linkul de organizator",
+  "admin_p": "Introduci scorurile de pe acest dispozitiv. Ca să folosești și altul, păstrează linkul de organizator. Oricine îl are poate schimba scorurile, așa că nu-l publica în grup.",
+  "del": "Șterge turneul",
+  "del2": "Sigur? Atinge din nou pentru a șterge",
+  "deleted": "Turneul a fost șters.",
+  "hint": "Scrie scorurile, se salvează singure.",
+  "hint_ko": "Dacă un meci eliminatoriu se termină la egalitate, atinge echipa care merge mai departe.",
+  "saving": "Se salvează…",
+  "saved": "Salvat",
+  "live": "În direct",
+  "table": "Clasament",
+  "matches": "Meciuri",
+  "missing": "Turneul nu a fost găsit",
+  "missing_p": "Linkul poate fi greșit sau turneul a fost șters.",
+  "loading": "Se deschide turneul…",
+  "own": "Creează-ți propriul turneu",
+  "mine": "Turneele tale",
+  "keep": "Un turneu este șters la 180 de zile după ultimul scor.",
+  "through": "Merge mai departe: %s",
+  "cmp_h2": "Care e cea mai bună cale de a ține un turneu mic?",
+  "cmp_p": "Pentru un turneu mic e bun și Excel. Diferența se vede când scorurile se schimbă și toți vor clasamentul la zi.",
+  "cmp_head": [
+    "",
+    "Site-ul TurnuVolt",
+    "Aplicația TurnuVolt",
+    "Excel",
+    "Mesaje în grup"
+  ],
+  "cmp_rows": [
+    [
+      "Face programul pentru tine",
+      "Da",
+      "Da",
+      "Nu, se scrie de mână",
+      "Nu"
+    ],
+    [
+      "Calculează clasamentul",
+      "Da",
+      "Da",
+      "Dacă faci formulele",
+      "Nu"
+    ],
+    [
+      "Toți văd scorurile la zi dintr-un link",
+      "Da",
+      "Nu, rămân pe telefonul tău",
+      "Dacă distribui fișierul online",
+      "Nu, scrii din nou fiecare scor"
+    ],
+    [
+      "Punctaj după joc",
+      "3 sau 2 puncte pentru victorie",
+      "Da, peste 60 de jocuri",
+      "Dacă faci formulele",
+      "Nu"
+    ],
+    [
+      "Funcționează fără internet",
+      "Nu",
+      "Da",
+      "Da",
+      "Nu"
+    ]
+  ],
+  "privacy": [
+    "Linkuri de turneu în direct pe site",
+    "<p>Această secțiune se referă la linkul opțional de turneu de pe site, nu la aplicație. Dacă creați un link, numele turneului, numele echipelor, scorurile și ora ultimei modificări sunt păstrate la Supabase, pe servere din Germania. Oricine știe linkul le poate vedea.</p><ul><li>Nu cerem cont, e-mail sau număr de telefon.</li><li>Puteți șterge turneul oricând. Este eliminat imediat de pe server.</li><li>Turneele neactualizate timp de 180 de zile sunt șterse automat.</li><li>Recomandăm să nu folosiți date personale ca nume de echipe.</li></ul><p>Dacă nu creați un link, echipele scrise nu sunt salvate pe niciun server. Vizitele pe site sunt numărate anonim și fără cookie-uri (GoatCounter).</p>"
+  ]
+}

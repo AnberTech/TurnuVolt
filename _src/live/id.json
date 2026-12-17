@@ -1,0 +1,85 @@
+{
+  "card_h": "Buat tautan untuk turnamen Anda",
+  "card_p": "Kirim tautan ke grup cukup sekali. Anda mengisi skor, semua orang melihat pertandingan dan klasemen secara langsung. Gratis, tanpa daftar.",
+  "name": "Nama turnamen",
+  "name_ph": "Piala Musim Panas",
+  "win": "Poin kemenangan",
+  "create": "Buat tautan",
+  "creating": "Membuat…",
+  "err_name": "Beri nama turnamen Anda.",
+  "err_net": "Gagal menyimpan. Periksa koneksi lalu coba lagi.",
+  "err_long": "Nama tim terlalu panjang, mohon dipersingkat.",
+  "ready": "Tautan Anda siap. Sekarang kirim ke grup.",
+  "wa": "Bagikan lewat WhatsApp",
+  "wa_text": "%s: pertandingan dan klasemen langsung",
+  "copy": "Salin tautan",
+  "admin": "Salin tautan panitia",
+  "admin_p": "Skor diisi dari perangkat ini. Untuk memakai perangkat lain juga, simpan tautan panitia. Siapa pun yang memilikinya bisa mengubah skor, jadi jangan bagikan di grup.",
+  "del": "Hapus turnamen",
+  "del2": "Yakin? Ketuk lagi untuk menghapus",
+  "deleted": "Turnamen dihapus.",
+  "hint": "Tulis skornya, tersimpan otomatis.",
+  "hint_ko": "Jika laga sistem gugur berakhir seri, ketuk tim yang lolos.",
+  "saving": "Menyimpan…",
+  "saved": "Tersimpan",
+  "live": "Langsung",
+  "table": "Klasemen",
+  "matches": "Pertandingan",
+  "missing": "Turnamen tidak ditemukan",
+  "missing_p": "Tautannya mungkin salah atau turnamennya sudah dihapus.",
+  "loading": "Membuka turnamen…",
+  "own": "Buat turnamen sendiri",
+  "mine": "Turnamen Anda",
+  "keep": "Turnamen dihapus 180 hari setelah skor terakhir.",
+  "through": "Lolos: %s",
+  "cmp_h2": "Apa cara terbaik mengelola turnamen kecil?",
+  "cmp_p": "Untuk turnamen kecil, Excel pun cukup. Bedanya terasa saat skor berubah dan semua orang ingin melihat klasemen terbaru.",
+  "cmp_head": [
+    "",
+    "Situs TurnuVolt",
+    "Aplikasi TurnuVolt",
+    "Excel",
+    "Tulis di grup"
+  ],
+  "cmp_rows": [
+    [
+      "Menyusun jadwal untuk Anda",
+      "Ya",
+      "Ya",
+      "Tidak, ditulis manual",
+      "Tidak"
+    ],
+    [
+      "Menghitung klasemen",
+      "Ya",
+      "Ya",
+      "Jika Anda membuat rumusnya",
+      "Tidak"
+    ],
+    [
+      "Semua melihat skor terbaru lewat tautan",
+      "Ya",
+      "Tidak, tersimpan di ponsel Anda",
+      "Jika berkas dibagikan online",
+      "Tidak, tiap skor ditulis ulang"
+    ],
+    [
+      "Poin sesuai permainan",
+      "3 atau 2 poin kemenangan",
+      "Ya, lebih dari 60 permainan",
+      "Jika Anda membuat rumusnya",
+      "Tidak"
+    ],
+    [
+      "Berfungsi tanpa internet",
+      "Tidak",
+      "Ya",
+      "Ya",
+      "Tidak"
+    ]
+  ],
+  "privacy": [
+    "Tautan turnamen langsung di situs",
+    "<p>Bagian ini tentang tautan turnamen opsional di situs, bukan aplikasi. Jika Anda membuat tautan, nama turnamen, nama tim, skor, dan waktu perubahan terakhir disimpan di Supabase pada server di Jerman. Siapa pun yang tahu tautannya dapat melihatnya.</p><ul><li>Kami tidak meminta akun, email, atau nomor telepon.</li><li>Anda dapat menghapus turnamen kapan saja. Datanya langsung hilang dari server.</li><li>Turnamen yang tidak diperbarui selama 180 hari dihapus otomatis.</li><li>Sebaiknya jangan gunakan data pribadi sebagai nama tim.</li></ul><p>Jika Anda tidak membuat tautan, tim yang Anda tulis tidak disimpan di server mana pun. Kunjungan situs dihitung secara anonim dan tanpa cookie (GoatCounter).</p>"
+  ]
+}

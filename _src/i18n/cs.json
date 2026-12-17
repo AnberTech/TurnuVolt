@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Je generátor rozpisu zápasů zdarma?",
-      "Ano. Bez registrace a bez reklam. Rozpis zápasů se vytváří přímo v prohlížeči; názvy týmů se neukládají na žádný server, nese je jen adresa odkazu pro sdílení."
+      "Ano. Bez registrace a bez reklam. Názvy týmů se na server uloží jen tehdy, když vytvoříte odkaz na turnaj; jinak rozpis zůstává ve vašem prohlížeči."
     ],
     [
       "Kolik týmů můžu přidat?",
@@ -178,7 +178,7 @@
     ],
     [
       "Jak můžu sledovat výsledky a tabulku?",
-      "Založte stejný turnaj v aplikaci TurnuVolt. Při zadávání výsledků se tabulka, rozdíl skóre i pořadí počítají automaticky a vítězové sami postupují pavoukem."
+      "Po sestavení rozpisu vytvořte odkaz na turnaj. Vy zapisujete výsledky a každý, kdo odkaz otevře, vidí zápasy i tabulku živě. Pokud chcete fungovat bez internetu nebo s bodováním konkrétní hry, založte turnaj v aplikaci TurnuVolt."
     ]
   ]
 }

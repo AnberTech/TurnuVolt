@@ -158,7 +158,7 @@
   "faq_fx": [
     [
       "Is de speelschemagenerator gratis?",
-      "Ja. Zonder registratie en zonder advertenties. Het speelschema wordt in je browser gemaakt; je teamnamen worden niet op een server opgeslagen, ze staan alleen in het adres van de deellink."
+      "Ja. Zonder account en zonder reclame. Je teamnamen worden alleen op een server opgeslagen als je een toernooilink maakt; anders blijft het schema in je browser."
     ],
     [
       "Hoeveel teams kan ik toevoegen?",
@@ -178,7 +178,7 @@
     ],
     [
       "Hoe houd ik scores en de stand bij?",
-      "Maak hetzelfde toernooi aan in de TurnuVolt-app. Zodra je uitslagen invult, worden de stand, het doelsaldo en de rangschikking automatisch berekend. Winnaars gaan vanzelf door in het knock-outschema."
+      "Maak na het speelschema een link voor je toernooi. Jij vult de uitslagen in en iedereen met de link ziet de wedstrijden en de stand live. Wil je offline werken of de puntentelling van een bepaald spel gebruiken, maak het toernooi dan in de TurnuVolt-app."
     ]
   ]
 }

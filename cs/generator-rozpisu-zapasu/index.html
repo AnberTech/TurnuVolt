@@ -575,9 +575,33 @@ a.toolcta{width:calc(100% - 32px)}
   .rc li .ph,.rc li .v,.rc li.bye{color:#555}
 }
 
+.lv-new,.lv,.lv-mine{margin-top:22px}.lv>*+*{margin-top:18px}
+.lv-h{margin:0 0 8px;font:800 clamp(22px,4.6vw,30px)/1.1 var(--display);letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.lv-p{margin:0 0 14px;color:#B9C5D3;font-size:16px;line-height:1.5;max-width:64ch}.lv-p b{color:var(--gold)}
+#lv-form{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}#lv-form label{display:grid;gap:8px;font-weight:600;color:var(--muted);font-size:14.5px}#lv-form label:first-child{flex:1 1 240px}
+#lv-form input,#lv-form select{min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid rgba(234,242,255,.14);background:#070B10;color:var(--flood);font:600 16px/1.2 var(--sans);width:100%}
+#lv-form .btn-gold,.lv-btns .btn-gold{margin:0;border:0;cursor:pointer}
+.lv-btns .btn-gold{text-decoration:none}.lv-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}.lv a.fx-ghost{display:inline-flex;align-items:center;text-decoration:none}
+.lv details summary{cursor:pointer;color:var(--muted);font-weight:600;min-height:44px;display:flex;align-items:center}.lv-del{color:#FF9483}
+.lv-msg{margin:0;color:var(--muted);font-weight:600;text-align:center}.lv-msg:empty{display:none}
+.lv-live{color:var(--gold)}.lv-champ{margin:0;text-align:center;font:800 clamp(26px,6vw,40px)/1.1 var(--display);color:var(--gold);text-transform:uppercase}
+.lv-tbl .fx-table{max-width:none}.lv-tbl .fx-table th:nth-child(2),.lv-tbl .fx-table td:nth-child(2){text-align:start;width:60%;font-family:var(--sans);font-size:15px;letter-spacing:0;overflow-wrap:anywhere}
+.lv .rc li .v{display:flex;gap:4px;align-items:center;letter-spacing:.04em}.lv .rc li .sc{color:#fff;font-size:18px;white-space:nowrap}
+.lv .rc li input{width:42px;min-width:0;height:44px;padding:0;text-align:center;border-radius:10px;border:1px solid rgba(234,242,255,.2);background:#070B10;color:#fff;font:700 17px/1 var(--sans);-moz-appearance:textfield}
+.lv .rc li input::-webkit-inner-spin-button{display:none}
+.lv .rc li.won-h .h,.lv .rc li.won-a .a{color:var(--gold)}
+.lv .rc li button.tm{all:unset;cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px}.lv .rc li button.tm:focus-visible{outline:2px solid var(--gold)}
+.lv-foot{justify-content:center;margin-top:26px!important}
+.lv-mine{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;color:var(--muted)}.lv-mine a{color:var(--gold);font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.cmp{max-width:none!important;font:500 15px/1.35 var(--sans)!important;letter-spacing:0!important;min-width:680px}.cmp th{text-transform:none!important;color:#fff!important}.cmp td,.cmp th{text-align:start!important;vertical-align:top}.cmp td:nth-child(2){color:#fff;font-weight:700}
+.is-live .fx>:not(.lv):not(.fx-app):not([hidden]){display:none}.is-live .dsub{display:none}.fx [hidden]{display:none!important}
+@media print{.lv-btns,.lv details,.lv-p,.lv-new,.lv-mine{display:none!important}}
+.lv .rc li .thr{grid-column:1/-1;text-align:center;color:var(--gold);font-size:14px}
+@media (max-width:819px){.fx-app .stores{justify-content:center}}
+
 </style>
 <script>window.goatcounter={path:function(p){return "/TurnuVolt"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","sameAs":["https://apps.apple.com/developer/id1811127694","https://play.google.com/store/apps/dev?id=8544528764901482268","https://github.com/AnberTech","https://alternativeto.net/user/anbertech/"]},{"@type":"WebApplication","@id":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/#app","name":"Generátor rozpisu zápasů","url":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/","description":"Zadejte týmy a za pár sekund získáte los a rozpis zápasů pro turnaj každý s každým nebo vyřazovací systém. Možnost odvet doma a venku, automatický volný los. Zdarma v prohlížeči, bez registrace. Rozpis si vytiskněte nebo sdílejte.","applicationCategory":"SportsApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"cs","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Liga","Vyřazovací systém","Doma a venku (každý s každým dvakrát)","Tisknout","Kopírovat odkaz"],"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TurnuVolt","item":"https://turnuvolt.anbertech.app/cs/"},{"@type":"ListItem","position":2,"name":"Generátor rozpisu zápasů","item":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Je generátor rozpisu zápasů zdarma?","acceptedAnswer":{"@type":"Answer","text":"Ano. Bez registrace a bez reklam. Rozpis zápasů se vytváří přímo v prohlížeči; názvy týmů se neukládají na žádný server, nese je jen adresa odkazu pro sdílení."}},{"@type":"Question","name":"Kolik týmů můžu přidat?","acceptedAnswer":{"@type":"Answer","text":"Můžete vytvořit rozpis zápasů pro ligu i vyřazovací systém s 2 až 64 týmy."}},{"@type":"Question","name":"Můžu vytvořit ligový rozpis zápasů pro lichý počet týmů?","acceptedAnswer":{"@type":"Answer","text":"Ano. V každém kole má jeden tým volný los a po skončení ligy mají všechny týmy odehraný stejný počet zápasů."}},{"@type":"Question","name":"Co znamená každý s každým dvakrát?","acceptedAnswer":{"@type":"Answer","text":"Každá dvojice se utká dvakrát. Ve druhé polovině si týmy prohodí pořadatelství, takže každý hraje s každým doma a venku. Počet zápasů se tím zdvojnásobí."}},{"@type":"Question","name":"Můžu rozpis zápasů vytisknout nebo sdílet?","acceptedAnswer":{"@type":"Answer","text":"Ano. Tlačítko Tisknout připraví přehledný výtisk, Kopírovat vloží rozpis zápasů do schránky jako text a Kopírovat odkaz vytvoří odkaz, který otevře stejný rozpis."}},{"@type":"Question","name":"Jak můžu sledovat výsledky a tabulku?","acceptedAnswer":{"@type":"Answer","text":"Založte stejný turnaj v aplikaci TurnuVolt. Při zadávání výsledků se tabulka, rozdíl skóre i pořadí počítají automaticky a vítězové sami postupují pavoukem."}}],"@id":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/#faq"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","sameAs":["https://apps.apple.com/developer/id1811127694","https://play.google.com/store/apps/dev?id=8544528764901482268","https://github.com/AnberTech","https://alternativeto.net/user/anbertech/"]},{"@type":"WebApplication","@id":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/#app","name":"Generátor rozpisu zápasů","url":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/","description":"Zadejte týmy a za pár sekund získáte los a rozpis zápasů pro turnaj každý s každým nebo vyřazovací systém. Možnost odvet doma a venku, automatický volný los. Zdarma v prohlížeči, bez registrace. Rozpis si vytiskněte nebo sdílejte.","applicationCategory":"SportsApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"cs","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Liga","Vyřazovací systém","Doma a venku (každý s každým dvakrát)","Tisknout","Kopírovat odkaz"],"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TurnuVolt","item":"https://turnuvolt.anbertech.app/cs/"},{"@type":"ListItem","position":2,"name":"Generátor rozpisu zápasů","item":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Je generátor rozpisu zápasů zdarma?","acceptedAnswer":{"@type":"Answer","text":"Ano. Bez registrace a bez reklam. Názvy týmů se na server uloží jen tehdy, když vytvoříte odkaz na turnaj; jinak rozpis zůstává ve vašem prohlížeči."}},{"@type":"Question","name":"Kolik týmů můžu přidat?","acceptedAnswer":{"@type":"Answer","text":"Můžete vytvořit rozpis zápasů pro ligu i vyřazovací systém s 2 až 64 týmy."}},{"@type":"Question","name":"Můžu vytvořit ligový rozpis zápasů pro lichý počet týmů?","acceptedAnswer":{"@type":"Answer","text":"Ano. V každém kole má jeden tým volný los a po skončení ligy mají všechny týmy odehraný stejný počet zápasů."}},{"@type":"Question","name":"Co znamená každý s každým dvakrát?","acceptedAnswer":{"@type":"Answer","text":"Každá dvojice se utká dvakrát. Ve druhé polovině si týmy prohodí pořadatelství, takže každý hraje s každým doma a venku. Počet zápasů se tím zdvojnásobí."}},{"@type":"Question","name":"Můžu rozpis zápasů vytisknout nebo sdílet?","acceptedAnswer":{"@type":"Answer","text":"Ano. Tlačítko Tisknout připraví přehledný výtisk, Kopírovat vloží rozpis zápasů do schránky jako text a Kopírovat odkaz vytvoří odkaz, který otevře stejný rozpis."}},{"@type":"Question","name":"Jak můžu sledovat výsledky a tabulku?","acceptedAnswer":{"@type":"Answer","text":"Po sestavení rozpisu vytvořte odkaz na turnaj. Vy zapisujete výsledky a každý, kdo odkaz otevře, vidí zápasy i tabulku živě. Pokud chcete fungovat bez internetu nebo s bodováním konkrétní hry, založte turnaj v aplikaci TurnuVolt."}}],"@id":"https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/#faq"}]}</script>
 </head>
 <body>
 <details class="lang-menu"><summary aria-label="Jazyk / Language"><img src="../../assets/img/flags/cs.svg" alt="" width="20" height="14" decoding="async" />CS</summary><nav class="lm-list" aria-label="Jazyk / Language"><a href="https://turnuvolt.anbertech.app/fikstur/" hreflang="tr" lang="tr"><img src="../../assets/img/flags/tr.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Türkçe</span></a><a href="https://turnuvolt.anbertech.app/en/fixture-generator/" hreflang="en" lang="en"><img src="../../assets/img/flags/en.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">English</span></a><a href="https://turnuvolt.anbertech.app/ar/fixture-generator/" hreflang="ar" lang="ar"><img src="../../assets/img/flags/ar.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">العربية</span></a><a href="https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/" hreflang="cs" lang="cs" aria-current="page"><img src="../../assets/img/flags/cs.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Čeština</span></a><a href="https://turnuvolt.anbertech.app/da/kampprogram-generator/" hreflang="da" lang="da"><img src="../../assets/img/flags/da.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Dansk</span></a><a href="https://turnuvolt.anbertech.app/de/spielplan-generator/" hreflang="de" lang="de"><img src="../../assets/img/flags/de.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Deutsch</span></a><a href="https://turnuvolt.anbertech.app/el/fixture-generator/" hreflang="el" lang="el"><img src="../../assets/img/flags/el.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Ελληνικά</span></a><a href="https://turnuvolt.anbertech.app/es/generador-de-calendarios/" hreflang="es" lang="es"><img src="../../assets/img/flags/es.png" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Español</span></a><a href="https://turnuvolt.anbertech.app/es-mx/generador-de-rol-de-juegos/" hreflang="es-MX" lang="es-MX"><img src="../../assets/img/flags/es-mx.png" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Español (México)</span></a><a href="https://turnuvolt.anbertech.app/fa/fixture-generator/" hreflang="fa" lang="fa"><img src="../../assets/img/flags/fa.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">فارسی</span></a><a href="https://turnuvolt.anbertech.app/fi/otteluohjelma-generaattori/" hreflang="fi" lang="fi"><img src="../../assets/img/flags/fi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Suomi</span></a><a href="https://turnuvolt.anbertech.app/fr/generateur-calendrier/" hreflang="fr" lang="fr"><img src="../../assets/img/flags/fr.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Français</span></a><a href="https://turnuvolt.anbertech.app/he/fixture-generator/" hreflang="he" lang="he"><img src="../../assets/img/flags/he.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">עברית</span></a><a href="https://turnuvolt.anbertech.app/hi/fixture-generator/" hreflang="hi" lang="hi"><img src="../../assets/img/flags/hi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">हिन्दी</span></a><a href="https://turnuvolt.anbertech.app/hu/sorsolas-generator/" hreflang="hu" lang="hu"><img src="../../assets/img/flags/hu.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Magyar</span></a><a href="https://turnuvolt.anbertech.app/id/generator-jadwal-pertandingan/" hreflang="id" lang="id"><img src="../../assets/img/flags/id.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Bahasa Indonesia</span></a><a href="https://turnuvolt.anbertech.app/it/generatore-calendario-tornei/" hreflang="it" lang="it"><img src="../../assets/img/flags/it.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Italiano</span></a><a href="https://turnuvolt.anbertech.app/ja/fixture-generator/" hreflang="ja" lang="ja"><img src="../../assets/img/flags/ja.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">日本語</span></a><a href="https://turnuvolt.anbertech.app/ko/fixture-generator/" hreflang="ko" lang="ko"><img src="../../assets/img/flags/ko.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">한국어</span></a><a href="https://turnuvolt.anbertech.app/ms/penjana-jadual-perlawanan/" hreflang="ms" lang="ms"><img src="../../assets/img/flags/ms.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Bahasa Melayu</span></a><a href="https://turnuvolt.anbertech.app/nb/kampoppsett-generator/" hreflang="nb" lang="nb"><img src="../../assets/img/flags/nb.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Norsk bokmål</span></a><a href="https://turnuvolt.anbertech.app/nl/speelschema-generator/" hreflang="nl" lang="nl"><img src="../../assets/img/flags/nl.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Nederlands</span></a><a href="https://turnuvolt.anbertech.app/pl/generator-terminarza/" hreflang="pl" lang="pl"><img src="../../assets/img/flags/pl.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Polski</span></a><a href="https://turnuvolt.anbertech.app/pt-br/gerador-de-tabela-de-jogos/" hreflang="pt-BR" lang="pt-BR"><img src="../../assets/img/flags/pt-br.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Português (Brasil)</span></a><a href="https://turnuvolt.anbertech.app/pt-pt/gerador-de-calendarios/" hreflang="pt-PT" lang="pt-PT"><img src="../../assets/img/flags/pt-pt.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Português (Portugal)</span></a><a href="https://turnuvolt.anbertech.app/ro/generator-program-meciuri/" hreflang="ro" lang="ro"><img src="../../assets/img/flags/ro.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Română</span></a><a href="https://turnuvolt.anbertech.app/ru/fixture-generator/" hreflang="ru" lang="ru"><img src="../../assets/img/flags/ru.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Русский</span></a><a href="https://turnuvolt.anbertech.app/sv/spelschema-generator/" hreflang="sv" lang="sv"><img src="../../assets/img/flags/sv.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Svenska</span></a><a href="https://turnuvolt.anbertech.app/th/fixture-generator/" hreflang="th" lang="th"><img src="../../assets/img/flags/th.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">ไทย</span></a><a href="https://turnuvolt.anbertech.app/uk/fixture-generator/" hreflang="uk" lang="uk"><img src="../../assets/img/flags/uk.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Українська</span></a><a href="https://turnuvolt.anbertech.app/vi/tao-lich-thi-dau/" hreflang="vi" lang="vi"><img src="../../assets/img/flags/vi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Tiếng Việt</span></a><a href="https://turnuvolt.anbertech.app/zh-hans/fixture-generator/" hreflang="zh-Hans" lang="zh-Hans"><img src="../../assets/img/flags/zh-hans.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">简体中文</span></a><a href="https://turnuvolt.anbertech.app/zh-hant/fixture-generator/" hreflang="zh-Hant" lang="zh-Hant"><img src="../../assets/img/flags/zh-hant.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">繁體中文</span></a></nav></details><script>(function(d){var m=d.querySelector(".lang-menu");if(!m)return;d.addEventListener("click",function(e){if(m.open&&!m.contains(e.target))m.open=false});d.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})(document);</script>
@@ -635,6 +659,33 @@ Vlci" spellcheck="false" autocapitalize="words"></textarea>
     </div>
     <div class="fx-rounds" id="fx-rounds"></div>
   </section>
+  <section class="fx-card lv-new" id="lv-new" hidden>
+    <h2 class="lv-h">Vytvořte odkaz na svůj turnaj</h2>
+    <p class="lv-p">Pošlete odkaz do skupiny jen jednou. Vy zapisujete výsledky a všichni vidí zápasy i tabulku živě. Zdarma a bez registrace.</p>
+    <form id="lv-form" novalidate>
+      <label>Název turnaje<input id="lv-name" maxlength="60" placeholder="Letní pohár" autocomplete="off" /></label>
+      <label id="lv-win-w">Body za výhru<select id="lv-win"><option>3</option><option>2</option></select></label>
+      <button type="submit" class="btn-gold" id="lv-go">Vytvořit odkaz</button>
+    </form>
+    <p class="fx-err" id="lv-err" role="alert"></p>
+  </section>
+
+  <section class="lv" id="lv" hidden>
+    <div class="fx-card lv-top" id="lv-owner" hidden>
+      <h2 class="lv-h" id="lv-ready">Odkaz je hotový. Teď ho pošlete do skupiny.</h2>
+      <div class="lv-btns"><a class="btn-gold lv-wa" target="_blank" rel="noopener">Sdílet přes WhatsApp</a><button type="button" class="fx-ghost lv-copy">Kopírovat odkaz</button></div>
+      <p class="lv-p">Zapisujte výsledky, ukládají se samy. <span id="lv-ko-hint" hidden>Skončí-li vyřazovací zápas remízou, klepněte na tým, který postupuje.</span> <b id="lv-state" role="status"></b></p>
+      <details><summary>Kopírovat odkaz pořadatele</summary><p class="lv-p">Výsledky zapisujete na tomto zařízení. Chcete-li použít i jiné, uschovejte si odkaz pořadatele. Každý, kdo ho má, může měnit výsledky, proto ho do skupiny nedávejte. Turnaj se smaže 180 dní po posledním zapsaném výsledku.</p>
+        <div class="lv-btns"><button type="button" class="fx-ghost" id="lv-admin">Kopírovat odkaz pořadatele</button><button type="button" class="fx-ghost lv-del" id="lv-del">Smazat turnaj</button></div></details>
+    </div>
+    <p class="lv-msg" id="lv-msg" role="status"></p>
+    <p class="lv-champ" id="lv-champ" hidden></p>
+    <div class="fx-card lv-tbl" id="lv-tbl" hidden><h2 class="lv-h">Tabulka</h2><div class="tbl-wrap"><table class="fx-table"><thead><tr id="lv-th"></tr></thead><tbody id="lv-tb"></tbody></table></div></div>
+    <h2 class="fx-sum" id="lv-mh" hidden>Zápasy</h2>
+    <div class="fx-rounds" id="lv-rounds"></div>
+    <div class="lv-btns lv-foot" id="lv-guest" hidden><a class="fx-ghost lv-wa" target="_blank" rel="noopener">Sdílet přes WhatsApp</a><button type="button" class="fx-ghost lv-copy">Kopírovat odkaz</button><a class="btn-gold" id="lv-own" href="?">Vytvořit vlastní turnaj</a></div>
+  </section>
+  <nav class="lv-mine" id="lv-mine" hidden><b>Vaše turnaje</b></nav>
 
 
   <section class="toolcta fx-app" aria-labelledby="fx-app-h">
@@ -671,12 +722,15 @@ Vlci" spellcheck="false" autocapitalize="words"></textarea>
 
     <h2>Jak se počítá ligová tabulka?</h2>
     <p>Ve sportech, jako je fotbal, získá tým za výhru <b>3</b> body, za remízu <b>1</b> bod a za prohru <b>0</b> bodů. Při shodném počtu bodů rozhoduje rozdíl skóre a poté počet vstřelených gólů. Ve sportech bez remíz, například v basketbalu, jsou za výhru 2 body. Ve volejbalu přináší výhra 3-0 nebo 3-1 celkem 3 body, výhra 3-2 pak 2 body a prohra 2-3 znamená 1 bod. TurnuVolt tato pravidla používá automaticky podle vybrané hry.</p>
+    <h2>Jak nejlépe vést malý turnaj?</h2>
+    <p>Na malý turnaj stačí i Excel. Rozdíl poznáte, když se výsledky mění a všichni chtějí vidět aktuální tabulku.</p>
+    <div class="tbl-wrap"><table class="fx-table cmp"><thead><tr><th scope="col"></th><th scope="col">Web TurnuVolt</th><th scope="col">Aplikace TurnuVolt</th><th scope="col">Excel</th><th scope="col">Zprávy ve skupině</th></tr></thead><tbody><tr><th scope="row">Sestaví rozpis za vás</th><td>Ano</td><td>Ano</td><td>Ne, ručně</td><td>Ne</td></tr><tr><th scope="row">Počítá tabulku</th><td>Ano</td><td>Ano</td><td>Když si uděláte vzorce</td><td>Ne</td></tr><tr><th scope="row">Všichni vidí aktuální výsledky z odkazu</th><td>Ano</td><td>Ne, zůstávají ve vašem telefonu</td><td>Když soubor sdílíte online</td><td>Ne, každý výsledek se píše znovu</td></tr><tr><th scope="row">Bodování podle hry</th><td>3 nebo 2 body za výhru</td><td>Ano, přes 60 her</td><td>Když si uděláte vzorce</td><td>Ne</td></tr><tr><th scope="row">Funguje bez internetu</th><td>Ne</td><td>Ano</td><td>Ano</td><td>Ne</td></tr></tbody></table></div>
   </article>
 
   <section class="faq" aria-labelledby="fx-faq-h">
   <p class="eyebrow">Časté dotazy</p>
   <h2 class="h2" id="fx-faq-h">Dotazy k rozpisu zápasů</h2>
-  <details class="qa"><summary>Je generátor rozpisu zápasů zdarma?</summary><p>Ano. Bez registrace a bez reklam. Rozpis zápasů se vytváří přímo v prohlížeči; názvy týmů se neukládají na žádný server, nese je jen adresa odkazu pro sdílení.</p></details><details class="qa"><summary>Kolik týmů můžu přidat?</summary><p>Můžete vytvořit rozpis zápasů pro ligu i vyřazovací systém s 2 až 64 týmy.</p></details><details class="qa"><summary>Můžu vytvořit ligový rozpis zápasů pro lichý počet týmů?</summary><p>Ano. V každém kole má jeden tým volný los a po skončení ligy mají všechny týmy odehraný stejný počet zápasů.</p></details><details class="qa"><summary>Co znamená každý s každým dvakrát?</summary><p>Každá dvojice se utká dvakrát. Ve druhé polovině si týmy prohodí pořadatelství, takže každý hraje s každým doma a venku. Počet zápasů se tím zdvojnásobí.</p></details><details class="qa"><summary>Můžu rozpis zápasů vytisknout nebo sdílet?</summary><p>Ano. Tlačítko Tisknout připraví přehledný výtisk, Kopírovat vloží rozpis zápasů do schránky jako text a Kopírovat odkaz vytvoří odkaz, který otevře stejný rozpis.</p></details><details class="qa"><summary>Jak můžu sledovat výsledky a tabulku?</summary><p>Založte stejný turnaj v aplikaci TurnuVolt. Při zadávání výsledků se tabulka, rozdíl skóre i pořadí počítají automaticky a vítězové sami postupují pavoukem.</p></details>
+  <details class="qa"><summary>Je generátor rozpisu zápasů zdarma?</summary><p>Ano. Bez registrace a bez reklam. Názvy týmů se na server uloží jen tehdy, když vytvoříte odkaz na turnaj; jinak rozpis zůstává ve vašem prohlížeči.</p></details><details class="qa"><summary>Kolik týmů můžu přidat?</summary><p>Můžete vytvořit rozpis zápasů pro ligu i vyřazovací systém s 2 až 64 týmy.</p></details><details class="qa"><summary>Můžu vytvořit ligový rozpis zápasů pro lichý počet týmů?</summary><p>Ano. V každém kole má jeden tým volný los a po skončení ligy mají všechny týmy odehraný stejný počet zápasů.</p></details><details class="qa"><summary>Co znamená každý s každým dvakrát?</summary><p>Každá dvojice se utká dvakrát. Ve druhé polovině si týmy prohodí pořadatelství, takže každý hraje s každým doma a venku. Počet zápasů se tím zdvojnásobí.</p></details><details class="qa"><summary>Můžu rozpis zápasů vytisknout nebo sdílet?</summary><p>Ano. Tlačítko Tisknout připraví přehledný výtisk, Kopírovat vloží rozpis zápasů do schránky jako text a Kopírovat odkaz vytvoří odkaz, který otevře stejný rozpis.</p></details><details class="qa"><summary>Jak můžu sledovat výsledky a tabulku?</summary><p>Po sestavení rozpisu vytvořte odkaz na turnaj. Vy zapisujete výsledky a každý, kdo odkaz otevře, vidí zápasy i tabulku živě. Pokud chcete fungovat bez internetu nebo s bodováním konkrétní hry, založte turnaj v aplikaci TurnuVolt.</p></details>
 </section>
 </main>
 
@@ -686,7 +740,7 @@ Vlci" spellcheck="false" autocapitalize="words"></textarea>
   &copy; <span id="y"></span> TurnuVolt &ndash; AnberTech
 </footer>
 
-<script>window.FX={"lang":"cs","locale":"cs","teamWord":"Tým","r":{"final":"Finále","semi":"Semifinále","quarter":"Čtvrtfinále","roundOf":"Kolo %d"},"t":{"week":"Kolo %d","byeRow":"%s má v tomto kole volný los","koBye":"%s má volný los a postupuje do dalšího kola","winnerOf":"Vítěz zápasu č. %d","sumLeague":"Týmy: %1$d · kola: %2$d · zápasy: %3$d","sumKo":"Týmy: %1$d · kola: %2$d · zápasy: %3$d","copied":"Zkopírováno","linkCopied":"Odkaz zkopírován","errMin":"Zadejte alespoň 2 týmy.","errMax":"Počet týmů může být nejvýše 64.","errDup":"Dva týmy mají stejný název: %s"}};</script>
+<script>window.FX={"lang":"cs","locale":"cs","teamWord":"Tým","r":{"final":"Finále","semi":"Semifinále","quarter":"Čtvrtfinále","roundOf":"Kolo %d"},"t":{"week":"Kolo %d","byeRow":"%s má v tomto kole volný los","koBye":"%s má volný los a postupuje do dalšího kola","winnerOf":"Vítěz zápasu č. %d","sumLeague":"Týmy: %1$d · kola: %2$d · zápasy: %3$d","sumKo":"Týmy: %1$d · kola: %2$d · zápasy: %3$d","copied":"Zkopírováno","linkCopied":"Odkaz zkopírován","errMin":"Zadejte alespoň 2 týmy.","errMax":"Počet týmů může být nejvýše 64.","errDup":"Dva týmy mají stejný název: %s"},"live":{"name":"Název turnaje","name_ph":"Letní pohár","win":"Body za výhru","create":"Vytvořit odkaz","creating":"Vytváříme…","err_name":"Pojmenujte turnaj.","err_net":"Nepodařilo se uložit. Zkontrolujte připojení a zkuste to znovu.","err_long":"Názvy týmů jsou příliš dlouhé, zkraťte je.","ready":"Odkaz je hotový. Teď ho pošlete do skupiny.","wa":"Sdílet přes WhatsApp","wa_text":"%s: zápasy a tabulka živě","copy":"Kopírovat odkaz","admin":"Kopírovat odkaz pořadatele","admin_p":"Výsledky zapisujete na tomto zařízení. Chcete-li použít i jiné, uschovejte si odkaz pořadatele. Každý, kdo ho má, může měnit výsledky, proto ho do skupiny nedávejte.","del":"Smazat turnaj","del2":"Opravdu? Klepněte znovu pro smazání","deleted":"Turnaj byl smazán.","hint":"Zapisujte výsledky, ukládají se samy.","hint_ko":"Skončí-li vyřazovací zápas remízou, klepněte na tým, který postupuje.","saving":"Ukládáme…","saved":"Uloženo","live":"Živě","table":"Tabulka","matches":"Zápasy","missing":"Turnaj nebyl nalezen","missing_p":"Odkaz může být chybný nebo byl turnaj smazán.","loading":"Otevíráme turnaj…","own":"Vytvořit vlastní turnaj","mine":"Vaše turnaje","keep":"Turnaj se smaže 180 dní po posledním zapsaném výsledku.","through":"Postupuje: %s"},"champ":"Mistr","cols":["Tým","Z","V","R","P","Roz","B"]};</script>
 <script>
 (function(){
   var D=document, W=window, F=W.FX, T=F.t;
@@ -883,6 +937,149 @@ Vlci" spellcheck="false" autocapitalize="words"></textarea>
     dbl.checked=/^(1|true|yes)$/i.test(q.get('d')||q.get('double')||'');
     run(false);
   } else setFormat('league');
+  /* ---- Canlı turnuva linki (#l=KİMLİK, yönetici: &k=ANAHTAR). Veri: Supabase `turnuvolt` projesi, yalnız tv_* işlevleri; tablo ve testler TurnuVolt_Local/canli ---- */
+  (function(){
+    var L=F.live; if(!L) return;
+    var API='https://upsbsdsknozhymxmlyyd.supabase.co/rest/v1/rpc/', PK='sb_publishable_2RWs-NluC9QK-yiD6tAOpg_bQCtaXqN';   /* PK herkese açık anahtar; tabloya erişim vermez */
+    function $(i){ return D.getElementById('lv-'+i); }
+    function rnd(n){ var A='abcdefghjkmnpqrstuvwxyz23456789',s='',b=new Uint8Array(1); while(s.length<n){ crypto.getRandomValues(b); if(b[0]<248) s+=A[b[0]%31]; } return s; }
+    function store(v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem('tv_live')||'{}')||{}; localStorage.setItem('tv_live',JSON.stringify(v)); }catch(_){ return {}; } }
+    function remember(id,n,k){ var s=store(); s[id]={n:n,k:k}; store(s); }
+    function ev(n){ try{ W.goatcounter.count({path:'tv/'+String(F.lang).toLowerCase()+'/'+n,title:'Canlı turnuva',event:true}); }catch(_){} }
+    function rpc(f,b){ return fetch(API+f,{method:'POST',cache:'no-store',headers:{apikey:PK,'Content-Type':'application/json'},body:JSON.stringify(b)}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); }); }
+    function load(id,v){ return rpc('tv_oku',{p_id:id,p_v:v||0}); }
+
+    /* kurma kartı */
+    W.lvOffer=function(res){ $('new').hidden=false; $('win-w').hidden=res.format!=='league'; $('err').textContent=''; };
+    $('form').addEventListener('submit',function(e){
+      e.preventDefault(); if(!last) return;
+      var n=$('name').value.replace(/\s+/g,' ').trim(), go=$('go'), id=rnd(10), key=rnd(20), t=last.teams.join('\n');
+      if(!n){ $('err').textContent=L.err_name; $('name').focus(); return; }
+      if(t.length>4000){ $('err').textContent=L.err_long; return; }
+      go.disabled=true; go.textContent=L.creating; $('err').textContent='';
+      rpc('tv_kur',{p_id:id,p_key:key,p_n:n,p_f:last.format,p_d:!!(last.format==='league'&&last.double),p_w:+$('win').value,p_t:t,p_g:F.lang}).then(function(){
+        remember(id,n,key); ev('canli-kur');
+        history.pushState(null,'',location.pathname+'#l='+id); open(id,key); W.scrollTo(0,0);
+      },function(){ $('err').textContent=L.err_net; }).then(function(){ go.disabled=false; go.textContent=L.create; });
+    });
+    var mine=store(), ids=Object.keys(mine).slice(-8).reverse();
+    if(ids.length){ ids.forEach(function(i){ var a=D.createElement('a'); a.href='#l='+i; a.textContent=mine[i].n; $('mine').appendChild(a); }); $('mine').hidden=false; }
+
+    /* turnuva ekranı */
+    var id, key, P, S, rounds, poll, half={}, shown={}, dirty={}, timer, busy=false, again=false;
+    function parse(s){ var o={}; s.split(';').forEach(function(x){ var m=/^(\d+):(\d{1,3})-(\d{1,3})([ha]?)$/.exec(x); if(m) o[m[1]]=[+m[2],+m[3],m[4]]; }); return o; }
+    function pack(o){ return Object.keys(o).map(function(k){ return k+':'+o[k][0]+'-'+o[k][1]+(o[k][2]||''); }).join(';'); }
+    function take(pub){
+      P=pub; S=parse(P.s); for(var k in dirty){ if(dirty[k]) S[k]=dirty[k]; else delete S[k]; }
+      var t=P.t.split('\n'); rounds=P.f==='league'?league(t,P.d):knockout(t);
+    }
+    function winner(no){ var r=S[no]; return r?(r[0]>r[1]?'h':r[1]>r[0]?'a':r[2]||null):null; }
+    /* eleme: {t:ad} ya da {w:maç no} → takım adı */
+    var byNo={};
+    function team(s){ if(s.t!=null) return s.t; var m=byNo[s.w], w=winner(s.w); return m&&w?team(m[w]):null; }
+    function table(){
+      var T0={}, names=P.t.split('\n'); names.forEach(function(n){ T0[n]={n:n,p:0,w:0,d:0,l:0,f:0,a:0,pt:0}; });
+      var k=0; rounds.forEach(function(rd){ rd.m.forEach(function(p){ var r=S[k++]; if(!r) return; var h=T0[p[0]],a=T0[p[1]];
+        h.p++;a.p++;h.f+=r[0];h.a+=r[1];a.f+=r[1];a.a+=r[0];
+        if(r[0]===r[1]){h.d++;a.d++;h.pt++;a.pt++;}else{ var x=r[0]>r[1]?h:a,y=x===h?a:h; x.w++;y.l++;x.pt+=P.w; } }); });
+      var rows=names.map(function(n){return T0[n]}).sort(function(x,y){ return y.pt-x.pt||(y.f-y.a)-(x.f-x.a)||y.f-x.f||x.n.localeCompare(y.n,F.locale); });
+      $('tb').innerHTML=rows.map(function(r,i){ return '<tr><td>'+[i+1,'<bdi>'+esc(r.n)+'</bdi>',r.p,r.w,r.d,r.l,'<bdi dir="ltr">'+(r.f-r.a>0?'+':'')+(r.f-r.a)+'</bdi>','<b>'+r.pt+'</b>'].join('</td><td>')+'</td></tr>'; }).join('');
+      $('tbl').hidden=false;
+    }
+    function row(k,h,a,ph,pa,ko,no){
+      var r=S[k], q=r||half[k]||['',''], w=ko?winner(k):(r&&r[0]!==r[1]?(r[0]>r[1]?'h':'a'):''), tie=ko&&r&&r[0]===r[1], mid;
+      function nm(t,p,s){ if(t==null) return '<span class="ph">'+esc(p)+'</span>'; return key&&tie?'<button type="button" class="tm" data-k="'+k+'" data-s="'+s+'">'+esc(t)+'</button>':esc(t); }
+      if(key&&h!=null&&a!=null) mid=[0,1].map(function(i){ return '<input type="number" inputmode="numeric" min="0" max="999" data-k="'+k+'" data-i="'+i+'" aria-label="'+esc(i?a:h)+'" value="'+q[i]+'">'; }).join('–');
+      else mid=r?'<span class="sc">'+r[0]+' – '+r[1]+'</span>':'VS';
+      return '<li data-row="'+k+'" class="'+(w?'won-'+w:'')+'">'+(no?'<span class="no">#'+no+'</span>':'')+'<span class="h">'+nm(h,ph,'h')+'</span><span class="v" dir="ltr">'+mid+'</span><span class="a">'+nm(a,pa,'a')+'</span>'+
+        (tie&&w?'<span class="thr">'+esc(fmt(L.through,w==='h'?h:a))+'</span>':'')+'</li>';
+    }
+    function champ(){ var f=rounds[rounds.length-1].m[0], ch=winner(f.no)&&team({w:f.no}); $('champ').hidden=!ch; $('champ').textContent=ch?'🏆 '+F.champ+': '+ch:''; }
+    function draw(full){
+      var html='', k=0, act=D.activeElement, foc=act&&act.dataset&&act.dataset.k!=null&&act.dataset.i!=null?[act.dataset.k,act.dataset.i]:null;
+      if(P.f==='league') rounds.forEach(function(rd,i){
+        html+='<div class="rc"><h3>'+esc(fmt(T.week,i+1))+'</h3><ol>'+rd.m.map(function(p){ return row(k++,p[0],p[1]); }).join('')+(rd.bye!=null?'<li class="bye">'+esc(fmt(T.byeRow,rd.bye))+'</li>':'')+'</ol></div>'; });
+      else {
+        byNo={}; rounds.forEach(function(rd){ rd.m.forEach(function(m){ byNo[m.no]=m; }); });
+        rounds.forEach(function(rd){ html+='<div class="rc ko"><h3>'+esc(rd.name)+'</h3><ol>'+rd.m.map(function(m){ return row(m.no,team(m.h),team(m.a),sideText(m.h),sideText(m.a),true,m.no); }).join('')+
+          rd.byes.map(function(t){ return '<li class="bye">'+esc(fmt(T.koBye,t))+'</li>'; }).join('')+'</ol></div>'; });
+champ();
+      }
+      /* Yalnız değişen satır yenilenir: yazılmakta olan skor ve telefon klavyesi kaybolmasın */
+      var box=$('rounds'), tmp=D.createElement('div'), next={}; tmp.innerHTML=html;
+      [].forEach.call(tmp.querySelectorAll('[data-row]'),function(li){ next[li.dataset.row]=li.outerHTML.replace(/ value="\d*"/g,''); });
+      if(full||!box.firstChild) box.innerHTML=html;
+      else [].forEach.call(tmp.querySelectorAll('[data-row]'),function(li){ var k=li.dataset.row; if(next[k]!==shown[k]) box.querySelector('[data-row="'+k+'"]').replaceWith(li); });
+      shown=next;
+      if(foc){ var el=box.querySelector('input[data-k="'+foc[0]+'"][data-i="'+foc[1]+'"]'); if(el&&el!==D.activeElement) el.focus(); }
+      if(P.f==='league') table();
+    }
+    /* elemede bir maçın sonucu değişirse ondan beslenen sonraki turların skoru geçersizleşir */
+    function clearNext(no){ rounds.forEach(function(rd){ rd.m.forEach(function(m){ if(m.h.w===no||m.a.w===no){ delete half[m.no]; if(S[m.no]){ delete S[m.no]; dirty[m.no]=null; } clearNext(m.no); } }); }); }
+    function change(k,v){
+      var old=P.f==='knockout'?winner(k):null;
+      if(v) S[k]=v; else delete S[k]; dirty[k]=v||null;
+      if(P.f==='knockout'&&winner(k)!==old) clearNext(+k);
+      $('state').textContent=L.saving; clearTimeout(timer); timer=setTimeout(save,700);
+    }
+    function save(tries){
+      if(busy){ again=true; return; } busy=true; tries=typeof tries==='number'?tries:0;
+      var sent=dirty, v=P.v, body=pack(S); dirty={};
+      function back(){ for(var k in sent) if(!(k in dirty)) dirty[k]=sent[k]; }
+      rpc('tv_yaz',{p_id:id,p_key:key,p_v:v,p_s:body}).then(function(nv){
+        if(nv===null){ busy=false; return gone(); }
+        if(nv===0){ back(); if(tries>=3) return fail();   /* başka cihaz önce yazmış: son hali al, üstüne bizimkini ekle */
+          return load(id).then(function(p){ busy=false; if(!p) return gone(); take(p); draw(true); save(tries+1); }); }
+        P.v=nv; P.s=body; busy=false; if(again||Object.keys(dirty).length){ again=false; save(); } else $('state').textContent=L.saved;
+      }).catch(function(){ back(); fail(); });
+      function fail(){ busy=false; $('state').textContent=L.err_net; clearTimeout(timer); timer=setTimeout(save,5000); }
+    }
+    $('rounds').addEventListener('input',function(e){
+      var k=e.target.dataset.k; if(k==null) return;
+      var v=[].map.call($('rounds').querySelectorAll('input[data-k="'+k+'"]'),function(i){ return i.value.trim(); });
+      if(v[0]===''||v[1]===''){ half[k]=v; if(S[k]) change(k,null); }
+      else { delete half[k]; v=v.map(function(x){ return Math.max(0,Math.min(999,parseInt(x,10)||0)); }); change(k,[v[0],v[1],'']); }
+      if(P.f==='league') table(); else champ();
+    });
+    $('rounds').addEventListener('change',function(){ setTimeout(function(){ draw(); },0); });
+    $('rounds').addEventListener('click',function(e){ var b=e.target.closest('button.tm'); if(!b) return; var r=S[b.dataset.k]; if(r){ change(b.dataset.k,[r[0],r[1],b.dataset.s]); draw(); } });
+
+    function gone(){ clearInterval(poll); clearTimeout(timer); $('owner').hidden=$('tbl').hidden=$('mh').hidden=$('champ').hidden=true; $('rounds').innerHTML=''; $('guest').hidden=false;
+      [].forEach.call(D.querySelectorAll('#lv-guest .lv-wa,#lv-guest .lv-copy'),function(x){ x.hidden=true; }); D.querySelector('.dtitle').textContent=L.missing; $('msg').textContent=L.missing_p; }
+    function link(){ return location.origin+location.pathname+'#l='+id; }
+    function show(){
+      D.querySelector('.dtitle').textContent=P.n; D.title=P.n+' | TurnuVolt';
+      $('msg').innerHTML=key?'':'<span class="lv-live">● '+esc(L.live)+'</span>'; $('owner').hidden=!key; $('guest').hidden=!!key; $('mh').hidden=false; $('ko-hint').hidden=P.f==='league';
+      [].forEach.call(D.querySelectorAll('.lv-wa'),function(a){ a.href='https://wa.me/?text='+encodeURIComponent(fmt(L.wa_text,P.n)+'\n'+link()); });
+      draw(true);
+    }
+    function check(){ if(D.hidden||busy||Object.keys(dirty).length) return; load(id,P.v).then(function(p){ if(!p) return gone(); if(p.v>P.v&&p.n&&!busy&&!Object.keys(dirty).length){ take(p); show(); } },function(){}); }
+    function open(i,k){
+      id=i; key=k||null; D.documentElement.classList.add('is-live'); D.getElementById('lv').hidden=false; $('msg').textContent=L.loading;
+      $('th').innerHTML=['#'].concat(F.cols).map(function(c){ return '<th>'+esc(c)+'</th>'; }).join('');
+      $('own').href=location.pathname;
+      load(id).then(function(p){
+        if(!p) return gone();
+        take(p); if(key) remember(id,P.n,key); else ev('canli-izle'); show();
+        /* sayfa açıkken 10 saniyede bir yeni skor var mı diye bakar */
+        poll=setInterval(check,10000); D.addEventListener('visibilitychange',check);
+      },function(){ $('msg').textContent=L.err_net; setTimeout(function(){ open(i,k); },4000); });
+    }
+    [].forEach.call(D.querySelectorAll('.lv-copy'),function(b){ b.addEventListener('click',function(){ copy(link(),this,T.linkCopied); ev('canli-paylas'); }); });
+    [].forEach.call(D.querySelectorAll('.lv-wa'),function(b){ b.addEventListener('click',function(){ ev('canli-paylas'); }); });
+    $('admin').addEventListener('click',function(){ copy(link()+'&k='+key,this,T.linkCopied); });
+    $('del').addEventListener('click',function(){ var b=this;
+      if(!b.dataset.sure){ b.dataset.sure=1; b.textContent=L.del2; setTimeout(function(){ delete b.dataset.sure; b.textContent=L.del; },5000); return; }
+      clearTimeout(timer); rpc('tv_sil',{p_id:id,p_key:key}).then(function(){ var s=store(); delete s[id]; store(s); gone(); D.querySelector('.dtitle').textContent=L.deleted; $('msg').textContent=''; },function(){ $('state').textContent=L.err_net; });
+    });
+    var h=new URLSearchParams(location.hash.slice(1)), hid=h.get('l');
+    W.addEventListener('hashchange',function(){ if(/[#&]l=/.test(location.hash)) location.reload(); });
+    W.addEventListener('popstate',function(){ if(id&&!/[#&]l=/.test(location.hash)) location.reload(); });
+    if(hid&&/^[a-z2-9]{10}$/.test(hid)){
+      var hk=h.get('k'); if(hk&&/^[a-z2-9]{20}$/.test(hk)) history.replaceState(null,'',location.pathname+location.search+'#l='+hid); else hk=(store()[hid]||{}).k;
+      open(hid,hk);
+    } else if(hid){ D.documentElement.classList.add('is-live'); D.getElementById('lv').hidden=false; gone(); }
+  })();
 })();
 </script>
 </body>

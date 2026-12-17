@@ -1,0 +1,85 @@
+{
+  "card_h": "Készíts linket a bajnokságodhoz",
+  "card_p": "Elég egyszer elküldeni a linket a csoportba. Te írod be az eredményeket, mindenki élőben látja a meccseket és a tabellát. Ingyenes, regisztráció nélkül.",
+  "name": "A bajnokság neve",
+  "name_ph": "Nyári Kupa",
+  "win": "Pont a győzelemért",
+  "create": "Link készítése",
+  "creating": "Készül…",
+  "err_name": "Adj nevet a bajnokságnak.",
+  "err_net": "Nem sikerült menteni. Ellenőrizd a kapcsolatot, és próbáld újra.",
+  "err_long": "A csapatnevek túl hosszúak, rövidítsd le őket.",
+  "ready": "Kész a linked. Most küldd el a csoportba.",
+  "wa": "Megosztás WhatsAppon",
+  "wa_text": "%s: meccsek és élő tabella",
+  "copy": "Link másolása",
+  "admin": "Szervezői link másolása",
+  "admin_p": "Az eredményeket ezen az eszközön írod be. Ha másikat is használnál, őrizd meg a szervezői linket. Akinél ez megvan, módosíthatja az eredményeket, ezért ne tedd ki a csoportba.",
+  "del": "Bajnokság törlése",
+  "del2": "Biztos? Koppints újra a törléshez",
+  "deleted": "A bajnokság törölve.",
+  "hint": "Írd be az eredményeket, maguktól mentődnek.",
+  "hint_ko": "Ha egy kieséses meccs döntetlen, koppints a továbbjutó csapatra.",
+  "saving": "Mentés…",
+  "saved": "Mentve",
+  "live": "Élő",
+  "table": "Tabella",
+  "matches": "Meccsek",
+  "missing": "Nem található a bajnokság",
+  "missing_p": "Lehet, hogy hibás a link, vagy törölték a bajnokságot.",
+  "loading": "Bajnokság megnyitása…",
+  "own": "Készíts saját bajnokságot",
+  "mine": "A bajnokságaid",
+  "keep": "A bajnokság az utolsó beírt eredmény után 180 nappal törlődik.",
+  "through": "Továbbjut: %s",
+  "cmp_h2": "Hogyan a legjobb egy kis bajnokságot vezetni?",
+  "cmp_p": "Kis bajnoksághoz az Excel is megteszi. A különbség akkor látszik, amikor változnak az eredmények, és mindenki a friss tabellát akarja látni.",
+  "cmp_head": [
+    "",
+    "TurnuVolt weboldal",
+    "TurnuVolt alkalmazás",
+    "Excel",
+    "Csoportos üzenet"
+  ],
+  "cmp_rows": [
+    [
+      "Elkészíti helyetted a sorsolást",
+      "Igen",
+      "Igen",
+      "Nem, kézzel kell",
+      "Nem"
+    ],
+    [
+      "Kiszámolja a tabellát",
+      "Igen",
+      "Igen",
+      "Ha megírod a képleteket",
+      "Nem"
+    ],
+    [
+      "Mindenki látja a friss eredményeket egy linken",
+      "Igen",
+      "Nem, a telefonodon maradnak",
+      "Ha online megosztod a fájlt",
+      "Nem, minden eredményt újra le kell írni"
+    ],
+    [
+      "Játékhoz illő pontozás",
+      "3 vagy 2 pont a győzelemért",
+      "Igen, több mint 60 játék",
+      "Ha megírod a képleteket",
+      "Nem"
+    ],
+    [
+      "Internet nélkül is működik",
+      "Nem",
+      "Igen",
+      "Igen",
+      "Nem"
+    ]
+  ],
+  "privacy": [
+    "Élő bajnokságlinkek a weboldalon",
+    "<p>Ez a rész a weboldal választható bajnokságlinkjéről szól, nem az alkalmazásról. Ha linket készít, a bajnokság neve, a csapatnevek, az eredmények és az utolsó módosítás ideje a Supabase németországi szerverein tárolódik. Bárki láthatja, aki ismeri a linket.</p><ul><li>Nem kérünk fiókot, e-mail-címet vagy telefonszámot.</li><li>A bajnokságot bármikor törölheti. Azonnal lekerül a szerverről.</li><li>A 180 napig nem frissített bajnokságok automatikusan törlődnek.</li><li>Javasoljuk, hogy csapatnévnek ne használjon személyes adatot.</li></ul><p>Ha nem készít linket, a beírt csapatokat nem tároljuk szerveren. A weboldal látogatásait névtelenül, sütik nélkül számoljuk (GoatCounter).</p>"
+  ]
+}
