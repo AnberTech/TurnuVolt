@@ -506,37 +506,6 @@ def build_home(code, T, A, built, tpl, css, legal_built):
     write(os.path.join(ROOT, lang_dir(code), 'index.html'), render(tpl, ctx, f'{code}/index.html'))
 
 
-def live_texts(code):
-    """Canlı turnuva linki metinleri (_src/live/<dil>.json); dosyası olmayan dilde özellik görünmez."""
-    p = os.path.join(SRC, 'live', f'{code}.json')
-    if not os.path.exists(p):
-        return None
-    L, ref = json.loads(read(p)), json.loads(read(os.path.join(SRC, 'live', 'tr.json')))
-    if set(L) != set(ref) or any(len(r) != len(L['cmp_head']) for r in L['cmp_rows']) or any(L[k].count('%s') != 1 for k in ('wa_text', 'through')):
-        sys.exit(f'live/{code}.json: anahtarlar, tablo ya da %s yer tutucuları tr.json ile uyuşmuyor')
-    return L
-
-
-def privacy_sections(code, secs):
-    """Canlı link açık dillerde gizlilik metnine, iletişimden önce web sitesi bölümü eklenir (metin: live/<dil>.json)."""
-    L = live_texts(code)
-    if not L:
-        return secs
-    n, (h, b) = len(secs), L['privacy']
-    return secs[:-1] + [[f'{n}. {h}', b], [re.sub(r'^\d+', str(n + 1), secs[-1][0]), secs[-1][1]]]
-
-
-def live_ctx(code):
-    L = live_texts(code)
-    if not L:
-        return dict.fromkeys(('live_css', 'live_html', 'live_cmp', 'live_js'), '')
-    rows = ''.join('<tr>' + f'<th scope="row">{e(r[0])}</th>' + ''.join(f'<td>{e(x)}</td>' for x in r[1:]) + '</tr>' for r in L['cmp_rows'])
-    return {'live_css': '\n' + read(os.path.join(SRC, 'live.css')), 'live_js': read(os.path.join(SRC, 'live.js')),
-            'live_html': render(read(os.path.join(SRC, 'live.html')), {k: v for k, v in L.items() if isinstance(v, str)}, f'live/{code}'),
-            'live_cmp': f'    <h2>{e(L["cmp_h2"])}</h2>\n    <p>{e(L["cmp_p"])}</p>\n    <div class="tbl-wrap"><table class="fx-table cmp"><thead><tr>'
-                        + ''.join(f'<th scope="col">{e(x)}</th>' for x in L['cmp_head']) + f'</tr></thead><tbody>{rows}</tbody></table></div>\n'}
-
-
 def build_fixture(code, T, A, built, tpl, css, fx_css, legal_built, TP=None):
     t, app = T[code], A['langs'][code]
     base = '../' if code == 'tr' else '../../'
@@ -559,12 +528,6 @@ def build_fixture(code, T, A, built, tpl, css, fx_css, legal_built, TP=None):
           't': {'week': t['fx_week'], 'byeRow': t['fx_bye_row'], 'koBye': t['fx_ko_bye'], 'winnerOf': t['fx_winner_of'],
                 'sumLeague': t['fx_sum_league'], 'sumKo': t['fx_sum_ko'], 'copied': t['fx_copied'], 'linkCopied': t['fx_link_copied'],
                 'errMin': t['fx_err_min'], 'errMax': t['fx_err_max'], 'errDup': t['fx_err_dup']}}
-    live = live_texts(code)
-    if live:
-        fx['live'] = {k: v for k, v in live.items() if not k.startswith(('cmp_', 'card_')) and k != 'privacy'}
-        fx['champ'] = s['Bracket.championTitle']
-        fx['cols'] = [s['ScoreInputView.header.' + k] for k in ('team', 'Pld', 'W', 'D', 'L', 'GD', 'Pts')]
-    ctx.update(live_ctx(code))
     graph = [
         org(),
         {'@type': 'WebApplication', '@id': url + '#app', 'name': t['fx_name'], 'url': url, 'description': t['fx_desc'],
@@ -598,7 +561,7 @@ def build_docs(code, T, L, legal_built, tpl, css):
     pages = {
         'privacy.html': (f'TurnuVolt – {l["pv_title"]}', l['pv_desc'], f'<em>TurnuVolt</em> {e(l["pv_title"])}',
                          f'<p><b>{e(l["pv_updated"])}</b> {e(l["pv_date"])}</p>\n<hr>\n' +
-                         ''.join(f'<h2>{e(h)}</h2>\n{b}\n' for h, b in privacy_sections(code, l['pv_sections'])) + mail),
+                         ''.join(f'<h2>{e(h)}</h2>\n{b}\n' for h, b in l['pv_sections']) + mail),
         'support.html': (f'TurnuVolt – {l["sp_title"]}', l['sp_desc'], e(l['sp_title']),
                          f'<p>{e(l["sp_text"])}</p>\n{mail}\n<p class="faqlink"><a href="./#faq-h">{e(l["sp_faq"])} <span aria-hidden="true">&rarr;</span></a></p>'),
     }

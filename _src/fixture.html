@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" />
 <style>
 {{{css}}}
-{{{fx_css}}}{{{live_css}}}
+{{{fx_css}}}
 </style>
 <script>window.goatcounter={path:function(p){return "/TurnuVolt"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 {{{jsonld}}}
@@ -69,7 +69,6 @@
     </div>
     <div class="fx-rounds" id="fx-rounds"></div>
   </section>
-{{{live_html}}}
 
   <section class="toolcta fx-app" aria-labelledby="fx-app-h">
     <div>
@@ -104,7 +103,7 @@
 
     <h2>{{fx_h2_points}}</h2>
     <p>{{{fx_p_points_html}}}</p>
-{{{live_cmp}}}  </article>
+  </article>
 
   {{{faq_html}}}
 </main>
@@ -270,7 +269,7 @@
       res.rounds=knockout(teams);
       sum.textContent=fmt(T.sumKo,teams.length,res.rounds.length,teams.length-1);
     }
-    render(res); out.hidden=false; last=res; if(W.lvOffer) W.lvOffer(res);
+    render(res); out.hidden=false; last=res;
     try{ history.replaceState(null,'',shareUrl(res)); }catch(_){}
     if(scroll) out.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
     try{ if(W.goatcounter&&W.goatcounter.count) W.goatcounter.count({path:'tv/'+String(F.lang).toLowerCase()+'/fikstur-olustur-'+format,title:'Fikstür oluşturuldu',event:true}); }catch(_){}
@@ -312,7 +311,7 @@
     dbl.checked=/^(1|true|yes)$/i.test(q.get('d')||q.get('double')||'');
     run(false);
   } else setFormat('league');
-{{{live_js}}}})();
+})();
 </script>
 </body>
 </html>
