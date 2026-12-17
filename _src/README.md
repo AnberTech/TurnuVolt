@@ -49,3 +49,9 @@ Fikstür sayfası adresle doldurulabilir: `?t=A|B|C|D&f=league&d=1`
 (`t` takımlar, `f` = `league` ya da `knockout`, `d=1` rövanşlı). Bu biçim `llms.txt` içinde yapay zekâ asistanlarına da anlatılıyor.
 
 **2026-12-16:** Paylaşım görselleri artık her dilde ayrı: `assets/img/og-<dil>.jpg`. Üretim ve metinler `~/Encephala/anbertech.app_Local/kartlar/uret_diller.py`; kart başlığı ve açıklaması `_src/kart.json` (Google başlığından ayrı). `og.html` eski karttır.
+
+## Aramaya açık diller (LISTED)
+
+`build.py` içindeki `LISTED`, sayı sayfalarının (vize X / takım sayısı) hangi dillerde aramaya açık olduğunu söyler; şimdi yalnız `tr` ve `en`. Diğer diller yayında kalır ama `noindex` alır, site haritasına ve hreflang'a girmez (17.12.2026). Hepsini geri açmak için `LISTED = None`.
+
+Takım sayısı sayfalarındaki "takım adları" kutusu yalnız metni (`names_label`, `names_ph`, `names_hint`) olan dillerde görünür: `teams/tr.json`, `teams/en.json`.
