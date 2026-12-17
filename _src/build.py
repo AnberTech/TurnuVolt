@@ -276,7 +276,7 @@ def guide_url(code, G, x):
 
 
 def build_guides(G, T, gbuilt):
-    org = {'@type': 'Organization', '@id': 'https://anbertech.app/#org', 'name': 'AnberTech', 'url': 'https://anbertech.app/', 'email': EMAIL}
+    org = {'@type': 'Organization', '@id': 'https://anbertech.app/#org', 'name': 'AnberTech', 'url': 'https://anbertech.app/', 'email': EMAIL, 'sameAs': ['https://apps.apple.com/developer/id1811127694', 'https://play.google.com/store/apps/dev?id=8544528764901482268', 'https://github.com/AnberTech', 'https://alternativeto.net/user/anbertech/']}
     names = {c: LANG[c][2] for c in gbuilt}
     for c in gbuilt:
         for x in GUIDE_TOPICS:
@@ -402,7 +402,7 @@ def jsonld(graph):
 
 def org():
     return {'@type': 'Organization', '@id': 'https://anbertech.app/#org', 'name': 'AnberTech',
-            'url': 'https://anbertech.app/', 'email': EMAIL}
+            'url': 'https://anbertech.app/', 'email': EMAIL, 'sameAs': ['https://apps.apple.com/developer/id1811127694', 'https://play.google.com/store/apps/dev?id=8544528764901482268', 'https://github.com/AnberTech', 'https://alternativeto.net/user/anbertech/']}
 
 
 def offer(code):
@@ -485,7 +485,7 @@ def build_home(code, T, A, built, tpl, css, legal_built):
         org(),
         {'@type': 'WebSite', '@id': SITE + '#website', 'name': 'TurnuVolt', 'url': SITE, 'publisher': {'@id': 'https://anbertech.app/#org'},
          'inLanguage': [c for c in built]},
-        {'@type': 'MobileApplication', '@id': SITE + '#app', 'name': 'TurnuVolt', 'alternateName': 'TurnuVolt: Tournament Maker',
+        {'@type': 'MobileApplication', '@id': SITE + '#app', 'name': 'TurnuVolt', 'sameAs': ['https://alternativeto.net/software/turnuvolt/about/'], 'alternateName': 'TurnuVolt: Tournament Maker',
          'url': url, 'description': t['about_lead'], 'applicationCategory': 'SportsApplication',
          'applicationSubCategory': 'Tournament organizer', 'operatingSystem': 'iOS 17.6+, iPadOS 17.6+, Android',
          'downloadUrl': [app_store_url(code), play_url(code)], 'installUrl': [app_store_url(code), play_url(code)], 'image': SITE + 'assets/img/tv_icon.jpg',
