@@ -12,6 +12,7 @@ Jekyll "_" ile başlayan klasörleri yayınlamaz; _src sitede görünmez.
 """
 import argparse
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -345,6 +346,15 @@ def lang_menu(code, built, url_of, t, base):
 KART = json.loads(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'kart.json'), encoding='utf-8').read())   # ana sayfanın paylaşım kartı: {dil: [kısa başlık, kısa açıklama]}; görseller og-<dil>.jpg (üretim: anbertech.app_Local/kartlar/uret_diller.py)
 
 
+# Takım sayısı sayfaları ("8 takımlı fikstür") yalnız bu dillerde arama motorlarına listelenir. Diğer dillerdekiler yayında kalır
+# ama noindex taşır, site haritasına ve hreflang'e girmez. Bir dili yeniden açmak için buraya eklemek yeterli; None = hepsi açık.
+LISTED = None
+
+
+def listed(codes):
+    return [c for c in codes if LISTED is None or c in LISTED]
+
+
 def head_meta(code, title, desc, url, base, built, url_of, kart=None):
     kb, ka = kart or (title, desc)
     alts = ''.join(f'<link rel="alternate" hreflang="{c}" href="{e(url_of(c))}" />\n' for c in built)
@@ -477,8 +487,8 @@ def build_home(code, T, A, built, tpl, css, legal_built):
          'inLanguage': [c for c in built]},
         {'@type': 'MobileApplication', '@id': SITE + '#app', 'name': 'TurnuVolt', 'alternateName': 'TurnuVolt: Tournament Maker',
          'url': url, 'description': t['about_lead'], 'applicationCategory': 'SportsApplication',
-         'applicationSubCategory': 'Tournament organizer', 'operatingSystem': 'iOS 17.6+, iPadOS 17.6+',
-         'downloadUrl': app_store_url(code), 'installUrl': app_store_url(code), 'image': SITE + 'assets/img/tv_icon.jpg',
+         'applicationSubCategory': 'Tournament organizer', 'operatingSystem': 'iOS 17.6+, iPadOS 17.6+, Android',
+         'downloadUrl': [app_store_url(code), play_url(code)], 'installUrl': [app_store_url(code), play_url(code)], 'image': SITE + 'assets/img/tv_icon.jpg',
          'screenshot': [SITE + 'assets/img/' + f for f in ('tv_ss_fikstur.png', 'tv_ss_podyum.png', 'tv_ss_yeni_turnuva.png', 'tv_ss_ana.png')],
          'featureList': [a for a, _ in t['feats']], 'inLanguage': [c for c, *_ in LANGS],
          'offers': offer(code), 'author': {'@id': 'https://anbertech.app/#org'}, 'publisher': {'@id': 'https://anbertech.app/#org'}},
@@ -506,7 +516,7 @@ def build_fixture(code, T, A, built, tpl, css, fx_css, legal_built, TP=None):
     tp = (TP or {}).get(code)
     cell = (lambda n: f'<a href="{e(tp["slug"].format(n=n))}/">{n}</a>') if tp else str
     rows = ''.join(f'<tr><td>{cell(n)}</td><td>{n * (n - 1) // 2}</td><td>{n - 1 if n % 2 == 0 else n}</td><td>{n * (n - 1)}</td></tr>'
-                   for n in range(3, 17))
+                   for n in range(3, 33 if tp and 'names_label' in tp else 17))
     names = [f'{app["teamWord"]} {i}' for i in range(1, 5)]
     ex = ''
     for k, (ms, bye) in enumerate(league_rounds(names)):
@@ -563,18 +573,32 @@ def build_docs(code, T, L, legal_built, tpl, css):
         write(os.path.join(ROOT, lang_dir(code), page), render(tpl, ctx, f'{code}/{page}'))
 
 
+def lastmods(urls):
+    """Adres -> sayfanın içeriğinin gerçekten değiştiği gün (_src/lastmod.json). Yeniden derlemek tarihi değiştirmez."""
+    p = os.path.join(SRC, 'lastmod.json')
+    old = json.loads(read(p)) if os.path.exists(p) else {}
+    today, new = datetime.date.today().isoformat(), {}
+    for u in urls:
+        k = u[len(SITE):]
+        f = os.path.join(ROOT, k + 'index.html' if not k or k.endswith('/') else k)
+        h = hashlib.sha1(re.sub(r'\?v=[\w.]+|© \d{4}|<meta property="og:(?:title|description|image)[^>]*>\n?', '', read(f)).encode('utf-8')).hexdigest()[:16]
+        new[k] = [h, old[k][1] if k in old and old[k][0] == h else today]
+    write(p, '{\n' + ',\n'.join(f'{json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}' for k, v in sorted(new.items())) + '\n}\n')
+    return {u: new[u[len(SITE):]][1] for u in urls}
+
+
 def build_sitemap(built, T, legal_built, G=None, gbuilt=(), team_url=None, tbuilt=()):
-    today = datetime.date.today().isoformat()
     groups = [(home_url, '1.0', built), (lambda c: fx_url(c, T), '0.9', built)] + \
              [((lambda c, x=x: guide_url(c, G, x)), '0.8', list(gbuilt)) for x in GUIDE_TOPICS if gbuilt] + [
               (lambda c: doc_url(c, 'support.html'), '0.3', legal_built), (lambda c: doc_url(c, 'privacy.html'), '0.3', legal_built)]
     if team_url and tbuilt:
-        groups += [((lambda c, n=n: team_url(c, n)), '0.7', list(tbuilt)) for n in team_pages.RANGE]
+        groups += [((lambda c, n=n: team_url(c, n)), '0.7', listed(tbuilt)) for n in team_pages.RANGE]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    lm = lastmods([url_of(c) for url_of, _, codes in groups for c in codes])
     for url_of, prio, codes in groups:
         for c in codes:
-            out.append(f'  <url><loc>{e(url_of(c))}</loc><lastmod>{today}</lastmod><priority>{prio}</priority>')
+            out.append(f'  <url><loc>{e(url_of(c))}</loc><lastmod>{lm[url_of(c)]}</lastmod><priority>{prio}</priority>')
             for c2 in codes:
                 out.append(f'    <xhtml:link rel="alternate" hreflang="{c2}" href="{e(url_of(c2))}" />')
             out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{e(url_of("en" if "en" in codes else "tr"))}" />')
@@ -634,7 +658,7 @@ def build_llms(built, T, A, G=None, team_url=None, tbuilt=()):
         lines += ['', '## Ready-made schedules by team count', '',
                   f'Full round robin schedules (round by round), knockout bracket rounds and byes, game and round counts for 3 to 32 teams.',
                   f'Pattern: {team_url(c0, 8)} (replace 8 with 3–32).']
-        lines += [f'- {LANG[c][2]}: {team_url(c, 8)}' for c in tbuilt if c != c0]
+        lines += [f'- {LANG[c][2]}: {team_url(c, 8)}' for c in listed(tbuilt) if c != c0]
     lines += ['', f'Contact: {EMAIL}', '']
     write(os.path.join(ROOT, 'llms.txt'), '\n'.join(lines))
 
@@ -705,7 +729,7 @@ def main():
                                     guide_url=(lambda c, x: guide_url(c, G, x)) if G and all(c in G for c in tbuilt) else None,
                                     league_rounds=league_rounds, fmt=fmt, theme_css=GUIDE_THEME, analytics=GC, extra_head=FONT_LINK,
                                     icon=SITE + 'assets/img/favicon.png?v=2', org=org(), write=lambda pth, txt: write(pth, txt), root=ROOT,
-                                    stores=stores)
+                                    stores=stores, listed=listed(tbuilt))
     build_sitemap(built, T, legal_built, G, gbuilt, team_url, tbuilt)
     build_llms(built, T, A, G, team_url, tbuilt)
     if tbuilt:

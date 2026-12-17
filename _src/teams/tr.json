@@ -61,5 +61,8 @@
  "app_p": "TurnuVolt uygulaması fikstürü kurar, skor girdikçe puan tablosunu kendisi günceller ve şampiyonu podyuma çıkarır. Futboldan satranca, FIFA'dan masa tenisine {games} oyun; reklam ve üyelik yok.",
  "app_btn": "TurnuVolt'u incele",
  "others_h2": "Diğer takım sayıları",
- "lang": "Dil"
+ "lang": "Dil",
+ "names_label": "{n} takımın adını yaz (her satıra bir takım)",
+ "names_ph": "Kartallar\nAslanlar\nKaplanlar",
+ "names_hint": "Aşağıdaki fikstür sen yazdıkça değişir. Yazdırmak, rövanş eklemek ya da paylaşmak için düğmelerden birine dokun."
 }

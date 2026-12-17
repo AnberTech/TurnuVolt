@@ -71,5 +71,8 @@
    "one": "{x} game",
    "many": "{x} games"
   }
- }
+ },
+ "names_label": "Type your {n} team names (one per line)",
+ "names_ph": "Eagles\nLions\nTigers",
+ "names_hint": "The schedule below updates as you type. Use a button to print it, add return games or share it."
 }

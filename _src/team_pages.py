@@ -12,6 +12,8 @@ import urllib.parse
 import guide_page
 
 RANGE = range(3, 33)
+# Yalnız arama motorlarına açık dillerde (tr, en): sayfadaki fikstüre takım adlarını yazma alanı
+OPT = ['names_label', 'names_ph', 'names_hint']
 REQ = ['slug', 'name', 'title', 'desc', 'h1', 'lead_even', 'lead_odd', 'facts', 'cta_h2', 'cta_p', 'cta_league', 'cta_ko',
        'sched_h2', 'sched_p', 'bye_h2', 'bye_p', 'ko_h2', 'ko_p_pow', 'ko_p_bye', 'ko_round_row', 'ko_round_row_one', 'groups_h2', 'groups_p',
        'group_row', 'table_h2', 'table_p', 'table_link', 'faq_h2', 'faq', 'faq_weeks_even', 'faq_weeks_odd', 'faq_ko_pow',
@@ -21,6 +23,9 @@ EXTRA_CSS = '''.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;
 .facts li{padding:14px 14px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
 .facts b{display:block;font:800 28px/1 var(--f-head);color:var(--acc)}.facts span{font:400 13px/1.3 var(--f-ui);color:var(--muted)}
 .btns{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.btn.ghost{background:transparent;color:var(--acc)!important;border:1px solid var(--acc)}
+.names{text-align:start;margin:0 0 14px}.names label{display:block;font:600 14px/1.3 var(--f-ui);margin:0 0 6px}
+.names textarea{box-sizing:border-box;width:100%;min-height:118px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:400 16px/1.45 var(--f-ui);resize:vertical}
+.names small{display:block;margin-top:6px;font:400 13px/1.4 var(--f-ui);color:var(--muted)}
 .sched{display:grid;gap:10px;margin-top:14px}
 .rc{border-radius:14px;background:var(--card);border:1px solid var(--line);padding:12px 12px 10px}
 .rc h3{margin:0 0 8px;font:700 14px/1 var(--f-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
@@ -33,6 +38,14 @@ EXTRA_CSS = '''.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;
   border:1px solid var(--line);background:var(--card);color:var(--ink);text-decoration:none;font:600 15px/1 var(--f-ui)}
 .nums a[aria-current]{background:var(--acc);color:#070B10;border-color:var(--acc)}
 @media (min-width:640px){.facts{grid-template-columns:repeat(3,1fr)}.sched{grid-template-columns:1fr 1fr}}'''
+
+
+# Yazılan adları sayfadaki fikstüre ve düğmelerin bağlantılarına işler; hiçbir yere veri göndermez
+NAMES_JS = '''<script>(function(){var D=document,a=D.getElementById('adlar'),T=JSON.parse(a.dataset.t),b=[].slice.call(D.querySelectorAll('[data-f]'));
+function ciz(){var v=a.value.split(/\\r?\\n/).map(function(x){return x.replace(/[|\\s]+/g,' ').trim()}),n=T.map(function(x,i){return v[i]||x});
+[].forEach.call(D.querySelectorAll('[data-k]'),function(s){var x=n[+s.dataset.k];s.textContent=s.dataset.b?s.dataset.b.replace('%s',function(){return x}):x});
+b.forEach(function(l){l.href=l.href.split('?')[0]+'?t='+n.map(encodeURIComponent).join('|')+'&f='+l.dataset.f})}
+a.addEventListener('input',ciz);if(a.value)ciz()})()</script>'''
 
 
 def e(s):
@@ -61,7 +74,7 @@ def plural_cat(code, n):
 
 def check(code, t):
     errs = [f'eksik: {k}' for k in REQ if k not in t]
-    extra = set(t) - set(REQ) - {'_note', 'plural'}
+    extra = set(t) - set(REQ) - {'_note', 'plural'} - set(OPT)
     if extra:
         errs.append(f'bilinmeyen anahtar: {sorted(extra)}')
     if not errs:
@@ -110,7 +123,7 @@ def group_options(n):
     return out
 
 
-def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url, league_rounds, fmt, theme_css, analytics,
+def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url, league_rounds, fmt, theme_css, analytics, listed,
           extra_head, icon, org, write, root, stores):
     """Her dil ve takım sayısı için sayfa üretir; üretilen (kod, n) -> url sözlüğünü döndürür."""
     def url(c, n):
@@ -129,14 +142,19 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
             v = nums(n, games, c, t)
             u = url(c, n)
             teams = [f'{app["teamWord"]} {i}' for i in range(1, n + 1)]
+            no = {x: i for i, x in enumerate(teams)}
+            acik = c in listed
+            adli = acik and all(k in t for k in OPT)
+            at = lambda x: f' data-k="{no[x]}"' if adli else ''
             q = lambda f: fx_url(c, T) + '?' + urllib.parse.urlencode({'t': '|'.join(teams), 'f': f}, safe='|')
             F = lambda key, **kw: t[key].format(**v, **kw)
             # lig programı
             sched = ''
             for k, (ms, bye) in enumerate(league_rounds(teams)):
-                li = ''.join(f'<li><span class="h">{e(h)}</span><span class="v">VS</span><span class="a">{e(a)}</span></li>' for h, a in ms)
+                li = ''.join(f'<li><span class="h"{at(h)}>{e(h)}</span><span class="v">VS</span><span class="a"{at(a)}>{e(a)}</span></li>' for h, a in ms)
                 if bye:
-                    li += f'<li class="bye">{e(fmt(tt["fx_bye_row"], bye))}</li>'
+                    b_at = f'{at(bye)} data-b="{e(tt["fx_bye_row"])}"' if adli else ''
+                    li += f'<li class="bye"{b_at}>{e(fmt(tt["fx_bye_row"], bye))}</li>'
                 sched += f'<div class="rc"><h3>{e(fmt(tt["fx_week"], k + 1))}</h3><ol>{li}</ol></div>'
             # eleme turları
             rows, size = [], v['p']
@@ -159,8 +177,13 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
                    [t['faq'][3][0].format(**v), t['faq'][3][1].format(**v)]]
             faq_html = ''.join(f'<details><summary>{e(a)}</summary><p>{e(b)}</p></details>' for a, b in faq)
             others = ''.join(f'<a href="{url(c, k)}"{" aria-current=" + chr(34) + "page" + chr(34) if k == n else ""}>{k}</a>' for k in RANGE)
-            alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{url(x, n)}">\n' for x in codes)
-            xdef = url('en' if 'en' in codes else codes[0], n)
+            if acik:
+                alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{url(x, n)}">\n' for x in listed)
+                alts += f'<link rel="alternate" hreflang="x-default" href="{url("en" if "en" in listed else listed[0], n)}">\n'
+            else:
+                alts = '<meta name="robots" content="noindex,follow">\n'
+            adlar = (f'<div class="names"><label for="adlar">{e(F("names_label"))}</label><textarea id="adlar" rows="4" spellcheck="false" '
+                     f'placeholder="{e(t["names_ph"])}" data-t="{e(json.dumps(teams, ensure_ascii=False))}"></textarea><small>{e(F("names_hint"))}</small></div>') if adli else ''
             menu = ''
             if len(codes) > 1:
                 links = ''.join(f'<a href="{url(x, n)}" hreflang="{x}" lang="{x}"{" aria-current=" + chr(34) + "page" + chr(34) if x == c else ""}>'
@@ -187,8 +210,7 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{u}">
-{alts}<link rel="alternate" hreflang="x-default" href="{xdef}">
-<meta property="og:type" content="article">
+{alts}<meta property="og:type" content="article">
 <meta property="og:site_name" content="TurnuVolt">
 <meta property="og:url" content="{u}">
 <meta property="og:locale" content="{LANG[c][3]}">
@@ -210,8 +232,8 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
 <p class="lead">{e(F("lead_even") if n % 2 == 0 else F("lead_odd"))}</p>
 <ul class="facts">{facts}</ul>
 <section class="box cta"><h2>{e(F("cta_h2"))}</h2><p>{e(F("cta_p"))}</p>
-<div class="btns"><a class="btn" data-goatcounter-click="tv/{c.lower()}/takim-{n}-lig" href="{e(q("league"))}">{e(F("cta_league"))}</a>
-<a class="btn ghost" data-goatcounter-click="tv/{c.lower()}/takim-{n}-eleme" href="{e(q("knockout"))}">{e(F("cta_ko"))}</a></div></section>
+{adlar}<div class="btns"><a class="btn" data-f="league" data-goatcounter-click="tv/{c.lower()}/takim-{n}-lig" href="{e(q("league"))}">{e(F("cta_league"))}</a>
+<a class="btn ghost" data-f="knockout" data-goatcounter-click="tv/{c.lower()}/takim-{n}-eleme" href="{e(q("knockout"))}">{e(F("cta_ko"))}</a></div></section>
 <h2>{e(F("sched_h2"))}</h2><p>{e(F("sched_p"))}</p>
 <div class="sched">{sched}</div>
 {f'<h2>{e(F("bye_h2"))}</h2><p>{e(F("bye_p"))}</p>' if n % 2 else ''}
@@ -223,7 +245,7 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
 <section><h2>{e(F("others_h2"))}</h2><nav class="nums">{others}</nav></section>
 </main>
 <footer>© 2026 TurnuVolt · <a href="https://anbertech.app/">AnberTech</a></footer>
-</body>
+{NAMES_JS if adli else ''}</body>
 </html>
 '''
             write(f'{root}/{lang_dir(c)}{tt["fx_slug"]}/{t["slug"].format(n=n)}/index.html', page)
