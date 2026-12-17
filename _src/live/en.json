@@ -1,0 +1,23 @@
+{
+ "card_h": "Create a link for your tournament",
+ "card_p": "Send the link to your group once. You enter the scores, everyone sees the matches and standings live. Free, no sign-up.",
+ "name": "Tournament name", "name_ph": "Summer Cup", "win": "Points for a win", "create": "Create the link", "creating": "Creating…",
+ "err_name": "Give your tournament a name.", "err_net": "Couldn't save. Check your connection and try again.", "err_long": "The team names are too long, please shorten them.",
+ "ready": "Your link is ready. Now send it to your group.", "wa": "Share on WhatsApp", "wa_text": "%s: matches and live standings", "copy": "Copy link",
+ "admin": "Copy organizer link", "admin_p": "You enter scores on this device. To use another device as well, keep the organizer link. Anyone who has it can change scores, so don't post it in the group.",
+ "del": "Delete tournament", "del2": "Are you sure? Tap again to delete", "deleted": "Tournament deleted.",
+ "hint": "Type the scores, they save automatically.", "hint_ko": "If a knockout match ends level, tap the team that goes through.", "saving": "Saving…", "saved": "Saved",
+ "live": "Live", "table": "Standings", "matches": "Matches", "missing": "Tournament not found", "missing_p": "The link may be wrong, or the tournament may have been deleted.", "loading": "Opening the tournament…",
+ "own": "Create your own tournament", "mine": "Your tournaments", "keep": "A tournament is deleted 180 days after the last score update.",
+ "through": "Through: %s",
+ "cmp_h2": "What is the best way to run a small tournament?", "cmp_p": "A spreadsheet is fine for a small event. The difference shows when scores change and everyone needs to see the latest table.",
+ "cmp_head": ["", "TurnuVolt website", "TurnuVolt app", "Spreadsheet", "Group chat"],
+ "cmp_rows": [
+  ["Makes the schedule for you", "Yes", "Yes", "No, you type it in", "No"],
+  ["Calculates the standings", "Yes", "Yes", "If you build the formulas", "No"],
+  ["Everyone sees the latest scores from a link", "Yes", "No, scores stay on your phone", "If you share the file online", "No, you retype every score"],
+  ["Scoring rules for each game", "3 or 2 points for a win", "Yes, more than 60 games", "If you build the formulas", "No"],
+  ["Works offline", "No", "Yes", "Yes", "No"]
+ ],
+ "privacy": ["Live Tournament Links on the Website", "<p>This section is about the optional tournament link on the website, not the app. If you create a link, the tournament name, team names, scores and last update time are stored with Supabase, on servers in Germany. Anyone who knows the link can see them.</p><ul><li>No account, e-mail address or phone number is requested.</li><li>You can delete the tournament at any time. A deleted tournament is removed from the server immediately.</li><li>Tournaments that are not updated for 180 days are deleted automatically.</li><li>We recommend not using personal information as team names.</li></ul><p>If you don't create a link, the teams you type are not saved on a server. Website visits are counted anonymously and without cookies (GoatCounter).</p>"]
+}
