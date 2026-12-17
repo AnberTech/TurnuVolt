@@ -636,6 +636,7 @@ Lupii" spellcheck="false" autocapitalize="words"></textarea>
     <div class="fx-rounds" id="fx-rounds"></div>
   </section>
 
+
   <section class="toolcta fx-app" aria-labelledby="fx-app-h">
     <div>
       <p class="eyebrow">TurnuVolt</p>
@@ -840,7 +841,7 @@ Lupii" spellcheck="false" autocapitalize="words"></textarea>
       res.rounds=knockout(teams);
       sum.textContent=fmt(T.sumKo,teams.length,res.rounds.length,teams.length-1);
     }
-    render(res); out.hidden=false; last=res;
+    render(res); out.hidden=false; last=res; if(W.lvOffer) W.lvOffer(res);
     try{ history.replaceState(null,'',shareUrl(res)); }catch(_){}
     if(scroll) out.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
     try{ if(W.goatcounter&&W.goatcounter.count) W.goatcounter.count({path:'tv/'+String(F.lang).toLowerCase()+'/fikstur-olustur-'+format,title:'Fikstür oluşturuldu',event:true}); }catch(_){}

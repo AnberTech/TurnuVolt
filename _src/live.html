@@ -1,0 +1,27 @@
+  <section class="fx-card lv-new" id="lv-new" hidden>
+    <h2 class="lv-h">{{card_h}}</h2>
+    <p class="lv-p">{{card_p}}</p>
+    <form id="lv-form" novalidate>
+      <label>{{name}}<input id="lv-name" maxlength="60" placeholder="{{name_ph}}" autocomplete="off" /></label>
+      <label id="lv-win-w">{{win}}<select id="lv-win"><option>3</option><option>2</option></select></label>
+      <button type="submit" class="btn-gold" id="lv-go">{{create}}</button>
+    </form>
+    <p class="fx-err" id="lv-err" role="alert"></p>
+  </section>
+
+  <section class="lv" id="lv" hidden>
+    <div class="fx-card lv-top" id="lv-owner" hidden>
+      <h2 class="lv-h" id="lv-ready">{{ready}}</h2>
+      <div class="lv-btns"><a class="btn-gold lv-wa" target="_blank" rel="noopener">{{wa}}</a><button type="button" class="fx-ghost lv-copy">{{copy}}</button></div>
+      <p class="lv-p">{{hint}} <span id="lv-ko-hint" hidden>{{hint_ko}}</span> <b id="lv-state" role="status"></b></p>
+      <details><summary>{{admin}}</summary><p class="lv-p">{{admin_p}} {{keep}}</p>
+        <div class="lv-btns"><button type="button" class="fx-ghost" id="lv-admin">{{admin}}</button><button type="button" class="fx-ghost lv-del" id="lv-del">{{del}}</button></div></details>
+    </div>
+    <p class="lv-msg" id="lv-msg" role="status"></p>
+    <p class="lv-champ" id="lv-champ" hidden></p>
+    <div class="fx-card lv-tbl" id="lv-tbl" hidden><h2 class="lv-h">{{table}}</h2><div class="tbl-wrap"><table class="fx-table"><thead><tr id="lv-th"></tr></thead><tbody id="lv-tb"></tbody></table></div></div>
+    <h2 class="fx-sum" id="lv-mh" hidden>{{matches}}</h2>
+    <div class="fx-rounds" id="lv-rounds"></div>
+    <div class="lv-btns lv-foot" id="lv-guest" hidden><a class="fx-ghost lv-wa" target="_blank" rel="noopener">{{wa}}</a><button type="button" class="fx-ghost lv-copy">{{copy}}</button><a class="btn-gold" id="lv-own" href="?">{{own}}</a></div>
+  </section>
+  <nav class="lv-mine" id="lv-mine" hidden><b>{{mine}}</b></nav>

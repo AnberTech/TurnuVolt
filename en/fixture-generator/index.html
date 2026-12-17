@@ -575,9 +575,31 @@ a.toolcta{width:calc(100% - 32px)}
   .rc li .ph,.rc li .v,.rc li.bye{color:#555}
 }
 
+.lv-new,.lv,.lv-mine{margin-top:22px}.lv>*+*{margin-top:18px}
+.lv-h{margin:0 0 8px;font:800 clamp(22px,4.6vw,30px)/1.1 var(--display);letter-spacing:.04em;text-transform:uppercase;color:#fff}
+.lv-p{margin:0 0 14px;color:#B9C5D3;font-size:16px;line-height:1.5;max-width:64ch}.lv-p b{color:var(--gold)}
+#lv-form{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}#lv-form label{display:grid;gap:8px;font-weight:600;color:var(--muted);font-size:14.5px}#lv-form label:first-child{flex:1 1 240px}
+#lv-form input,#lv-form select{min-height:48px;padding:8px 14px;border-radius:12px;border:1px solid rgba(234,242,255,.14);background:#070B10;color:var(--flood);font:600 16px/1.2 var(--sans);width:100%}
+#lv-form .btn-gold,.lv-btns .btn-gold{margin:0;border:0;cursor:pointer}
+.lv-btns .btn-gold{text-decoration:none}.lv-btns{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}.lv a.fx-ghost{display:inline-flex;align-items:center;text-decoration:none}
+.lv details summary{cursor:pointer;color:var(--muted);font-weight:600;min-height:44px;display:flex;align-items:center}.lv-del{color:#FF9483}
+.lv-msg{margin:0;color:var(--muted);font-weight:600;text-align:center}.lv-msg:empty{display:none}
+.lv-live{color:var(--gold)}.lv-champ{margin:0;text-align:center;font:800 clamp(26px,6vw,40px)/1.1 var(--display);color:var(--gold);text-transform:uppercase}
+.lv-tbl .fx-table{max-width:none}.lv-tbl .fx-table th:nth-child(2),.lv-tbl .fx-table td:nth-child(2){text-align:start;width:60%;font-family:var(--sans);font-size:15px;letter-spacing:0;overflow-wrap:anywhere}
+.lv .rc li .v{display:flex;gap:4px;align-items:center;letter-spacing:.04em}.lv .rc li .sc{color:#fff;font-size:18px;white-space:nowrap}
+.lv .rc li input{width:42px;min-width:0;height:44px;padding:0;text-align:center;border-radius:10px;border:1px solid rgba(234,242,255,.2);background:#070B10;color:#fff;font:700 17px/1 var(--sans);-moz-appearance:textfield}
+.lv .rc li input::-webkit-inner-spin-button{display:none}
+.lv .rc li.won-h .h,.lv .rc li.won-a .a{color:var(--gold)}
+.lv .rc li button.tm{all:unset;cursor:pointer;text-decoration:underline dotted;text-underline-offset:4px}.lv .rc li button.tm:focus-visible{outline:2px solid var(--gold)}
+.lv-foot{justify-content:center;margin-top:26px!important}
+.lv-mine{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;color:var(--muted)}.lv-mine a{color:var(--gold);font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.cmp{max-width:none!important;font:500 15px/1.35 var(--sans)!important;letter-spacing:0!important;min-width:680px}.cmp th{text-transform:none!important;color:#fff!important}.cmp td,.cmp th{text-align:start!important;vertical-align:top}.cmp td:nth-child(2){color:#fff;font-weight:700}
+.is-live .fx>:not(.lv):not(.fx-app):not([hidden]){display:none}.is-live .dsub{display:none}.fx [hidden]{display:none!important}
+@media print{.lv-btns,.lv details,.lv-p,.lv-new,.lv-mine{display:none!important}}
+
 </style>
 <script>window.goatcounter={path:function(p){return "/TurnuVolt"+p}}</script><script data-goatcounter="https://anbertech.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","sameAs":["https://apps.apple.com/developer/id1811127694","https://play.google.com/store/apps/dev?id=8544528764901482268","https://github.com/AnberTech","https://alternativeto.net/user/anbertech/"]},{"@type":"WebApplication","@id":"https://turnuvolt.anbertech.app/en/fixture-generator/#app","name":"Fixture Generator","url":"https://turnuvolt.anbertech.app/en/fixture-generator/","description":"Type your team names and get a round-robin (league) or knockout tournament schedule in seconds. Home-and-away option, byes handled automatically. Free, no sign-up, runs in your browser; print or share it.","applicationCategory":"SportsApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["League","Knockout","Home and away (double round robin)","Print","Copy link"],"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TurnuVolt","item":"https://turnuvolt.anbertech.app/en/"},{"@type":"ListItem","position":2,"name":"Fixture Generator","item":"https://turnuvolt.anbertech.app/en/fixture-generator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the fixture generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No sign-up and no ads. The fixture is made in your browser; your team names aren't stored on a server, they're only carried in the share link's address."}},{"@type":"Question","name":"How many teams can I add?","acceptedAnswer":{"@type":"Answer","text":"You can make a league or knockout fixture for 2 to 64 teams."}},{"@type":"Question","name":"Can I make a league fixture with an odd number of teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. One team has a bye each round, and by the end of the league every team has played the same number of matches."}},{"@type":"Question","name":"What is a double round robin?","acceptedAnswer":{"@type":"Answer","text":"A fixture where every pairing is played twice, with home and away swapped in the second half. It doubles the number of matches."}},{"@type":"Question","name":"Can I print or share the fixture?","acceptedAnswer":{"@type":"Answer","text":"Yes. Print gives you a clean printout, Copy puts the fixture on your clipboard as text, and Copy link creates a link that opens the same fixture."}},{"@type":"Question","name":"How do I track scores and standings?","acceptedAnswer":{"@type":"Answer","text":"Set up the same tournament in the TurnuVolt app. As you enter scores the standings, goal difference and rankings are calculated automatically, and winners advance through the bracket on their own."}}],"@id":"https://turnuvolt.anbertech.app/en/fixture-generator/#faq"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://anbertech.app/#org","name":"AnberTech","url":"https://anbertech.app/","email":"destek.anbertech@gmail.com","sameAs":["https://apps.apple.com/developer/id1811127694","https://play.google.com/store/apps/dev?id=8544528764901482268","https://github.com/AnberTech","https://alternativeto.net/user/anbertech/"]},{"@type":"WebApplication","@id":"https://turnuvolt.anbertech.app/en/fixture-generator/#app","name":"Fixture Generator","url":"https://turnuvolt.anbertech.app/en/fixture-generator/","description":"Type your team names and get a round-robin (league) or knockout tournament schedule in seconds. Home-and-away option, byes handled automatically. Free, no sign-up, runs in your browser; print or share it.","applicationCategory":"SportsApplication","operatingSystem":"Any (web browser)","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["League","Knockout","Home and away (double round robin)","Print","Copy link"],"publisher":{"@id":"https://anbertech.app/#org"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TurnuVolt","item":"https://turnuvolt.anbertech.app/en/"},{"@type":"ListItem","position":2,"name":"Fixture Generator","item":"https://turnuvolt.anbertech.app/en/fixture-generator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the fixture generator free?","acceptedAnswer":{"@type":"Answer","text":"Yes. No sign-up and no ads. Your team names are stored on a server only if you create a tournament link; otherwise the fixture stays in your browser."}},{"@type":"Question","name":"How many teams can I add?","acceptedAnswer":{"@type":"Answer","text":"You can make a league or knockout fixture for 2 to 64 teams."}},{"@type":"Question","name":"Can I make a league fixture with an odd number of teams?","acceptedAnswer":{"@type":"Answer","text":"Yes. One team has a bye each round, and by the end of the league every team has played the same number of matches."}},{"@type":"Question","name":"What is a double round robin?","acceptedAnswer":{"@type":"Answer","text":"A fixture where every pairing is played twice, with home and away swapped in the second half. It doubles the number of matches."}},{"@type":"Question","name":"Can I print or share the fixture?","acceptedAnswer":{"@type":"Answer","text":"Yes. Print gives you a clean printout, Copy puts the fixture on your clipboard as text, and Copy link creates a link that opens the same fixture."}},{"@type":"Question","name":"How do I track scores and standings?","acceptedAnswer":{"@type":"Answer","text":"After making the fixture, create a link for your tournament. You enter the scores, and everyone who opens the link sees the matches and standings live. If you want to work offline or need scoring rules for a specific game, set up the same tournament in the TurnuVolt app."}}],"@id":"https://turnuvolt.anbertech.app/en/fixture-generator/#faq"}]}</script>
 </head>
 <body>
 <details class="lang-menu"><summary aria-label="Language / Language"><img src="../../assets/img/flags/en.svg" alt="" width="20" height="14" decoding="async" />EN</summary><nav class="lm-list" aria-label="Language / Language"><a href="https://turnuvolt.anbertech.app/fikstur/" hreflang="tr" lang="tr"><img src="../../assets/img/flags/tr.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Türkçe</span></a><a href="https://turnuvolt.anbertech.app/en/fixture-generator/" hreflang="en" lang="en" aria-current="page"><img src="../../assets/img/flags/en.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">English</span></a><a href="https://turnuvolt.anbertech.app/ar/fixture-generator/" hreflang="ar" lang="ar"><img src="../../assets/img/flags/ar.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">العربية</span></a><a href="https://turnuvolt.anbertech.app/cs/generator-rozpisu-zapasu/" hreflang="cs" lang="cs"><img src="../../assets/img/flags/cs.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Čeština</span></a><a href="https://turnuvolt.anbertech.app/da/kampprogram-generator/" hreflang="da" lang="da"><img src="../../assets/img/flags/da.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Dansk</span></a><a href="https://turnuvolt.anbertech.app/de/spielplan-generator/" hreflang="de" lang="de"><img src="../../assets/img/flags/de.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Deutsch</span></a><a href="https://turnuvolt.anbertech.app/el/fixture-generator/" hreflang="el" lang="el"><img src="../../assets/img/flags/el.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Ελληνικά</span></a><a href="https://turnuvolt.anbertech.app/es/generador-de-calendarios/" hreflang="es" lang="es"><img src="../../assets/img/flags/es.png" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Español</span></a><a href="https://turnuvolt.anbertech.app/es-mx/generador-de-rol-de-juegos/" hreflang="es-MX" lang="es-MX"><img src="../../assets/img/flags/es-mx.png" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Español (México)</span></a><a href="https://turnuvolt.anbertech.app/fa/fixture-generator/" hreflang="fa" lang="fa"><img src="../../assets/img/flags/fa.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">فارسی</span></a><a href="https://turnuvolt.anbertech.app/fi/otteluohjelma-generaattori/" hreflang="fi" lang="fi"><img src="../../assets/img/flags/fi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Suomi</span></a><a href="https://turnuvolt.anbertech.app/fr/generateur-calendrier/" hreflang="fr" lang="fr"><img src="../../assets/img/flags/fr.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Français</span></a><a href="https://turnuvolt.anbertech.app/he/fixture-generator/" hreflang="he" lang="he"><img src="../../assets/img/flags/he.svg" alt="" width="20" height="14" decoding="async" /><span dir="rtl">עברית</span></a><a href="https://turnuvolt.anbertech.app/hi/fixture-generator/" hreflang="hi" lang="hi"><img src="../../assets/img/flags/hi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">हिन्दी</span></a><a href="https://turnuvolt.anbertech.app/hu/sorsolas-generator/" hreflang="hu" lang="hu"><img src="../../assets/img/flags/hu.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Magyar</span></a><a href="https://turnuvolt.anbertech.app/id/generator-jadwal-pertandingan/" hreflang="id" lang="id"><img src="../../assets/img/flags/id.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Bahasa Indonesia</span></a><a href="https://turnuvolt.anbertech.app/it/generatore-calendario-tornei/" hreflang="it" lang="it"><img src="../../assets/img/flags/it.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Italiano</span></a><a href="https://turnuvolt.anbertech.app/ja/fixture-generator/" hreflang="ja" lang="ja"><img src="../../assets/img/flags/ja.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">日本語</span></a><a href="https://turnuvolt.anbertech.app/ko/fixture-generator/" hreflang="ko" lang="ko"><img src="../../assets/img/flags/ko.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">한국어</span></a><a href="https://turnuvolt.anbertech.app/ms/penjana-jadual-perlawanan/" hreflang="ms" lang="ms"><img src="../../assets/img/flags/ms.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Bahasa Melayu</span></a><a href="https://turnuvolt.anbertech.app/nb/kampoppsett-generator/" hreflang="nb" lang="nb"><img src="../../assets/img/flags/nb.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Norsk bokmål</span></a><a href="https://turnuvolt.anbertech.app/nl/speelschema-generator/" hreflang="nl" lang="nl"><img src="../../assets/img/flags/nl.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Nederlands</span></a><a href="https://turnuvolt.anbertech.app/pl/generator-terminarza/" hreflang="pl" lang="pl"><img src="../../assets/img/flags/pl.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Polski</span></a><a href="https://turnuvolt.anbertech.app/pt-br/gerador-de-tabela-de-jogos/" hreflang="pt-BR" lang="pt-BR"><img src="../../assets/img/flags/pt-br.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Português (Brasil)</span></a><a href="https://turnuvolt.anbertech.app/pt-pt/gerador-de-calendarios/" hreflang="pt-PT" lang="pt-PT"><img src="../../assets/img/flags/pt-pt.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Português (Portugal)</span></a><a href="https://turnuvolt.anbertech.app/ro/generator-program-meciuri/" hreflang="ro" lang="ro"><img src="../../assets/img/flags/ro.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Română</span></a><a href="https://turnuvolt.anbertech.app/ru/fixture-generator/" hreflang="ru" lang="ru"><img src="../../assets/img/flags/ru.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Русский</span></a><a href="https://turnuvolt.anbertech.app/sv/spelschema-generator/" hreflang="sv" lang="sv"><img src="../../assets/img/flags/sv.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Svenska</span></a><a href="https://turnuvolt.anbertech.app/th/fixture-generator/" hreflang="th" lang="th"><img src="../../assets/img/flags/th.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">ไทย</span></a><a href="https://turnuvolt.anbertech.app/uk/fixture-generator/" hreflang="uk" lang="uk"><img src="../../assets/img/flags/uk.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Українська</span></a><a href="https://turnuvolt.anbertech.app/vi/tao-lich-thi-dau/" hreflang="vi" lang="vi"><img src="../../assets/img/flags/vi.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">Tiếng Việt</span></a><a href="https://turnuvolt.anbertech.app/zh-hans/fixture-generator/" hreflang="zh-Hans" lang="zh-Hans"><img src="../../assets/img/flags/zh-hans.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">简体中文</span></a><a href="https://turnuvolt.anbertech.app/zh-hant/fixture-generator/" hreflang="zh-Hant" lang="zh-Hant"><img src="../../assets/img/flags/zh-hant.svg" alt="" width="20" height="14" decoding="async" /><span dir="ltr">繁體中文</span></a></nav></details><script>(function(d){var m=d.querySelector(".lang-menu");if(!m)return;d.addEventListener("click",function(e){if(m.open&&!m.contains(e.target))m.open=false});d.addEventListener("keydown",function(e){if(e.key==="Escape"&&m.open){m.open=false;m.querySelector("summary").focus()}})})(document);</script>
@@ -635,6 +657,34 @@ Wolves" spellcheck="false" autocapitalize="words"></textarea>
     </div>
     <div class="fx-rounds" id="fx-rounds"></div>
   </section>
+  <section class="fx-card lv-new" id="lv-new" hidden>
+    <h2 class="lv-h">Create a link for your tournament</h2>
+    <p class="lv-p">Send the link to your group once. You enter the scores, everyone sees the matches and standings live. Free, no sign-up.</p>
+    <form id="lv-form" novalidate>
+      <label>Tournament name<input id="lv-name" maxlength="60" placeholder="Summer Cup" autocomplete="off" /></label>
+      <label id="lv-win-w">Points for a win<select id="lv-win"><option>3</option><option>2</option></select></label>
+      <button type="submit" class="btn-gold" id="lv-go">Create the link</button>
+    </form>
+    <p class="fx-err" id="lv-err" role="alert"></p>
+  </section>
+
+  <section class="lv" id="lv" hidden>
+    <div class="fx-card lv-top" id="lv-owner" hidden>
+      <h2 class="lv-h" id="lv-ready">Your link is ready. Now send it to your group.</h2>
+      <div class="lv-btns"><a class="btn-gold lv-wa" target="_blank" rel="noopener">Share on WhatsApp</a><button type="button" class="fx-ghost lv-copy">Copy link</button></div>
+      <p class="lv-p">Type the scores, they save automatically. <span id="lv-ko-hint" hidden>If a knockout match ends level, tap the team that goes through.</span> <b id="lv-state" role="status"></b></p>
+      <details><summary>Copy organizer link</summary><p class="lv-p">You enter scores on this device. To use another device as well, keep the organizer link. Anyone who has it can change scores, so don&#x27;t post it in the group. A tournament is deleted 180 days after the last score update.</p>
+        <div class="lv-btns"><button type="button" class="fx-ghost" id="lv-admin">Copy organizer link</button><button type="button" class="fx-ghost lv-del" id="lv-del">Delete tournament</button></div></details>
+    </div>
+    <p class="lv-msg" id="lv-msg" role="status"></p>
+    <p class="lv-champ" id="lv-champ" hidden></p>
+    <div class="fx-card lv-tbl" id="lv-tbl" hidden><h2 class="lv-h">Standings</h2><div class="tbl-wrap"><table class="fx-table"><thead><tr id="lv-th"></tr></thead><tbody id="lv-tb"></tbody></table></div></div>
+    <h2 class="fx-sum" id="lv-mh" hidden>Matches</h2>
+    <div class="fx-rounds" id="lv-rounds"></div>
+    <div class="lv-btns lv-foot" id="lv-guest" hidden><a class="fx-ghost lv-wa" target="_blank" rel="noopener">Share on WhatsApp</a><button type="button" class="fx-ghost lv-copy">Copy link</button><a class="btn-gold" id="lv-own" href="?">Create your own tournament</a></div>
+  </section>
+  <nav class="lv-mine" id="lv-mine" hidden><b>Your tournaments</b></nav>
+
 
   <section class="toolcta fx-app" aria-labelledby="fx-app-h">
     <div>
@@ -670,12 +720,15 @@ Wolves" spellcheck="false" autocapitalize="words"></textarea>
 
     <h2>How are league standings calculated?</h2>
     <p>In games like soccer a win is worth <b>3</b> points, a draw <b>1</b> and a loss <b>0</b>; teams level on points are separated by goal difference, then goals scored. In games without draws, like basketball, a win is worth 2 points. In volleyball a 3-0 or 3-1 win earns 3 points, a 3-2 win 2 points and a 2-3 loss 1 point. TurnuVolt applies these rules automatically for the game you choose.</p>
+    <h2>What is the best way to run a small tournament?</h2>
+    <p>A spreadsheet is fine for a small event. The difference shows when scores change and everyone needs to see the latest table.</p>
+    <div class="tbl-wrap"><table class="fx-table cmp"><thead><tr><th scope="col"></th><th scope="col">TurnuVolt website</th><th scope="col">TurnuVolt app</th><th scope="col">Spreadsheet</th><th scope="col">Group chat</th></tr></thead><tbody><tr><th scope="row">Makes the schedule for you</th><td>Yes</td><td>Yes</td><td>No, you type it in</td><td>No</td></tr><tr><th scope="row">Calculates the standings</th><td>Yes</td><td>Yes</td><td>If you build the formulas</td><td>No</td></tr><tr><th scope="row">Everyone sees the latest scores from a link</th><td>Yes</td><td>No, scores stay on your phone</td><td>If you share the file online</td><td>No, you retype every score</td></tr><tr><th scope="row">Scoring rules for each game</th><td>3 or 2 points for a win</td><td>Yes, more than 60 games</td><td>If you build the formulas</td><td>No</td></tr><tr><th scope="row">Works offline</th><td>No</td><td>Yes</td><td>Yes</td><td>No</td></tr></tbody></table></div>
   </article>
 
   <section class="faq" aria-labelledby="fx-faq-h">
   <p class="eyebrow">FAQ</p>
   <h2 class="h2" id="fx-faq-h">Fixture questions</h2>
-  <details class="qa"><summary>Is the fixture generator free?</summary><p>Yes. No sign-up and no ads. The fixture is made in your browser; your team names aren&#x27;t stored on a server, they&#x27;re only carried in the share link&#x27;s address.</p></details><details class="qa"><summary>How many teams can I add?</summary><p>You can make a league or knockout fixture for 2 to 64 teams.</p></details><details class="qa"><summary>Can I make a league fixture with an odd number of teams?</summary><p>Yes. One team has a bye each round, and by the end of the league every team has played the same number of matches.</p></details><details class="qa"><summary>What is a double round robin?</summary><p>A fixture where every pairing is played twice, with home and away swapped in the second half. It doubles the number of matches.</p></details><details class="qa"><summary>Can I print or share the fixture?</summary><p>Yes. Print gives you a clean printout, Copy puts the fixture on your clipboard as text, and Copy link creates a link that opens the same fixture.</p></details><details class="qa"><summary>How do I track scores and standings?</summary><p>Set up the same tournament in the TurnuVolt app. As you enter scores the standings, goal difference and rankings are calculated automatically, and winners advance through the bracket on their own.</p></details>
+  <details class="qa"><summary>Is the fixture generator free?</summary><p>Yes. No sign-up and no ads. Your team names are stored on a server only if you create a tournament link; otherwise the fixture stays in your browser.</p></details><details class="qa"><summary>How many teams can I add?</summary><p>You can make a league or knockout fixture for 2 to 64 teams.</p></details><details class="qa"><summary>Can I make a league fixture with an odd number of teams?</summary><p>Yes. One team has a bye each round, and by the end of the league every team has played the same number of matches.</p></details><details class="qa"><summary>What is a double round robin?</summary><p>A fixture where every pairing is played twice, with home and away swapped in the second half. It doubles the number of matches.</p></details><details class="qa"><summary>Can I print or share the fixture?</summary><p>Yes. Print gives you a clean printout, Copy puts the fixture on your clipboard as text, and Copy link creates a link that opens the same fixture.</p></details><details class="qa"><summary>How do I track scores and standings?</summary><p>After making the fixture, create a link for your tournament. You enter the scores, and everyone who opens the link sees the matches and standings live. If you want to work offline or need scoring rules for a specific game, set up the same tournament in the TurnuVolt app.</p></details>
 </section>
 </main>
 
@@ -685,7 +738,7 @@ Wolves" spellcheck="false" autocapitalize="words"></textarea>
   &copy; <span id="y"></span> TurnuVolt &ndash; AnberTech
 </footer>
 
-<script>window.FX={"lang":"en","locale":"en","teamWord":"Team","r":{"final":"Final","semi":"Semifinal","quarter":"Quarterfinal","roundOf":"Round of %d"},"t":{"week":"Round %d","byeRow":"%s has a bye this round","koBye":"%s gets a bye to the next round","winnerOf":"Winner of #%d","sumLeague":"%1$d teams · %2$d rounds · %3$d matches","sumKo":"%1$d teams · %2$d rounds · %3$d matches","copied":"Copied","linkCopied":"Link copied","errMin":"Enter at least 2 teams.","errMax":"You can have at most 64 teams.","errDup":"Two teams have the same name: %s"}};</script>
+<script>window.FX={"lang":"en","locale":"en","teamWord":"Team","r":{"final":"Final","semi":"Semifinal","quarter":"Quarterfinal","roundOf":"Round of %d"},"t":{"week":"Round %d","byeRow":"%s has a bye this round","koBye":"%s gets a bye to the next round","winnerOf":"Winner of #%d","sumLeague":"%1$d teams · %2$d rounds · %3$d matches","sumKo":"%1$d teams · %2$d rounds · %3$d matches","copied":"Copied","linkCopied":"Link copied","errMin":"Enter at least 2 teams.","errMax":"You can have at most 64 teams.","errDup":"Two teams have the same name: %s"},"live":{"name":"Tournament name","name_ph":"Summer Cup","win":"Points for a win","create":"Create the link","creating":"Creating…","err_name":"Give your tournament a name.","err_net":"Couldn't save. Check your connection and try again.","err_long":"The team names are too long, please shorten them.","ready":"Your link is ready. Now send it to your group.","wa":"Share on WhatsApp","wa_text":"%s: matches and live standings","copy":"Copy link","admin":"Copy organizer link","admin_p":"You enter scores on this device. To use another device as well, keep the organizer link. Anyone who has it can change scores, so don't post it in the group.","del":"Delete tournament","del2":"Are you sure? Tap again to delete","deleted":"Tournament deleted.","hint":"Type the scores, they save automatically.","hint_ko":"If a knockout match ends level, tap the team that goes through.","saving":"Saving…","saved":"Saved","live":"Live","table":"Standings","matches":"Matches","missing":"Tournament not found","missing_p":"The link may be wrong, or the tournament may have been deleted.","loading":"Opening the tournament…","own":"Create your own tournament","mine":"Your tournaments","keep":"A tournament is deleted 180 days after the last score update.","through":"Through: %s"},"champ":"Champion","cols":["Team","Pld","W","D","L","GD","Pts"]};</script>
 <script>
 (function(){
   var D=document, W=window, F=W.FX, T=F.t;
@@ -840,7 +893,7 @@ Wolves" spellcheck="false" autocapitalize="words"></textarea>
       res.rounds=knockout(teams);
       sum.textContent=fmt(T.sumKo,teams.length,res.rounds.length,teams.length-1);
     }
-    render(res); out.hidden=false; last=res;
+    render(res); out.hidden=false; last=res; if(W.lvOffer) W.lvOffer(res);
     try{ history.replaceState(null,'',shareUrl(res)); }catch(_){}
     if(scroll) out.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});
     try{ if(W.goatcounter&&W.goatcounter.count) W.goatcounter.count({path:'tv/'+String(F.lang).toLowerCase()+'/fikstur-olustur-'+format,title:'Fikstür oluşturuldu',event:true}); }catch(_){}
@@ -882,6 +935,148 @@ Wolves" spellcheck="false" autocapitalize="words"></textarea>
     dbl.checked=/^(1|true|yes)$/i.test(q.get('d')||q.get('double')||'');
     run(false);
   } else setFormat('league');
+  /* ---- Canlı turnuva linki (#l=KİMLİK, yönetici: &k=ANAHTAR). Veri: Firebase Realtime Database, REST; kurallar TurnuVolt_Local/canli ---- */
+  (function(){
+    var L=F.live; if(!L) return;
+    var emu=/^(127\.0\.0\.1|localhost)$/.test(location.hostname)&&/[?&]emu\b/.test(location.search);
+    var DB=emu?'http://127.0.0.1:9000/t/':'https://turnuvolt-live.europe-west1.firebasedatabase.app/t/', NS=emu?'?ns=turnuvolt-live':'';
+    function $(i){ return D.getElementById('lv-'+i); }
+    function url(id,p){ return DB+id+p+'.json'+NS; }
+    function rnd(n){ var A='abcdefghjkmnpqrstuvwxyz23456789',s='',b=new Uint8Array(1); while(s.length<n){ crypto.getRandomValues(b); if(b[0]<248) s+=A[b[0]%31]; } return s; }
+    function store(v){ try{ if(v===undefined) return JSON.parse(localStorage.getItem('tv_live')||'{}')||{}; localStorage.setItem('tv_live',JSON.stringify(v)); }catch(_){ return {}; } }
+    function remember(id,n,k){ var s=store(); s[id]={n:n,k:k}; store(s); }
+    function ev(n){ try{ W.goatcounter.count({path:'tv/'+String(F.lang).toLowerCase()+'/'+n,title:'Canlı turnuva',event:true}); }catch(_){} }
+    function put(id,key,pub){
+      var b={key:key,sig:key+':'+(pub?pub.v:0)};
+      if(pub){ b.pub={}; for(var x in pub) b.pub[x]=pub[x]; b.pub.u={'.sv':'timestamp'}; }
+      return fetch(url(id,''),{method:'PUT',body:JSON.stringify(b)}).then(function(r){ if(!r.ok){ var er=new Error(r.status); er.code=r.status; throw er; } });
+    }
+    function load(id){ return fetch(url(id,'/pub'),{cache:'no-store'}).then(function(r){ if(r.status===401||r.status===403||r.status===404) return null; if(!r.ok) throw new Error(r.status); return r.json(); }); }
+
+    /* kurma kartı */
+    W.lvOffer=function(res){ $('new').hidden=false; $('win-w').hidden=res.format!=='league'; $('err').textContent=''; };
+    $('form').addEventListener('submit',function(e){
+      e.preventDefault(); if(!last) return;
+      var n=$('name').value.replace(/\s+/g,' ').trim(), go=$('go'), id=rnd(10), key=rnd(20), t=last.teams.join('\n');
+      if(!n){ $('err').textContent=L.err_name; $('name').focus(); return; }
+      if(t.length>4000){ $('err').textContent=L.err_long; return; }
+      go.disabled=true; go.textContent=L.creating; $('err').textContent='';
+      put(id,key,{n:n,f:last.format,d:!!(last.format==='league'&&last.double),w:+$('win').value,t:t,s:'',g:F.lang,v:1}).then(function(){
+        remember(id,n,key); ev('canli-kur');
+        history.pushState(null,'',location.pathname+(emu?'?emu':'')+'#l='+id); open(id,key); W.scrollTo(0,0);
+      },function(){ $('err').textContent=L.err_net; }).then(function(){ go.disabled=false; go.textContent=L.create; });
+    });
+    var mine=store(), ids=Object.keys(mine).slice(-8).reverse();
+    if(ids.length){ ids.forEach(function(i){ var a=D.createElement('a'); a.href='#l='+i; a.textContent=mine[i].n; $('mine').appendChild(a); }); $('mine').hidden=false; }
+
+    /* turnuva ekranı */
+    var id, key, P, S, rounds, es, dirty={}, timer, busy=false, again=false;
+    function parse(s){ var o={}; s.split(';').forEach(function(x){ var m=/^(\d+):(\d{1,3})-(\d{1,3})([ha]?)$/.exec(x); if(m) o[m[1]]=[+m[2],+m[3],m[4]]; }); return o; }
+    function pack(o){ return Object.keys(o).map(function(k){ return k+':'+o[k][0]+'-'+o[k][1]+(o[k][2]||''); }).join(';'); }
+    function take(pub){
+      P=pub; S=parse(P.s); for(var k in dirty){ if(dirty[k]) S[k]=dirty[k]; else delete S[k]; }
+      var t=P.t.split('\n'); rounds=P.f==='league'?league(t,P.d):knockout(t);
+    }
+    function winner(no){ var r=S[no]; return r?(r[0]>r[1]?'h':r[1]>r[0]?'a':r[2]||null):null; }
+    /* eleme: {t:ad} ya da {w:maç no} → takım adı */
+    var byNo={};
+    function team(s){ if(s.t!=null) return s.t; var m=byNo[s.w], w=winner(s.w); return m&&w?team(m[w]):null; }
+    function table(){
+      var T0={}, names=P.t.split('\n'); names.forEach(function(n){ T0[n]={n:n,p:0,w:0,d:0,l:0,f:0,a:0,pt:0}; });
+      var k=0; rounds.forEach(function(rd){ rd.m.forEach(function(p){ var r=S[k++]; if(!r) return; var h=T0[p[0]],a=T0[p[1]];
+        h.p++;a.p++;h.f+=r[0];h.a+=r[1];a.f+=r[1];a.a+=r[0];
+        if(r[0]===r[1]){h.d++;a.d++;h.pt++;a.pt++;}else{ var x=r[0]>r[1]?h:a,y=x===h?a:h; x.w++;y.l++;x.pt+=P.w; } }); });
+      var rows=names.map(function(n){return T0[n]}).sort(function(x,y){ return y.pt-x.pt||(y.f-y.a)-(x.f-x.a)||y.f-x.f||x.n.localeCompare(y.n,F.locale); });
+      $('tb').innerHTML=rows.map(function(r,i){ return '<tr><td>'+[i+1,'<bdi>'+esc(r.n)+'</bdi>',r.p,r.w,r.d,r.l,'<bdi dir="ltr">'+(r.f-r.a>0?'+':'')+(r.f-r.a)+'</bdi>','<b>'+r.pt+'</b>'].join('</td><td>')+'</td></tr>'; }).join('');
+      $('tbl').hidden=false;
+    }
+    function row(k,h,a,ph,pa,ko,no){
+      var r=S[k], w=ko?winner(k):(r&&r[0]!==r[1]?(r[0]>r[1]?'h':'a'):''), tie=ko&&r&&r[0]===r[1], mid;
+      function nm(t,p,s){ if(t==null) return '<span class="ph">'+esc(p)+'</span>'; return key&&tie?'<button type="button" class="tm" data-k="'+k+'" data-s="'+s+'">'+esc(t)+'</button>':esc(t); }
+      if(key&&h!=null&&a!=null) mid=[0,1].map(function(i){ return '<input type="number" inputmode="numeric" min="0" max="999" data-k="'+k+'" data-i="'+i+'" aria-label="'+esc(i?a:h)+'" value="'+(r?r[i]:'')+'">'; }).join('–');
+      else mid=r?'<span class="sc">'+r[0]+' – '+r[1]+'</span>':'VS';
+      return '<li class="'+(w?'won-'+w:'')+'">'+(no?'<span class="no">#'+no+'</span>':'')+'<span class="h">'+nm(h,ph,'h')+'</span><span class="v" dir="ltr">'+mid+'</span><span class="a">'+nm(a,pa,'a')+'</span></li>'+
+        (tie&&w?'<li class="bye">'+esc(fmt(L.through,w==='h'?h:a))+'</li>':'');
+    }
+    function draw(){
+      var html='', k=0, act=D.activeElement, foc=act&&act.dataset&&act.dataset.k!=null&&act.dataset.i!=null?[act.dataset.k,act.dataset.i]:null;
+      if(P.f==='league') rounds.forEach(function(rd,i){
+        html+='<div class="rc"><h3>'+esc(fmt(T.week,i+1))+'</h3><ol>'+rd.m.map(function(p){ return row(k++,p[0],p[1]); }).join('')+(rd.bye!=null?'<li class="bye">'+esc(fmt(T.byeRow,rd.bye))+'</li>':'')+'</ol></div>'; });
+      else {
+        byNo={}; rounds.forEach(function(rd){ rd.m.forEach(function(m){ byNo[m.no]=m; }); });
+        rounds.forEach(function(rd){ html+='<div class="rc ko"><h3>'+esc(rd.name)+'</h3><ol>'+rd.m.map(function(m){ return row(m.no,team(m.h),team(m.a),sideText(m.h),sideText(m.a),true,m.no); }).join('')+
+          rd.byes.map(function(t){ return '<li class="bye">'+esc(fmt(T.koBye,t))+'</li>'; }).join('')+'</ol></div>'; });
+        var f=rounds[rounds.length-1].m[0], ch=winner(f.no)&&team({w:f.no}); $('champ').hidden=!ch; $('champ').textContent=ch?'🏆 '+F.champ+': '+ch:'';
+      }
+      $('rounds').innerHTML=html;
+      if(foc){ var el=$('rounds').querySelector('input[data-k="'+foc[0]+'"][data-i="'+foc[1]+'"]'); if(el) el.focus(); }
+      if(P.f==='league') table();
+    }
+    /* elemede bir maçın sonucu değişirse ondan beslenen sonraki turların skoru geçersizleşir */
+    function clearNext(no){ rounds.forEach(function(rd){ rd.m.forEach(function(m){ if(m.h.w===no||m.a.w===no){ if(S[m.no]){ delete S[m.no]; dirty[m.no]=null; } clearNext(m.no); } }); }); }
+    function change(k,v){
+      var old=P.f==='knockout'?winner(k):null;
+      if(v) S[k]=v; else delete S[k]; dirty[k]=v||null;
+      if(P.f==='knockout'&&winner(k)!==old) clearNext(+k);
+      $('state').textContent=L.saving; clearTimeout(timer); timer=setTimeout(save,700);
+    }
+    function save(tries){
+      if(busy){ again=true; return; } busy=true; tries=typeof tries==='number'?tries:0;
+      var sent=dirty, pub={}; dirty={}; for(var x in P) pub[x]=P[x]; pub.s=pack(S); pub.v=P.v+1;
+      put(id,key,pub).then(function(){ if(pub.v>P.v){ P=pub; } busy=false; if(again||Object.keys(dirty).length){ again=false; save(); } else $('state').textContent=L.saved; },
+      function(er){
+        for(var k in sent) if(!(k in dirty)) dirty[k]=sent[k];
+        if(er.code&&tries<3) return load(id).then(function(p){ busy=false; if(!p) return gone(); take(p); draw(); save(tries+1); },fail);
+        fail();
+      });
+      function fail(){ busy=false; $('state').textContent=L.err_net; clearTimeout(timer); timer=setTimeout(save,5000); }
+    }
+    $('rounds').addEventListener('input',function(e){
+      var k=e.target.dataset.k; if(k==null) return;
+      var v=[].map.call($('rounds').querySelectorAll('input[data-k="'+k+'"]'),function(i){ return i.value.trim(); });
+      if(v[0]===''||v[1]===''){ if(S[k]) change(k,null); }
+      else { v=v.map(function(x){ return Math.max(0,Math.min(999,parseInt(x,10)||0)); }); change(k,[v[0],v[1],'']); }
+      if(P.f==='league') table();
+    });
+    $('rounds').addEventListener('change',function(){ setTimeout(draw,0); });
+    $('rounds').addEventListener('click',function(e){ var b=e.target.closest('button.tm'); if(!b) return; var r=S[b.dataset.k]; if(r){ change(b.dataset.k,[r[0],r[1],b.dataset.s]); draw(); } });
+
+    function gone(){ if(es) es.close(); $('owner').hidden=$('tbl').hidden=$('mh').hidden=$('champ').hidden=true; $('rounds').innerHTML=''; $('guest').hidden=false;
+      [].forEach.call(D.querySelectorAll('#lv-guest .lv-wa,#lv-guest .lv-copy'),function(x){ x.hidden=true; }); D.querySelector('.dtitle').textContent=L.missing; $('msg').textContent=L.missing_p; }
+    function link(){ return location.origin+location.pathname+(emu?'?emu':'')+'#l='+id; }
+    function show(){
+      D.querySelector('.dtitle').textContent=P.n; D.title=P.n+' | TurnuVolt';
+      $('msg').innerHTML=key?'':'<span class="lv-live">● '+esc(L.live)+'</span>'; $('owner').hidden=!key; $('guest').hidden=!!key; $('mh').hidden=false; $('ko-hint').hidden=P.f==='league';
+      [].forEach.call(D.querySelectorAll('.lv-wa'),function(a){ a.href='https://wa.me/?text='+encodeURIComponent(fmt(L.wa_text,P.n)+'\n'+link()); });
+      draw();
+    }
+    function open(i,k){
+      id=i; key=k||null; D.documentElement.classList.add('is-live'); D.getElementById('lv').hidden=false; $('msg').textContent=L.loading;
+      $('th').innerHTML=['#'].concat(F.cols).map(function(c){ return '<th>'+esc(c)+'</th>'; }).join('');
+      $('own').href=location.pathname+(emu?'?emu':'');
+      load(id).then(function(p){
+        if(!p) return gone();
+        take(p); if(key) remember(id,P.n,key); else ev('canli-izle'); show();
+        if(W.EventSource){ es=new EventSource(url(id,'/pub'));
+          es.addEventListener('put',function(){ load(id).then(function(p){ if(!p) return gone(); if(p.v>P.v&&!busy){ take(p); show(); } },function(){}); });
+          es.addEventListener('cancel',gone); }
+      },function(){ $('msg').textContent=L.err_net; setTimeout(function(){ open(i,k); },4000); });
+    }
+    [].forEach.call(D.querySelectorAll('.lv-copy'),function(b){ b.addEventListener('click',function(){ copy(link(),this,T.linkCopied); ev('canli-paylas'); }); });
+    [].forEach.call(D.querySelectorAll('.lv-wa'),function(b){ b.addEventListener('click',function(){ ev('canli-paylas'); }); });
+    $('admin').addEventListener('click',function(){ copy(link()+'&k='+key,this,T.linkCopied); });
+    $('del').addEventListener('click',function(){ var b=this;
+      if(!b.dataset.sure){ b.dataset.sure=1; b.textContent=L.del2; setTimeout(function(){ delete b.dataset.sure; b.textContent=L.del; },5000); return; }
+      clearTimeout(timer); put(id,key,null).then(function(){ var s=store(); delete s[id]; store(s); gone(); D.querySelector('.dtitle').textContent=L.deleted; $('msg').textContent=''; },function(){ $('state').textContent=L.err_net; });
+    });
+    var h=new URLSearchParams(location.hash.slice(1)), hid=h.get('l');
+    W.addEventListener('hashchange',function(){ if(/[#&]l=/.test(location.hash)) location.reload(); });
+    W.addEventListener('popstate',function(){ if(id&&!/[#&]l=/.test(location.hash)) location.reload(); });
+    if(hid&&/^[a-z2-9]{10}$/.test(hid)){
+      var hk=h.get('k'); if(hk&&/^[a-z2-9]{20}$/.test(hk)) history.replaceState(null,'',location.pathname+location.search+'#l='+hid); else hk=(store()[hid]||{}).k;
+      open(hid,hk);
+    } else if(hid){ D.documentElement.classList.add('is-live'); D.getElementById('lv').hidden=false; gone(); }
+  })();
 })();
 </script>
 </body>

@@ -55,3 +55,7 @@ Fikstür sayfası adresle doldurulabilir: `?t=A|B|C|D&f=league&d=1`
 `build.py` içindeki `LISTED`, sayı sayfalarının (vize X / takım sayısı) hangi dillerde aramaya açık olduğunu söyler; şimdi yalnız `tr` ve `en`. Diğer diller yayında kalır ama `noindex` alır, site haritasına ve hreflang'a girmez (17.12.2026). Hepsini geri açmak için `LISTED = None`.
 
 Takım sayısı sayfalarındaki "takım adları" kutusu yalnız metni (`names_label`, `names_ph`, `names_hint`) olan dillerde görünür: `teams/tr.json`, `teams/en.json`.
+
+## Canlı turnuva linki (17.12.2026)
+
+`live/<dil>.json` metinleri olan dilde fikstür sayfasında "Turnuvanın linkini oluştur" kartı ve karşılaştırma tablosu çıkar; gizlilik sayfasına da ilgili bölüm eklenir. Kod `live.html`, `live.css`, `live.js`. Adres `/fikstur/#l=KİMLİK`; yönetici linkinde `&k=ANAHTAR` vardır (açılınca adresten silinir, cihazda `tv_live` altında saklanır). Veri Firebase Realtime Database `turnuvolt-live` (proje `pinkorblue-128d4`, üyelik yok, REST). Kurallar, testler ve 180 günlük temizlik: `~/Encephala/TurnuVolt_Local/canli`. Yerel deneme: `?emu`.
