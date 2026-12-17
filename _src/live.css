@@ -19,3 +19,5 @@
 .cmp{max-width:none!important;font:500 15px/1.35 var(--sans)!important;letter-spacing:0!important;min-width:680px}.cmp th{text-transform:none!important;color:#fff!important}.cmp td,.cmp th{text-align:start!important;vertical-align:top}.cmp td:nth-child(2){color:#fff;font-weight:700}
 .is-live .fx>:not(.lv):not(.fx-app):not([hidden]){display:none}.is-live .dsub{display:none}.fx [hidden]{display:none!important}
 @media print{.lv-btns,.lv details,.lv-p,.lv-new,.lv-mine{display:none!important}}
+.lv .rc li .thr{grid-column:1/-1;text-align:center;color:var(--gold);font-size:14px}
+@media (max-width:819px){.fx-app .stores{justify-content:center}}
