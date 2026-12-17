@@ -13,7 +13,7 @@
  "table_title": "Puan Tablosu Nasıl Hazırlanır? Lig Rehberi | TurnuVolt",
  "table_desc": "Lig puan tablosu nasıl hazırlanır? O, G, B, M, AG, YG, AV sütunları, puan sistemi, eşitlikte sıralama ölçütleri ve elle tutarken işe yarayan ipuçları.",
  "table_h1": "Lig puan tablosu nasıl hazırlanır?",
- "table_lead": "Puan tablosu, bir ligde kimin nerede durduğunu tek bakışta gösterir. Hangi sütunların gerektiğini, puanların nasıl verildiğini ve eşitlikte kimin öne geçtiğini anlatıyoruz.",
+ "table_lead": "Lig puan tablosunda her takım bir satırdır; sütunlar oynanan maç, galibiyet, beraberlik, mağlubiyet, atılan, yenilen, averaj ve puandır. Futbolda yaygın düzen galibiyete 3, beraberliğe 1, mağlubiyete 0 puandır; eşitlikte çoğu ligde averaja ya da ikili averaja bakılır.",
  "table_card": "Sütunlar, puan sistemi, eşitlikte sıralama ve elle tutma ipuçları.",
  "table_body": [
   [
@@ -82,7 +82,7 @@
  "bracket_title": "Eleme Ağacı Nasıl Oluşturulur? Bay ve Kura | TurnuVolt",
  "bracket_desc": "Tek elemeli turnuva ağacı nasıl kurulur? Takım sayısı 2'nin kuvveti değilse bay hesabı, seri başı, kura ve tur adları. Ücretsiz eleme fikstürü oluşturun.",
  "bracket_h1": "Eleme (turnuva) ağacı nasıl oluşturulur?",
- "bracket_lead": "Eleme ağacı, kimin kimle oynayacağını ve kazananın nereye ilerleyeceğini tek bakışta gösterir. Bay sayısını, seri başlarını ve kurayı nasıl ayarlayacağınızı anlatıyoruz.",
+ "bracket_lead": "Eleme ağacı kurmak için takım sayısını 2'nin kuvvetine (4, 8, 16, 32) tamamlarsın; eksik yerler ilk turu maçsız geçen baylardır. Örneğin 12 takımda 16 − 12 = 4 bay olur. Tek elemede toplam maç, takım sayısının bir eksiğidir.",
  "bracket_card": "Bay hesabı, seri başı, kura ve tur adlarıyla tek elemeli turnuva ağacı.",
  "bracket_body": [
   [
