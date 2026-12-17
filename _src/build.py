@@ -348,7 +348,7 @@ KART = json.loads(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 
 # Takım sayısı sayfaları ("8 takımlı fikstür") yalnız bu dillerde arama motorlarına listelenir. Diğer dillerdekiler yayında kalır
 # ama noindex taşır, site haritasına ve hreflang'e girmez. Bir dili yeniden açmak için buraya eklemek yeterli; None = hepsi açık.
-LISTED = None
+LISTED = ('tr', 'en')
 
 
 def listed(codes):
