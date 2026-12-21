@@ -232,8 +232,8 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
 <p class="lead">{e(F("lead_even") if n % 2 == 0 else F("lead_odd"))}</p>
 <ul class="facts">{facts}</ul>
 <section class="box cta"><h2>{e(F("cta_h2"))}</h2><p>{e(F("cta_p"))}</p>
-{adlar}<div class="btns"><a class="btn" data-f="league" data-goatcounter-click="tv/{c.lower()}/takim-{n}-lig" href="{e(q("league"))}">{e(F("cta_league"))}</a>
-<a class="btn ghost" data-f="knockout" data-goatcounter-click="tv/{c.lower()}/takim-{n}-eleme" href="{e(q("knockout"))}">{e(F("cta_ko"))}</a></div></section>
+{adlar}<div class="btns"><a class="btn" data-f="league" rel="nofollow" data-goatcounter-click="tv/{c.lower()}/takim-{n}-lig" href="{e(q("league"))}">{e(F("cta_league"))}</a>
+<a class="btn ghost" data-f="knockout" rel="nofollow" data-goatcounter-click="tv/{c.lower()}/takim-{n}-eleme" href="{e(q("knockout"))}">{e(F("cta_ko"))}</a></div></section>
 <h2>{e(F("sched_h2"))}</h2><p>{e(F("sched_p"))}</p>
 <div class="sched">{sched}</div>
 {f'<h2>{e(F("bye_h2"))}</h2><p>{e(F("bye_p"))}</p>' if n % 2 else ''}

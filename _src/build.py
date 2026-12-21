@@ -357,6 +357,8 @@ def listed(codes):
 
 def head_meta(code, title, desc, url, base, built, url_of, kart=None):
     kb, ka = kart or (title, desc)
+    if len(title) > 60 and ' | ' in title:   # arama sonucunda kesilmesin: önce marka eki gider
+        title = title.rsplit(' | ', 1)[0]
     alts = ''.join(f'<link rel="alternate" hreflang="{c}" href="{e(url_of(c))}" />\n' for c in built)
     xdef = 'en' if 'en' in built else 'tr'
     img = SITE + f'assets/img/og-{code.lower()}.jpg'

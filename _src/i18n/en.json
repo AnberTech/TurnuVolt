@@ -1,6 +1,6 @@
 {
   "title": "TurnuVolt – Tournament Maker: Fixtures, Standings & Brackets",
-  "meta_desc": "Run league and knockout tournaments: type your teams, get the fixtures automatically and watch the standings update as you enter scores. 63 sports and games, works offline, no ads. Free online fixture generator included.",
+  "meta_desc": "Run league and knockout tournaments: type your teams, get fixtures automatically and see standings update as you enter scores. 63 sports, offline, no ads.",
   "store_alt": "Download on the App Store",
   "soon": "Coming soon",
   "scroll_down": "Scroll down",
@@ -65,8 +65,8 @@
 
   "fx_slug": "fixture-generator",
   "fx_name": "Fixture Generator",
-  "fx_title": "Free Fixture Generator – Round Robin & Knockout Schedule Maker | TurnuVolt",
-  "fx_desc": "Type your team names and get a round-robin (league) or knockout tournament schedule in seconds. Home-and-away option, byes handled automatically. Free, no sign-up, runs in your browser; print or share it.",
+  "fx_title": "Free Fixture Generator – Round Robin & Knockout Schedule",
+  "fx_desc": "Type your team names and get a league or knockout schedule in seconds. Home-and-away, byes handled. Free, no sign-up, print or share.",
   "fx_h1_html": "Fixture <em>Generator</em>",
   "fx_sub": "Type your teams and the schedule is ready in seconds. Free, no sign-up, runs in your browser.",
   "fx_teams_label": "Teams (one per line)",

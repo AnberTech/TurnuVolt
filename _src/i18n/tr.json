@@ -2,7 +2,7 @@
   "_note": "Ana dil. Diğer diller bu dosyadan çevrilir. _html ile biten anahtarlarda yalnızca <b>, <em>, <br> kullanılır; %d, %s, %1$d gibi yer tutucular aynen kalır.",
 
   "title": "TurnuVolt – Fikstür, Puan Tablosu ve Turnuva Uygulaması",
-  "meta_desc": "Lig ve eleme turnuvası düzenle: takımları yaz, fikstür otomatik çıksın, skor girdikçe puan tablosu güncellensin. Futboldan satranca 63 oyun, internetsiz, reklamsız. Ücretsiz web fikstür oluşturucu da var.",
+  "meta_desc": "Lig ve eleme turnuvası düzenle: takımları yaz, fikstür otomatik çıksın, skor girdikçe puan tablosu güncellensin. 63 oyun, internetsiz, reklamsız.",
   "store_alt": "App Store'dan indir",
   "soon": "Yakında",
   "scroll_down": "Aşağı kaydır",
@@ -68,7 +68,7 @@
   "fx_slug": "fikstur",
   "fx_name": "Fikstür Oluşturucu",
   "fx_title": "Ücretsiz Fikstür Oluşturucu – Lig ve Eleme Fikstürü Hazırla | TurnuVolt",
-  "fx_desc": "Takım adlarını yaz, lig (herkes herkesle, rövanşlı) ya da eleme fikstürü saniyeler içinde hazır. Bay geçme otomatik. Ücretsiz, üyeliksiz, tarayıcıda çalışır; yazdır ya da paylaş.",
+  "fx_desc": "Takım adlarını yaz; lig (rövanşlı da olur) ya da eleme fikstürü saniyeler içinde hazır. Bay geçme otomatik. Ücretsiz, üyeliksiz; yazdır ya da paylaş.",
   "fx_h1_html": "Fikstür <em>Oluşturucu</em>",
   "fx_sub": "Takımları yaz, fikstür saniyeler içinde hazır. Ücretsiz, üyelik yok, tarayıcında çalışır.",
   "fx_teams_label": "Takımlar (her satıra bir takım)",
