@@ -1,6 +1,6 @@
 {
   "title": "TurnuVolt – Kreator turniejów: terminarz, tabela i drabinka",
-  "meta_desc": "Organizuj turnieje ligowe i w systemie pucharowym: wpisz drużyny, wygeneruj harmonogram meczów i uzupełniaj wyniki, a tabela zaktualizuje się automatycznie. 63 dyscypliny i gry, działanie offline, bez reklam. Także darmowy generator terminarza online.",
+  "meta_desc": "Turnieje ligowe i pucharowe: wpisz drużyny, wygeneruj terminarz i uzupełniaj wyniki, a tabela zaktualizuje się sama. 63 dyscypliny, bez reklam.",
   "store_alt": "Pobierz z App Store",
   "soon": "Już wkrótce",
   "scroll_down": "Przewiń w dół",
@@ -111,8 +111,8 @@
   ],
   "fx_slug": "generator-terminarza",
   "fx_name": "Generator terminarza",
-  "fx_title": "Darmowy generator terminarza – każdy z każdym i system pucharowy | TurnuVolt",
-  "fx_desc": "Wpisz nazwy drużyn i w kilka sekund ułóż harmonogram meczów każdy z każdym lub w systemie pucharowym. Opcja mecz i rewanż, wolny los przydzielany automatycznie. Za darmo, bez rejestracji, w przeglądarce. Wydrukuj lub udostępnij terminarz.",
+  "fx_title": "Darmowy generator terminarza – każdy z każdym i puchar",
+  "fx_desc": "Wpisz nazwy drużyn i w kilka sekund ułóż terminarz każdy z każdym lub pucharowy. Mecz i rewanż oraz wolny los automatycznie. Za darmo.",
   "fx_h1_html": "<em>Generator</em> terminarza",
   "fx_sub": "Wpisz drużyny, a harmonogram meczów będzie gotowy w kilka sekund. Za darmo, bez rejestracji, w przeglądarce.",
   "fx_teams_label": "Drużyny (każda w osobnym wierszu)",

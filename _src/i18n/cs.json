@@ -1,6 +1,6 @@
 {
   "title": "TurnuVolt – Tvorba turnajů: rozpis zápasů, tabulka a pavouk",
-  "meta_desc": "Pořádejte turnaje každý s každým i vyřazovacím systémem. Zadejte týmy a získejte rozpis zápasů. Tabulka se aktualizuje podle výsledků. 63 sportů a her, offline, bez reklam. Nechybí bezplatný online generátor rozpisu zápasů a losu.",
+  "meta_desc": "Turnaje každý s každým i vyřazovací: zadejte týmy, získejte rozpis zápasů a tabulka se aktualizuje podle výsledků. 63 sportů, offline, bez reklam.",
   "store_alt": "Stáhnout v App Store",
   "soon": "Již brzy",
   "scroll_down": "Posunout dolů",
@@ -111,8 +111,8 @@
   ],
   "fx_slug": "generator-rozpisu-zapasu",
   "fx_name": "Generátor rozpisu zápasů",
-  "fx_title": "Generátor rozpisu zápasů zdarma – každý s každým i vyřazovací systém | TurnuVolt",
-  "fx_desc": "Zadejte týmy a za pár sekund získáte los a rozpis zápasů pro turnaj každý s každým nebo vyřazovací systém. Možnost odvet doma a venku, automatický volný los. Zdarma v prohlížeči, bez registrace. Rozpis si vytiskněte nebo sdílejte.",
+  "fx_title": "Generátor rozpisu zápasů zdarma – každý s každým i pavouk",
+  "fx_desc": "Zadejte týmy a za pár sekund máte rozpis každý s každým nebo vyřazovacího pavouka. Odvety a volný los automaticky. Zdarma, bez registrace.",
   "fx_h1_html": "<em>Generátor</em> rozpisu zápasů",
   "fx_sub": "Zadejte týmy a rozpis zápasů je za pár sekund hotový. Zdarma, bez registrace, přímo v prohlížeči.",
   "fx_teams_label": "Týmy (každý na samostatný řádek)",

@@ -1,6 +1,6 @@
 {
-  "title": "TurnuVolt – Toernooi maken: speelschema, stand en knock-outsysteem",
-  "meta_desc": "Organiseer toernooien als competitie of met een knock-outsysteem: voer je teams in, krijg automatisch een speelschema en zie de stand veranderen zodra je uitslagen invult. 63 sporten en spellen, werkt offline, zonder advertenties. Inclusief gratis online speelschemagenerator.",
+  "title": "TurnuVolt – Toernooi maken: speelschema en stand",
+  "meta_desc": "Organiseer toernooien als competitie of knock-out: voer je teams in, krijg een speelschema en zie de stand veranderen. 63 sporten, offline, geen reclame.",
   "store_alt": "Download in de App Store",
   "soon": "Binnenkort beschikbaar",
   "scroll_down": "Scroll omlaag",
@@ -112,7 +112,7 @@
   "fx_slug": "speelschema-generator",
   "fx_name": "Speelschemagenerator",
   "fx_title": "Gratis speelschema maken – Competitie en knock-outsysteem | TurnuVolt",
-  "fx_desc": "Voer je teamnamen in en maak in enkele seconden een speelschema voor een competitie (iedereen tegen iedereen) of een knock-outsysteem. Kies voor uit en thuis; vrije rondes worden automatisch ingedeeld. Gratis, zonder registratie, in je browser. Print of deel je toernooischema.",
+  "fx_desc": "Voer je teamnamen in en maak in seconden een speelschema voor een competitie of knock-out. Uit en thuis en vrije rondes automatisch. Gratis.",
   "fx_h1_html": "Speelschema<em>generator</em>",
   "fx_sub": "Voer je teams in en je speelschema staat binnen enkele seconden klaar. Gratis, zonder registratie, in je browser.",
   "fx_teams_label": "Teams (één per regel)",
