@@ -631,7 +631,7 @@ def build_sitemap(built, T, legal_built, G=None, gbuilt=(), team_url=None, tbuil
              [((lambda c, x=x: guide_url(c, G, x)), '0.8', list(gbuilt)) for x in GUIDE_TOPICS if gbuilt] + [
               (lambda c: doc_url(c, 'support.html'), '0.3', legal_built), (lambda c: doc_url(c, 'privacy.html'), '0.3', legal_built)]
     if team_url and tbuilt:
-        groups += [((lambda c, n=n: team_url(c, n)), '0.7', listed(tbuilt)) for n in team_pages.RANGE]
+        groups += [((lambda c, n=n: team_url(c, n)), '0.7', listed(tbuilt)) for n in team_pages.RANGE if n in team_pages.LISTED_N]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     lm = lastmods([url_of(c) for url_of, _, codes in groups for c in codes])

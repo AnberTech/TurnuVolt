@@ -12,6 +12,9 @@ import urllib.parse
 import guide_page
 
 RANGE = range(3, 33)
+# Aramada listelenen takım sayıları (22.12.2026: 30 benzer sayfanın çoğunu Google dizine almadı; en çok aranan sayılar kalır,
+# diğerleri yayında ama noindex, site haritasında yok).
+LISTED_N = (4, 6, 8, 10, 12, 14, 16, 18, 20)
 # Yalnız arama motorlarına açık dillerde (tr, en): sayfadaki fikstüre takım adlarını yazma alanı
 OPT = ['names_label', 'names_ph', 'names_hint']
 REQ = ['slug', 'name', 'title', 'desc', 'h1', 'lead_even', 'lead_odd', 'facts', 'cta_h2', 'cta_p', 'cta_league', 'cta_ko',
@@ -177,7 +180,7 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
                    [t['faq'][3][0].format(**v), t['faq'][3][1].format(**v)]]
             faq_html = ''.join(f'<details><summary>{e(a)}</summary><p>{e(b)}</p></details>' for a, b in faq)
             others = ''.join(f'<a href="{url(c, k)}"{" aria-current=" + chr(34) + "page" + chr(34) if k == n else ""}>{k}</a>' for k in RANGE)
-            if acik:
+            if acik and n in LISTED_N:
                 alts = ''.join(f'<link rel="alternate" hreflang="{x}" href="{url(x, n)}">\n' for x in listed)
                 alts += f'<link rel="alternate" hreflang="x-default" href="{url("en" if "en" in listed else listed[0], n)}">\n'
             else:
