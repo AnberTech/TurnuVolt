@@ -628,8 +628,7 @@ def lastmods(urls):
 
 def build_sitemap(built, T, legal_built, G=None, gbuilt=(), team_url=None, tbuilt=()):
     groups = [(home_url, '1.0', built), (lambda c: fx_url(c, T), '0.9', built)] + \
-             [((lambda c, x=x: guide_url(c, G, x)), '0.8', list(gbuilt)) for x in GUIDE_TOPICS if gbuilt] + [
-              (lambda c: doc_url(c, 'support.html'), '0.3', legal_built), (lambda c: doc_url(c, 'privacy.html'), '0.3', legal_built)]
+             [((lambda c, x=x: guide_url(c, G, x)), '0.8', list(gbuilt)) for x in GUIDE_TOPICS if gbuilt]  # gizlilik/destek sayfaları bilerek haritada yok (27.12.2026)
     if team_url and tbuilt:
         groups += [((lambda c, n=n: team_url(c, n)), '0.7', listed(tbuilt)) for n in team_pages.RANGE if n in team_pages.LISTED_N]
     out = ['<?xml version="1.0" encoding="UTF-8"?>',

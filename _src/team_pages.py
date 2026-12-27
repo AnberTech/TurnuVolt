@@ -189,7 +189,9 @@ def build(*, codes, TP, T, A, LANG, SITE, lang_dir, fx_url, home_url, guide_url,
                      f'placeholder="{e(t["names_ph"])}" data-t="{e(json.dumps(teams, ensure_ascii=False))}"></textarea><small>{e(F("names_hint"))}</small></div>') if adli else ''
             menu = ''
             if len(codes) > 1:
-                links = ''.join(f'<a href="{url(x, n)}" hreflang="{x}" lang="{x}"{" aria-current=" + chr(34) + "page" + chr(34) if x == c else ""}>'
+                # açık sayfadan noindex'li dil sayfasına link verme; o dilin ana fikstür sayfasına git (27.12.2026)
+                hedef = lambda x: fx_url(x, T) if acik and n in LISTED_N and x not in listed else url(x, n)
+                links = ''.join(f'<a href="{hedef(x)}" hreflang="{x}" lang="{x}"{" aria-current=" + chr(34) + "page" + chr(34) if x == c else ""}>'
                                 f'{e(names[x])}</a>' for x in codes)
                 menu = f'<details class="lm"><summary aria-label="{e(t["lang"])}">{e(c.split("-")[0].upper())} ▾</summary><nav>{links}</nav></details>'
             title, desc = F('title'), F('desc')
